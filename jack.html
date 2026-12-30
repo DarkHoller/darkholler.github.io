@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jack Tales &amp; Tailypo</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the fireside stories mountain families told: the funny Jack tales and the scary tale of Tailypo. It retells Tailypo in four short parts, explains who Jack is and where his tales came from, and lists sources. Dark night palette with haint-blue accents, like a museum's online companion to an exhibit sign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Same system as the Greenbrier Ghost page: lamp-lit night page read after scanning a QR card.
+   COLOUR near-black ground, bone ink, haint blue as the one pop
+   TYPE Libre Baskerville headlines and the creature's voice, Figtree body (matches the museum signs)
+   LAYOUT one reading column, 680px. Blocks used here: hero, 30-second version, the story, Jack, sources. No game, no rails.
+   Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#111214;--panel:#1b1d21;--line:#2c2f35;--ink:#ece8df;--soft:#a9adb4;--blue:#8cc4d4;--deep:#0b0c0e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--blue)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav a{color:var(--soft);text-decoration:none;font-size:15px}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#stories">Stories</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--blue);margin:0 0 10px}
+h1{font-size:clamp(32px,7.6vw,48px);line-height:1.1;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A small log cabin with one lit window, deep in dark woods at night. Two pale eyes shine between the trees.">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1318"/><stop offset="1" stop-color="#0b0c0e"/></linearGradient>
+      <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#e8b46a" stop-opacity=".5"/><stop offset="1" stop-color="#e8b46a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="800" height="400" fill="url(#sky)"/>
+    <circle cx="640" cy="70" r="22" fill="#c7d6dc" opacity=".35"/>
+    <g fill="#12181b">
+      <path d="M40 400 L90 90 L140 400z"/><path d="M150 400 L210 40 L270 400z"/><path d="M560 400 L620 60 L680 400z"/><path d="M660 400 L725 110 L790 400z"/><path d="M-30 400 L20 140 L70 400z"/>
+    </g>
+    <g fill="#0c1012"><path d="M230 400 L300 20 L370 400z"/><path d="M470 400 L540 30 L610 400z"/></g>
+    <rect x="0" y="340" width="800" height="60" fill="#0a0b0c"/>
+    <ellipse cx="418" cy="300" rx="90" ry="60" fill="url(#glow)"/>
+    <path d="M350 270 L420 222 L490 270z" fill="#1d1712"/>
+    <rect x="360" y="270" width="120" height="74" fill="#2a2119"/>
+    <g stroke="#1a1410" stroke-width="2"><line x1="360" y1="288" x2="480" y2="288"/><line x1="360" y1="306" x2="480" y2="306"/><line x1="360" y1="324" x2="480" y2="324"/></g>
+    <rect x="400" y="286" width="30" height="26" fill="#e8b46a" opacity=".9"/><line x1="415" y1="286" x2="415" y2="312" stroke="#2a2119" stroke-width="3"/>
+    <rect x="456" y="232" width="14" height="30" fill="#241b14"/>
+    <g fill="#cfe3e8"><ellipse cx="188" cy="318" rx="5" ry="3.4" opacity=".9"/><ellipse cx="208" cy="318" rx="5" ry="3.4" opacity=".9"/></g>
+  </svg>
+  <span class="ill">Illustration · placeholder for AI art</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Old Homestead · 1880 to 1920</p>
+  <h1>Jack Tales &amp; Tailypo</h1>
+  <p class="hook">The stories mountain families told by the fire.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+</style>
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Jack tales are the funny ones.</b> Jack is a lazy, lucky farm boy who outsmarts giants and kings.</li>
+      <li><b>Tailypo is the scary one,</b> told to keep children in bed.</li>
+      <li><b>Nobody read them from a book.</b> They were told out loud, and handed down for generations.</li>
+    </ul>
+  </div>
+</div>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--blue);margin-bottom:4px}
+.ch h3{font-family:Figtree,sans-serif;font-weight:600;font-size:15px;color:var(--blue);margin:26px 0 10px}
+.ch p{margin:0 0 14px}
+.voice{font-family:"Libre Baskerville",serif;font-style:italic;font-size:clamp(20px,5vw,24px);line-height:1.4;color:#cfe3e8;margin:18px 0;padding-left:18px;border-left:3px solid var(--blue)}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.note{font-size:14px;color:var(--soft)}
+.slot{border:1px dashed #3a3e45;border-radius:8px;padding:16px;margin:18px 0;font-size:14px;color:var(--soft);background:#15171a}
+.slot b{color:var(--ink);display:block;font-weight:600;margin-bottom:2px}
+</style>
+<main class="wrap">
+  <section class="ch" id="tailypo">
+    <h2><span>The scary one</span>Tailypo</h2>
+    <p>This is the story as it's usually told. Read it out loud if you can. It was never meant to be read quietly.</p>
+
+    <h3>The tail</h3>
+    <p>An old hunter lived by himself in a one-room cabin, way back in the woods, with nobody for company but his three dogs.</p>
+    <p>One evening he'd had no luck hunting, and he sat by the fire with an empty belly. Something came squeezing in through a gap between the logs. It was like nothing he had ever seen, and it had a long, long tail.</p>
+    <p>The old man grabbed his hatchet and swung. The creature shot back out through the wall. The tail stayed behind.</p>
+    <p>He was hungry. So he cooked the tail, and he ate it.</p>
+
+    <h3>The first time</h3>
+    <p>Late that night he woke to a scratching on the cabin wall. Then a voice, low and whiny.</p>
+    <p class="voice">Tailypo… tailypo… who's got my tailypo?</p>
+    <p>He called his dogs. They tore off into the dark after it, and the woods went quiet.</p>
+
+    <h3>The second time</h3>
+    <p>He had just gotten back to sleep when the scratching started again. It was at the door this time.</p>
+    <p class="voice">Tailypo… tailypo… I want my tailypo.</p>
+    <p>He called the dogs again. They chased it clear down to the swamp.</p>
+    <p>This time, the dogs didn't come back.</p>
+
+    <h3>The foot of the bed</h3>
+    <p>Toward morning he heard it once more. It wasn't outside anymore. Something was climbing the foot of his bed, and two eyes were shining in the dark.</p>
+    <p class="voice">You've got it. I know you've got it.</p>
+    <p>"I haven't got your tailypo," the old man said.</p>
+    <p>"Yes, you have," it said.</p>
+    <p>And it got it back.</p>
+    <p class="big">Nothing is left of that cabin now but the chimney. They say that when the wind is right, you can still hear something out there, asking.</p>
+    <p class="note">Tailypo has a cousin. "The Hairy Toe" is the same story, with a toe dug up in the garden instead of a tail.</p>
+  </section>
+
+  <section class="ch" id="jack">
+    <h2><span>The funny ones</span>Who Is Jack?</h2>
+    <p>Jack is the hero of mountain storytelling. He's a farm boy, he's lazy, and he's lucky. He never wins by being the strongest. He wins by outsmarting giants and kings.</p>
+    <p>You already know one of his stories. He once traded the family cow for a handful of beans.</p>
+    <p>Jack's tales came over from Britain and were handed down at the fireside for generations. Each teller changed them a little, until Jack sounded like a boy from the next holler over.</p>
+    <p>One family in the North Carolina mountains, descendants of a storyteller named <b>Council Harmon</b> (1803–1896), kept so many Jack tales that a folklorist built a famous 1943 book around them.</p>
+    <div class="slot"><b>Recording goes here</b>The Jack tale from the Homestead's listening phone, so people can hear it again on the drive home.</div>
+    <p class="big">In the Homestead, pick up the phone. Granny's telling one.</p>
+  </section>
+</main>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--blue)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Tailypo is a traditional folktale. This telling is in our own words and follows the version most often told.</li>
+      <li>American Myths, Legends, and Tall Tales: An Encyclopedia of American Folklore, "Tailypo"; The Story Museum (UK).</li>
+      <li>Wikipedia, "Jack (hero)" (Council Harmon; Richard Chase, The Jack Tales, 1943).</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Old Homestead</h2>
+  <div class="more"><a href="ghost.html">The Greenbrier Ghost</a><a href="granny.html">Granny Women &amp; Witch Lore</a><a href="omens.html">Death Omens</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

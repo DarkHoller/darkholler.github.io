@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hawks Nest</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the Hawks Nest Tunnel disaster of 1930 to 1932, when hundreds of workers died of silicosis. It tells why the job was rushed, how the men lived, what the company doctor called the disease, where the dead were buried, what the courts did, how the country found out, and why silica dust is still an unsettled fight. Told straight, with no games. Dark night palette with a brass accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   Hundreds of men died here: told straight, no games or votes.
+   COLOUR near-black ground, bone ink; the Coal-Camp House accent is scrip brass
+   TYPE Libre Baskerville headlines and quotes, Figtree body
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#dba54a;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#now">Today</a><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The round mouth of a tunnel in a dark mountainside. Pale dust drifts out of it and settles on the trees.">
+    <defs>
+      <radialGradient id="dust" cx=".5" cy=".55" r=".6"><stop offset="0" stop-color="#e9e4d6" stop-opacity=".55"/><stop offset=".5" stop-color="#e9e4d6" stop-opacity=".14"/><stop offset="1" stop-color="#e9e4d6" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="800" height="380" fill="#0c0d11"/>
+    <path d="M0 380 V150 Q200 40 400 70 Q600 40 800 150 V380z" fill="#17130f"/>
+    <circle cx="400" cy="250" r="92" fill="#050404"/>
+    <circle cx="400" cy="250" r="92" fill="none" stroke="#2c241c" stroke-width="10"/>
+    <ellipse cx="400" cy="240" rx="330" ry="150" fill="url(#dust)"/>
+    <g fill="#d9d3c4" opacity=".5"><circle cx="210" cy="180" r="2"/><circle cx="260" cy="230" r="1.6"/><circle cx="560" cy="170" r="2"/><circle cx="610" cy="240" r="1.6"/><circle cx="330" cy="140" r="1.6"/><circle cx="480" cy="130" r="2"/><circle cx="150" cy="260" r="1.6"/><circle cx="670" cy="200" r="1.6"/></g>
+    <path d="M0 350 H800 V380 H0z" fill="#070606"/>
+    <g fill="#0a0908"><path d="M90 350 l18 -60 18 60z"/><path d="M150 350 l14 -46 14 46z"/><path d="M660 350 l18 -60 18 60z"/><path d="M720 350 l14 -46 14 46z"/></g>
+    <g fill="#d9d3c4" opacity=".35"><path d="M100 300 l8 -10 8 10z"/><path d="M670 300 l8 -10 8 10z"/></g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Coal-Camp House · Gauley Bridge, 1930 to 1932</p>
+  <h1>Hawks Nest</h1>
+  <p class="hook">The dust hasn't settled.</p>
+  <span class="tag">6-minute read</span>
+</div>
+
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<div class="wrap">
+  <div style="border-left:3px solid var(--acc);padding:4px 0 4px 18px;margin:22px 0 0">
+    <p style="margin:0 0 4px;font-size:14px;color:var(--acc)">A note from us</p>
+    <p style="margin:0;font-family:'Libre Baskerville',Georgia,serif;font-size:17px;line-height:1.5">This is a hard story. We went back and forth about whether it belonged in a museum that also has Bat Boy in it. But it is our history, it happened just up the road, and it's certainly dark. So it's here, and we've tried to tell it plainly.</p>
+  </div>
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>In 1930 a company cut a three-mile tunnel</b> through a mountain near Gauley Bridge. Almost 5,000 men came for the work. Most were Black men from the South.</li>
+      <li><b>The rock was full of silica.</b> Drilling it filled the air with white dust that cut up the men's lungs. They were given no masks.</li>
+      <li><b>Hundreds died,</b> at least 764 by one careful count. Some families were paid as little as $30.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#hurry">1 · The Hurry</a><a href="#shacks">2 · The Shacks</a><a href="#name">3 · "Tunnelitis"</a><a href="#graves">4 · The Graves</a><a href="#courts">5 · The Courts</a><a href="#found">6 · Found Out</a><a href="#now">7 · Today</a>
+  </nav>
+</div>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.4em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<main class="wrap">
+  <section class="ch" id="hurry">
+    <h2><span>Chapter 1</span>Why They Were in Such a Hurry</h2>
+    <p>The sign says "a company." It was Union Carbide. The tunnel was to carry river water to a power plant for its metals factory downriver at Alloy. A contractor from Virginia, Rinehart and Dennis, did the digging.</p>
+    <p>When the first test holes came back, the engineers found the mountain was made of some of the purest silica anyone had seen. A metals factory can use silica. So the rock coming out of the tunnel was suddenly worth money.</p>
+    <p class="big">They made about a third of the tunnel bigger than it needed to be, to get more of it.</p>
+    <p>There were two ways to drill. Wet drilling ran water over the bit and kept the dust down. Dry drilling was faster and cheaper. They mostly drilled dry.</p>
+    <p>And because the job was licensed as construction and not as a mine, West Virginia's mine safety laws did not apply to it. Nobody was required to come and look.</p>
+  </section>
+
+  <section class="ch" id="shacks">
+    <h2><span>Chapter 2</span>A Dollar a Week for the Shack</h2>
+    <p>The men lived in company camps near the tunnel, in board shacks, about eight to a room. Some had their wives and children with them.</p>
+    <div class="two">
+      <div><small>Taken out of the pay</small><p>A dollar a week for the shack and the electric light. Fifty cents a week for the company doctor.</p></div>
+      <div><small>Inside</small><p>When a man came home and dropped his work clothes on the floor, the dust flew up off them and spread across the room.</p></div>
+    </div>
+    <p>Almost 3,000 of the men worked underground, drilling and blasting. Most didn't last. Six in ten were gone within two months. Only one in five stayed as long as six.</p>
+    <p>Some quit. Some were let go when they got too short of breath to work. In the middle of the Depression there was always another man waiting.</p>
+  </section>
+
+  <section class="ch" id="name">
+    <h2><span>Chapter 3</span>"Tunnelitis"</h2>
+    <p>Silica dust usually takes years to ruin a person's lungs. In that tunnel it took months. Young men were dying less than two years after the first shovel went in.</p>
+    <p>The company doctor had a name for what they had. He called it tunnelitis.</p>
+    <p>There was no such disease. The real one, silicosis, was already well known to doctors and to mining companies. The sick men's wives and mothers stopped believing the company doctor. Some of them went looking for a lawyer.</p>
+    <p>In February 1933 the local newspaper reported that 130 of the tunnel men were already dead, and 350 more were sick.</p>
+  </section>
+
+  <section class="ch" id="graves">
+    <h2><span>Chapter 4</span>Fifty Dollars a Body</h2>
+    <p>Many of the dead were a long way from home, and they were Black. The cemeteries near the tunnel would not take them.</p>
+    <p>An undertaker named Hadley White, in Summersville, forty miles north, had a contract. He was paid fifty dollars for each body he buried or boxed up to ship home.</p>
+    <p>In 1936 he told a hearing of Congress that he had buried 58 to 60 tunnel workers. Thirty-three of them were Black men he had put in a field on his mother's farm, he said, because there was nowhere else.</p>
+    <p class="big">No stones. No names. A row of low mounds at the edge of a field.</p>
+    <p>A local man who hunted rabbits there as a boy remembered seeing them, soft humps of dirt with the grass grown over.</p>
+  </section>
+
+  <section class="ch" id="courts">
+    <h2><span>Chapter 5</span>What the Courts Did</h2>
+    <p>Workers and their families filed 538 lawsuits against the contractor and the power company. Together they asked for about four million dollars.</p>
+    <p>The biggest case went to trial in Fayetteville. The jury could not agree, and there was evidence that somebody had been tampering with it.</p>
+    <p>After that the companies settled everything at once, out of court. The total is given as $130,000 in some records and $200,000 in others. By one account half of it went to the lawyers, who also agreed never to bring another case against the companies.</p>
+    <p>That is how a family ended up with thirty dollars.</p>
+  </section>
+
+  <section class="ch" id="found">
+    <h2><span>Chapter 6</span>How the Country Found Out</h2>
+    <p>For years hardly anyone outside Fayette County knew. Then, in January 1936, a national news magazine ran the story, and Congress held a hearing. That is where the number 476 on our sign comes from.</p>
+    <p>It was far too low. The hearing could only count the deaths somebody had written down, and many of these men had gone home to die, or been buried without a record. Researchers who went back through the evidence later put the real number at 764 or more. One federal study says it was close to 1,000.</p>
+    <p>The companies did not send anyone to answer questions.</p>
+    <p>Artists carried it further than the hearing did. A young poet named Muriel Rukeyser drove down from New York, talked to the families, and wrote a long set of poems that is still in print. A blues singer, Josh White, recorded a song called "Silicosis Is Killing Me."</p>
+    <p>No one from either company was ever punished.</p>
+  </section>
+
+  <section class="ch" id="now">
+    <h2><span>Chapter 7</span>The Dust Hasn't Settled</h2>
+    <p>Two things about this story are still not finished.</p>
+    <p><b>The graves.</b> In 1972 the state widened Route 19, and the field on the White farm was in the way. Highway crews dug the men up and reburied them in a ravine near Summersville Lake. Then everyone forgot where.</p>
+    <p>The spot went unmarked for forty years. Local people and a high school class finally tracked it down from old highway maps, found each grave, and put up a memorial. It was dedicated on September 7, 2012. There are 48 graves. Nobody knows which man is in which.</p>
+    <p><b>The dust.</b> The sign tells you silica is still killing coal miners. In 2024 the federal government passed a rule cutting in half the amount of silica dust a miner can legally breathe. Industry groups took it to court. A judge put the rule on hold in April 2025, before it took effect.</p>
+    <p class="big">As we write this, at the end of 2026, it is still on hold, with no date set.</p>
+    <p>The people asking for it include our neighbors. The Fayette County Black Lung Association is a local group of coal miners who have black lung, and their families. In 2025 some of its members traveled to Washington to ask lawmakers to put the rule into effect.</p>
+    <p>Here is why they went. In the 1970s, about one in three longtime coal miners had black lung. New laws cut the dust, and by the 1990s it was fewer than one in twenty. People thought the disease was nearly beaten.</p>
+    <p>In 2026 federal researchers tested longtime underground miners in West Virginia, Kentucky and Virginia.</p>
+    <p class="big">About one in three had black lung. It is as bad as it was in the 1970s.</p>
+  </section>
+</main>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Hawks Nest Workers Memorial and Grave Site</h3><p>The 48 graves, each marked with a small cross, and the memorial stone. It is quiet and easy to miss.</p><p class="m">Off Route 19, half a mile south of the Summersville Lake bridge. Turn onto Whippoorwill Road, then right away onto Hilltop Drive, and go to the end. About half an hour north of Dark Holler.</p></div>
+    <div class="place"><h3>Hawks Nest State Park</h3><p>The overlook looks straight down on the dam where the river goes into the mountain. A historical marker at the park tells about the tunnel.</p><p class="m">Ansted, on Route 60 · about 25 minutes north</p></div>
+    <div class="place"><h3>Gauley Bridge</h3><p>The town at the other end. Below the mountain you can see where the river comes back out. The tunnel is still making power.</p><p class="m">Route 60, west of Ansted</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "Hawks Nest Tunnel Disaster." The companies, the silica, the enlarged tunnel, the workforce and turnover, the licensing, the 538 lawsuits and the trial, the death counts, the 1936 magazine story, Rukeyser.</li>
+      <li>National Park Service, "The Hawk's Nest Tunnel Disaster" and "Hawks Nest Workers Memorial and Grave Site." Dry drilling, "tunnelitis," the burials, directions.</li>
+      <li>West Virginia Historical Society Quarterly (West Virginia Archives and History). The shacks, the deductions, the dust on the clothes, the settlement.</li>
+      <li>Fayette Journal, February 24, 1933, as quoted by AppalachianHistory.net. The 130 dead; the lawyers' share.</li>
+      <li>NPR, "Before Black Lung, the Hawks Nest Tunnel Disaster Killed Hundreds," January 20, 2019; Charleston Gazette-Mail on Richard Hartman's search. The undertaker's contract and testimony, the reburial, how the graves were found.</li>
+      <li>West Virginia Explorer, August 24, 2025; Clio; Wikipedia. The 48 graves, the 2012 dedication, Josh White's song.</li>
+      <li>U.S. Mine Safety and Health Administration notices and the Federal Register, April 2026; West Virginia Watch. The 2024 silica rule and the court's hold on it.</li>
+      <li>National Institute for Occupational Safety and Health findings as reported by NPR and Frontline, August 5, 2026; NIOSH, July 20, 2018. Black lung rates then and now.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Coal-Camp House</h2>
+  <div class="more"><a href="scrip.html">Paid in Scrip</a><a href="brooklyn.html">What's in a Name?</a><a href="minewars.html">The Mine Wars and Blair Mountain</a><a href="trapperboys.html">Trapper Boys</a><a href="whipple.html">The Whipple Company Store</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

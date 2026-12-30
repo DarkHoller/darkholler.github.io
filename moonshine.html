@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moonshine</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about moonshine: where the word comes from, the first whiskey tax, whiskey used as money, how moonshiners judged strength by shaking the jar, and what ended the trade. Visitors shake a jar and guess whether it is strong or watered down. Dark night palette with a lilac accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   COLOUR near-black ground, bone ink; the Cemetery & Still accent is lilac
+   TYPE Libre Baskerville headlines and quotes, Figtree body
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#bda6e6;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#shake">Shake the jar</a><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A full moon over a wooded hollow. A copper still sits by a creek with a thin line of smoke, and a glass jar stands in the foreground.">
+    <defs>
+      <linearGradient id="nsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0b12"/><stop offset="1" stop-color="#1c1826"/></linearGradient>
+      <radialGradient id="moon" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f3eedd"/><stop offset=".55" stop-color="#d9d2ea"/><stop offset="1" stop-color="#bda6e6" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="800" height="380" fill="url(#nsky)"/>
+    <circle cx="600" cy="96" r="90" fill="url(#moon)" opacity=".5"/>
+    <circle cx="600" cy="96" r="44" fill="#f3eedd"/>
+    <path d="M0 250 Q160 170 300 220 Q460 150 620 215 Q720 190 800 230 V380 H0z" fill="#100e14"/>
+    <path d="M0 310 Q200 270 400 296 Q600 272 800 304 V380 H0z" fill="#08070a"/>
+    <g fill="#060508"><path d="M80 300 l22 -90 22 90z"/><path d="M150 304 l16 -64 16 64z"/><path d="M690 300 l22 -90 22 90z"/></g>
+    <ellipse cx="330" cy="292" rx="40" ry="34" fill="#7a4a26"/>
+    <path d="M316 262 h28 l-6 -22 h-16z" fill="#7a4a26"/>
+    <path d="M338 242 q40 -14 70 10 v34" fill="none" stroke="#7a4a26" stroke-width="6"/>
+    <rect x="394" y="284" width="30" height="34" rx="3" fill="#3a2a1c"/>
+    <path d="M300 240 q-10 -30 6 -52 q-14 -24 2 -46" fill="none" stroke="#8d8798" stroke-width="3" opacity=".5"/>
+    <rect x="520" y="296" width="36" height="52" rx="5" fill="#cfd4dc" opacity=".3"/>
+    <rect x="524" y="288" width="28" height="10" rx="2" fill="#8d8798"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Cemetery &amp; Still · West Virginia</p>
+  <h1>Moonshine</h1>
+  <p class="hook">There's another jug where that came from.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>It took a bushel and a half of corn to make a gallon of whiskey.</b> The gallon was worth more and a lot easier to carry over a mountain.</li>
+      <li><b>West Virginia banned alcohol in 1914,</b> almost six years ahead of the country. People just bought it from the man up the holler.</li>
+      <li><b>It could kill you.</b> Lead from car radiators, poison added to stretch it, and stills that blew up.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#word">1 · The Word</a><a href="#tax">2 · The Tax</a><a href="#money">3 · Better Than Money</a><a href="#shake">4 · Shake the Jar</a><a href="#end">5 · What Ended It</a>
+  </nav>
+</div>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+</style>
+<main class="wrap">
+  <section class="ch" id="word">
+    <h2><span>Chapter 1</span>Where the Word Comes From</h2>
+    <p>Not from these mountains. The word "moonshine" turned up in English around 1785, on the south coast of England, for brandy that smugglers brought ashore at night.</p>
+    <p>It fit just as well here. A still makes smoke by day and a glow by night, and the safest time to run one, or to carry what it made down the mountain, was after dark with a good moon.</p>
+    <p>The know-how came over the ocean too. Settlers from Scotland, Ireland, Wales and England brought their stills with them, starting in the 1700s. Back home they had made whiskey from barley. Here they had corn.</p>
+  </section>
+
+  <section class="ch" id="tax">
+    <h2><span>Chapter 2</span>The Country's First Tax Fight</h2>
+    <p>Making your own whiskey was not always against the law. What made it a crime was not paying the tax.</p>
+    <p>On March 3, 1791, Congress put a tax on stills and whiskey. It was one of the first taxes the new United States ever laid on its own people. Farmers in the mountains, who turned their corn into whiskey because it was the only way to get it to market, thought it was aimed straight at them.</p>
+    <p>By 1794 they were rioting, in western Pennsylvania and in parts of what is now West Virginia. President George Washington got on a horse and led an army out to stop it.</p>
+    <p class="big">The mountains have been arguing with the tax man about whiskey ever since.</p>
+  </section>
+
+  <section class="ch" id="money">
+    <h2><span>Chapter 3</span>Better Than Money</h2>
+    <p>In a place with almost no cash, whiskey did the job.</p>
+    <p>People traded it for salt and for nails. They paid their taxes with it. Some bought land with it. It kept forever, everybody wanted it, and you could pour out exactly as much as you owed.</p>
+    <p>The still was worth something too. A copper pot and a copper worm were among the most valuable things a mountain family could own, which is one reason raiders took an axe to them.</p>
+  </section>
+
+<style>
+.game{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:0 0 16px}
+.game h3{font-size:19px;margin:0 0 12px}
+.jarbox{display:grid;grid-template-columns:96px 1fr;gap:16px;align-items:center;margin:0 0 14px}
+.jar{width:96px;height:128px;border:3px solid #8d8798;border-top-width:8px;border-radius:8px 8px 14px 14px;position:relative;background:linear-gradient(#0000 22%,#cfd4dc22 22%);overflow:hidden}
+.jar i{position:absolute;top:22%;border:1.5px solid #e9e4d6;border-radius:50%;transform:translateY(-55%);opacity:.9}
+.jar.shaking{animation:shk .5s}
+@keyframes shk{0%,100%{transform:none}20%{transform:translateX(-5px) rotate(-4deg)}40%{transform:translateX(5px) rotate(4deg)}60%{transform:translateX(-4px) rotate(-3deg)}80%{transform:translateX(4px) rotate(3deg)}}
+.see{margin:0;font-size:16px;min-height:76px}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btns button{font:600 16px/1.3 Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 16px;min-height:48px;cursor:pointer;flex:1 1 140px}
+.btns button:hover,.btns button:focus-visible{border-color:var(--acc);outline:0}
+.btns .go{background:color-mix(in srgb,var(--acc) 18%,var(--bg));border-color:var(--acc);flex-basis:100%}
+.verdict{margin:14px 0 0;min-height:52px;font-size:16px}
+</style>
+  <section class="ch" id="shake">
+    <h2><span>Chapter 4</span>Shake the Jar</h2>
+    <p>A moonshiner had no instruments. He had a jar and his eyes.</p>
+    <p>He would shake the jar hard and watch the bubbles that came up on top. Moonshiners called that ring of bubbles the bead. Strong whiskey throws big bubbles that pop almost at once. Weak whiskey makes small ones that sit there.</p>
+    <p>Whiskey came off the still far too strong to drink, as high as 190 proof. He cut it with spring water until the bead looked right, about 100 proof, which is half alcohol.</p>
+    <div class="game">
+      <h3>You're buying. Is this jar strong, or watered down?</h3>
+      <div class="jarbox">
+        <div class="jar" id="jar" aria-hidden="true"></div>
+        <p class="see" id="see" aria-live="polite">Shake it and look at the bead.</p>
+      </div>
+      <div class="btns">
+        <button type="button" class="go" id="shk">Shake the jar</button>
+        <button type="button" id="strong" hidden>It's strong</button>
+        <button type="button" id="weak" hidden>It's watered down</button>
+      </div>
+      <p class="verdict" id="verdict" aria-live="polite"></p>
+    </div>
+    <p>The bead told you how strong it was. It told you nothing about what else was in it. For that, see the tags on our still.</p>
+  </section>
+
+<style>
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+
+<style>
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.6em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px;color:var(--acc)}
+</style>
+  <section class="ch" id="end">
+    <h2><span>Chapter 5</span>What Ended It</h2>
+    <p>The law never did beat the moonshiner. The liquor store did.</p>
+    <ul class="years">
+      <li><b>1923–24</b><span>Officers seize 683 stills in West Virginia in one year.</span></li>
+      <li><b>1933–34</b><span>Prohibition ends, first for the country and then for the state. Legal whiskey goes on sale in state liquor stores, and it is cheap.</span></li>
+      <li><b>1950s</b><span>Counties vote out their own dry laws. Jobs are better. Fewer people need to buy from the man up the holler.</span></li>
+      <li><b>1960s</b><span>Workers building Pipestem State Park find two stills in the gorge, still in use. They destroy them.</span></li>
+      <li><b>1968</b><span>Officers seize 32 stills in the whole state.</span></li>
+    </ul>
+    <p>The recipe changed too. Sugar is quicker than corn, so the later moonshiners used mostly sugar, and old-time corn liquor became a rare thing.</p>
+    <p class="big">Today you can buy "moonshine" in a West Virginia liquor store, made by a licensed distillery, with the tax paid.</p>
+    <p>The old-timers would have had something to say about that.</p>
+  </section>
+</main>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Pipestem Resort State Park</h3><p>A still the law took from a moonshiner is on display at the Nature Center. Down in the Bluestone Gorge, under a rock overhang, the park has set up another one where a real still might have stood.</p><p class="m">Pipestem · about an hour and a quarter south of Dark Holler</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "Moonshine." The word, the settlers, the 1791 tax and the Whiskey Rebellion, barter, running a batch twice, sugar, the decline, licensed distilleries.</li>
+      <li>e-WV, "Revenuers." 683 stills in 1923–24, 32 in 1968, repeal, state liquor stores.</li>
+      <li>National Park Service, "Moonshining on the Bluestone." 190 proof cut to 100, the Pipestem stills, the Nature Center and the gorge.</li>
+      <li>Discovery Channel's explanation of the shake test, as reported in 2021; Wide Open Country. Reading the bead.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Cemetery &amp; Still</h2>
+  <div class="more"><a href="headless.html">The Headless Man</a><a href="cemetery.html">The Family Cemetery</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+(function(){
+  var jar=document.getElementById("jar"),see=document.getElementById("see"),verdict=document.getElementById("verdict"),
+      shk=document.getElementById("shk"),bs=document.getElementById("strong"),bw=document.getElementById("weak");
+  var KINDS=[
+    {strong:true,n:5,size:[16,24],see:"Big bubbles jump up around the edge. Before you can count them, they're gone.",
+     why:"Big bubbles that pop fast mean plenty of alcohol. This one's the real thing, maybe stronger than you want."},
+    {strong:false,n:16,size:[4,8],see:"A fine froth of tiny bubbles. You wait. They're still there.",
+     why:"Small bubbles that hang around mean a lot of water. Somebody stretched this one."},
+    {strong:true,n:8,size:[10,15],see:"A ring of medium bubbles, even all the way around. They hold a second or two, then wink out.",
+     why:"That even ring is the bead a moonshiner aimed for, right around 100 proof. Good whiskey, honestly made."},
+    {strong:false,n:20,size:[3,6],see:"Hardly any bubbles at all, and what's there is small as dust and slow to go.",
+     why:"That's mostly water. He's selling you the creek."}
+  ];
+  var cur=null,last=-1,right=0,tries=0;
+  function shake(){
+    var i;do{i=Math.floor(Math.random()*KINDS.length)}while(i===last);last=i;cur=KINDS[i];
+    jar.innerHTML="";
+    for(var k=0;k<cur.n;k++){var b=document.createElement("i"),s=cur.size[0]+Math.random()*(cur.size[1]-cur.size[0]);
+      b.style.width=b.style.height=s+"px";b.style.left=(2+Math.random()*78)+"%";jar.appendChild(b)}
+    jar.classList.remove("shaking");void jar.offsetWidth;jar.classList.add("shaking");
+    see.textContent=cur.see;verdict.textContent="";
+    bs.hidden=bw.hidden=false;shk.textContent="Shake a different jar";
+  }
+  function answer(saidStrong){
+    if(!cur)return;tries++;var ok=saidStrong===cur.strong;if(ok)right++;
+    verdict.textContent=(ok?"Right. ":"Not this time. ")+cur.why+" ("+right+" of "+tries+" so far.)";
+    cur=null;bs.hidden=bw.hidden=true;
+  }
+  shk.addEventListener("click",shake);
+  bs.addEventListener("click",function(){answer(true)});
+  bw.addEventListener("click",function(){answer(false)});
+})();
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

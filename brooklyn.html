@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What&#39;s in a Name?</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about coal camp names that hid something: the legend of immigrants promised a free ride to Brooklyn, the labor agents and transportation debts that made the legend believable, and two Fayette County mines renamed after deadly explosions. Visitors tap cards to see what recruits were promised and what they got. Dark night palette with a brass accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   COLOUR near-black ground, bone ink; the Coal-Camp House accent is scrip brass
+   TYPE Libre Baskerville headlines and quotes, Figtree body
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#dba54a;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#true">Is it true?</a><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A small railroad station at night at the bottom of a steep gorge. The sign on the platform reads Brooklyn. A train's headlamp shines down the track.">
+    <defs>
+      <linearGradient id="bsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0c12"/><stop offset="1" stop-color="#1c1a1c"/></linearGradient>
+      <radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe2a0"/><stop offset=".3" stop-color="#dba54a" stop-opacity=".6"/><stop offset="1" stop-color="#dba54a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="800" height="380" fill="url(#bsky)"/>
+    <path d="M0 0 L0 300 L180 300 Q150 160 60 60 Q30 20 0 0z" fill="#0d0c0c"/>
+    <path d="M800 0 L800 300 L560 300 Q640 180 720 70 Q770 20 800 0z" fill="#100e0e"/>
+    <path d="M0 300 H800 V380 H0z" fill="#070606"/>
+    <g stroke="#3a322a" stroke-width="3"><path d="M0 330 H800"/><path d="M0 346 H800"/></g>
+    <g stroke="#2a241e" stroke-width="4"><path d="M40 324v28M120 324v28M200 324v28M280 324v28M360 324v28M440 324v28M520 324v28M600 324v28M680 324v28M760 324v28"/></g>
+    <circle cx="70" cy="300" r="90" fill="url(#lamp)"/>
+    <circle cx="70" cy="300" r="9" fill="#fff1c8"/>
+    <rect x="440" y="230" width="230" height="74" fill="#0a0908"/>
+    <path d="M424 232 L555 190 L686 232z" fill="#0a0908"/>
+    <rect x="470" y="256" width="26" height="34" fill="#dba54a" opacity=".45"/>
+    <rect x="610" y="256" width="26" height="48" fill="#060505"/>
+    <rect x="300" y="236" width="120" height="34" rx="2" fill="#e9e2d0"/>
+    <path d="M312 270v34M408 270v34" stroke="#0a0908" stroke-width="5"/>
+    <text x="360" y="260" text-anchor="middle" font-family="Libre Baskerville,serif" font-size="19" letter-spacing="1.5" fill="#17120e">BROOKLYN</text>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Coal-Camp House · Fayette County, 1894 to 1908</p>
+  <h1>What's in a Name?</h1>
+  <p class="hook">Next stop, the rest of the story.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Brooklyn was a coal mine</b> at the bottom of the New River Gorge. People who live nearby say immigrants were offered a free ride to Brooklyn and ended up there, digging coal to earn the fare home.</li>
+      <li><b>Parral and Stuart were two mines near Oak Hill.</b> Explosions killed 23 men in one and 85 in the other. Miners refused to go back in.</li>
+      <li><b>So the company changed the names</b> to Summerlee and Lochgelly. Both are still on the map.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#two">1 · Two Names</a><a href="#true">2 · Is It True?</a><a href="#head">3 · Two Dollars a Head</a><a href="#home">4 · The Ride Home</a><a href="#mines">5 · The Mines</a><a href="#dixon">6 · The Man</a>
+  </nav>
+</div>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:5.4em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px;color:var(--acc)}
+</style>
+<main class="wrap">
+  <section class="ch" id="two">
+    <h2><span>Chapter 1</span>One Place, Two Names</h2>
+    <p>The place on the sign had a naming problem from the very start.</p>
+    <p>The first company to dig there, in 1894, was the Finlow Coal Company. It lasted about a year. The post office took its name and kept it.</p>
+    <p>Then the Brooklyn Coal Company took over. The mine and the railroad station became Brooklyn. So a letter went to Finlow, and the train stopped at Brooklyn, and they were the same spot.</p>
+    <ul class="years">
+      <li><b>1899</b><span>72 men work in the mine, and 50 brick ovens bake the coal into coke for steel mills.</span></li>
+      <li><b>1910</b><span>About 166 people live there.</span></li>
+      <li><b>1911</b><span>A new owner, the Scotia Coal and Coke Company, takes over and stays.</span></li>
+      <li><b>1953</b><span>The mine closes.</span></li>
+    </ul>
+    <p>Nobody wrote down why the company picked the name Brooklyn. That left room for a story.</p>
+  </section>
+
+<style>
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+  <section class="ch" id="true">
+    <h2><span>Chapter 2</span>So Is the Story True?</h2>
+    <p>Nobody has ever proved it. Here is what can be said for it and against it.</p>
+    <div class="two">
+      <div><small>For it</small><p>People who live there tell it. Raft guides tell it. It has turned up in print more than once, always the same way: recruiters in New York, a promise of work in Brooklyn, a long train ride.</p></div>
+      <div><small>Against it</small><p>No ship's record, letter or court case has been found to back it up. And there is a plainer answer for the name: the mine belonged to the Brooklyn Coal Company.</p></div>
+      <div><small>One thing we can fix</small><p>Some people tell it as a free bus. The camp is older than buses. If it happened, it was a train.</p></div>
+    </div>
+    <p class="big">What makes people believe it is that things very much like it were happening all over West Virginia. Those are on the record.</p>
+  </section>
+
+<style>
+.flip{display:grid;gap:10px;margin:0 0 8px}
+.flip button{font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;text-align:left;cursor:pointer;min-height:92px;display:block;width:100%}
+.flip button:hover,.flip button:focus-visible{border-color:var(--acc);outline:0}
+.flip small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.flip .b{display:none}
+.flip button[aria-pressed="true"]{background:color-mix(in srgb,var(--acc) 14%,var(--panel));border-color:var(--acc)}
+.flip button[aria-pressed="true"] .a{display:none}
+.flip button[aria-pressed="true"] .b{display:block}
+</style>
+  <section class="ch" id="head">
+    <h2><span>Chapter 3</span>Two Dollars a Head</h2>
+    <p>West Virginia's mines and lumber camps needed far more workers than the state had. So companies hired labor agents, men who waited in port cities like New York, Baltimore and Philadelphia and signed up immigrants as they arrived.</p>
+    <p>The agent was paid for each man he delivered. One 1903 contract set the price at two dollars a head. He was not paid to be honest.</p>
+    <p>Tap each card to see how it went.</p>
+    <div class="flip" id="flip">
+      <button type="button" aria-pressed="false"><span class="a"><small>What he was told</small>"You'll mine coal for four or five dollars a day."</span><span class="b"><small>What he got</small><b>A different job.</b> A man recruited in England for a coal mine at Scarbro, just south of Oak Hill, said that was the promise. When he got here they put him to work in a sawmill instead. The record doesn't say what the sawmill paid. He was not a sawmill hand, and it was not what he crossed an ocean for.</span></button>
+      <button type="button" aria-pressed="false"><span class="a"><small>What he was told</small>"This is what you'll be paid. Sign here."</span><span class="b"><small>What he got</small><b>Less pay than he was promised.</b> In one 1907 case the recruiter told the men one wage out loud. The paper they signed gave another. Many of them couldn't read English, so they didn't know until payday.</span></button>
+      <button type="button" aria-pressed="false"><span class="a"><small>What he was told</small>"When the officer asks, give this name, and say nobody promised you a job."</span><span class="b"><small>What he got</small><b>A lie to tell the government.</b> It was against the law to bring a foreign worker into the country with a job already arranged. So recruiters hid it. An investigator found that men were given false names for the ship's passenger list and coached on what to say to the immigration officers. The recruiter was protected. The worker was the one who had lied.</span></button>
+      <button type="button" aria-pressed="false"><span class="a"><small>What he was told</small>"Don't worry about the train fare. The company pays."</span><span class="b"><small>What he got</small><b>A debt.</b> The company did pay the fare. Then it wrote the fare down as money he owed. His food, bedding, work clothes and tools went on the same list. He owed weeks of work before he had earned a cent, and he was told he couldn't leave until it was paid.</span></button>
+    </div>
+    <p class="note">Tap a card again to turn it back.</p>
+  </section>
+
+  <section class="ch" id="home">
+    <h2><span>Chapter 4</span>The Ride Home Was Not Free</h2>
+    <p>That last part of the Brooklyn story is the best-proven part of all. Across the state, men who tried to leave were told they couldn't go until they had worked off what they owed. Some camps posted armed guards to make sure.</p>
+    <p>There is a word for holding a person to work off a debt. It is peonage, and it was against federal law.</p>
+    <p><b>Beckley, 1903.</b> A railroad contractor had 23 Italian workers arrested for trying to quit. They spent the night locked in a room at the county courthouse. In the morning they still refused to go back. So he roped six of them together, tied the rope to his mule, and started out of town. Policemen stood and watched. A justice of the peace finally cut the men loose. The contractor was never charged.</p>
+    <p><b>Raleigh County, 1907.</b> Italian workers at a lumber camp got word out to their families. The Italian ambassador in Washington complained to the U.S. Secretary of State, who wrote to West Virginia's governor. The governor sent a man to look. Those workers were sent home to New York and New Jersey. The fare the company had charged them was twelve dollars.</p>
+    <p class="big">Twelve dollars was enough to hold a man in a place he had never meant to go.</p>
+  </section>
+
+  <section class="ch" id="mines">
+    <h2><span>Chapter 5</span>Parral, Stuart and Whipple</h2>
+    <p>Now the other half of the sign. All three of these mines were within a few miles of where you're standing, and all three belonged to the same company.</p>
+    <ul class="years">
+      <li><b>Feb. 8, 1906</b><span><b>Parral.</b> An explosion kills 23 men.</span></li>
+      <li><b>Jan. 29, 1907</b><span><b>Stuart.</b> A miner's open flame sets off gas. Stuart was a shaft mine, which means the only way out was an elevator. Most of the dead were at the bottom of the shaft, waiting for it.</span></li>
+      <li><b>May 1, 1907</b><span><b>Whipple.</b> Another explosion kills 16.</span></li>
+    </ul>
+    <p>That is 124 men in fifteen months.</p>
+    <p>The company found it hard to hire for Parral and Stuart after that. The names had become the problem, so the names were what it changed. Both new ones, Summerlee and Lochgelly, are borrowed from coal country in Scotland.</p>
+    <p>The mines kept working for another fifty years. In time they were dug so far that they met underground.</p>
+  </section>
+
+  <section class="ch" id="dixon">
+    <h2><span>Chapter 6</span>The Man Who Changed the Names</h2>
+    <p>The sign says the company's president picked every juror. His name was Sam Dixon. He ran the New River Company, and he ran Fayette County politics too.</p>
+    <p>Three juries looked into the three explosions. Dixon chose all fifteen jurors, and all fifteen worked for coal companies. All three juries cleared the company.</p>
+    <p>Here is where the two halves of the sign meet.</p>
+    <p>On April 11, 1908, a federal grand jury charged Sam Dixon with peonage. Men recruited in England said they had been held at Scarbro when they tried to leave. One of the men charged alongside him was Albert Felts, of the Baldwin-Felts detective agency.</p>
+    <p>The judge moved the trial to Charleston. He would not allow anyone from Fayette, Raleigh or Kanawha County on the jury. Dixon said he had never paid any man's way here, and had only held men who owed for their room and board.</p>
+    <p class="big">The jury was out for 23 minutes. Not guilty.</p>
+  </section>
+</main>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The names on the road signs</h3><p>Summerlee and Lochgelly are both still communities just outside Oak Hill. Now you know what they used to be called.</p><p class="m">A few minutes' drive from Dark Holler</p></div>
+    <div class="place"><h3>The miners' memorial at Whipple</h3><p>A roadside marker called "Disaster Underground" tells about the explosions, the juries and the renaming. A memorial to the miners stands beside it.</p><p class="m">Whipple Junction, across from the old company store · Route 612</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Kenneth R. Bailey, "A Temptation to Lawlessness: Peonage in West Virginia, 1903-1908," <i>West Virginia History</i> 50 (1991). Labor agents, the two-dollar contract, false names, transportation debt, Beckley 1903, Raleigh County 1907, the Dixon indictment and trial.</li>
+      <li>Abandoned Online, "Brooklyn"; Charleston Gazette-Mail, "Gorge ghost town of Brooklyn"; Atlas Obscura, "Brooklyn Ruins." Finlow and Brooklyn, the owners, 1899 and 1910 figures, the 1953 closing.</li>
+      <li>Historical Marker Database, "Disaster Underground," Whipple Junction. The three explosions, 124 dead, Dixon's fifteen jurors, the renaming.</li>
+      <li>e-WV: The West Virginia Encyclopedia, "Coal Mine Disasters." Stuart, Parral and why the mines were renamed.</li>
+      <li>West Virginia Archives and History, coal mine disaster list (Parral, February 8, 1906); U.S. Mine Rescue Association (Stuart, January 29, 1907).</li>
+      <li>CoalCampUSA, "Summerlee." The mines' later years.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Coal-Camp House</h2>
+  <div class="more"><a href="scrip.html">Paid in Scrip</a><a href="minewars.html">The Mine Wars and Blair Mountain</a><a href="trapperboys.html">Trapper Boys</a><a href="whipple.html">The Whipple Company Store</a><a href="hawksnest.html">Hawks Nest</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+document.getElementById("flip").addEventListener("click",function(e){
+  var b=e.target.closest("button");if(!b)return;
+  b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true");
+});
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

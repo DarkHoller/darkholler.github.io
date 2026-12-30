@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Family Cemetery</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about old family cemeteries in the mountains. Visitors tap gravestone carvings to learn what each one means, read how certain plants mark forgotten graves, check off graveyard superstitions they have broken, and learn the state law that lets families visit graves on private land. Dark night palette with a lilac accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   Each chapter says what it is about in its first sentence.
+   COLOUR near-black ground, bone ink; the Cemetery & Still accent is lilac
+   TYPE Libre Baskerville headlines and quotes, Figtree body
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#bda6e6;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#stones">Read a stone</a><a href="#luck">Test your luck</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A small family graveyard on a hilltop at dusk, with a few leaning headstones, one tall cedar tree and a low iron fence.">
+    <defs><linearGradient id="csky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b0b13"/><stop offset=".7" stop-color="#241d30"/><stop offset="1" stop-color="#4a3a5c"/></linearGradient></defs>
+    <rect width="800" height="380" fill="url(#csky)"/>
+    <path d="M0 380 V300 Q200 180 400 170 Q600 180 800 300 V380z" fill="#0c0a0f"/>
+    <path d="M520 190 l26 -120 26 120z M528 150 l18 -84 18 84z" fill="#060508"/>
+    <rect x="542" y="186" width="8" height="18" fill="#060508"/>
+    <g fill="#2a2632">
+      <path d="M300 214 v-40 a16 16 0 0 1 32 0 v40z"/>
+      <path d="M360 206 v-34 a14 14 0 0 1 28 0 v34z" transform="rotate(-7 374 190)"/>
+      <path d="M420 204 v-46 h26 v46z" transform="rotate(5 433 180)"/>
+      <path d="M250 228 v-26 a11 11 0 0 1 22 0 v26z"/>
+      <rect x="462" y="190" width="14" height="18"/>
+    </g>
+    <g stroke="#3a3542" stroke-width="2"><path d="M210 246 H600"/><path d="M220 246v-18M250 246v-18M280 246v-18M310 246v-18M340 246v-18M370 246v-18M400 246v-18M430 246v-18M460 246v-18M490 246v-18M520 246v-18M550 246v-18M580 246v-18"/></g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Cemetery &amp; Still · Fayette County</p>
+  <h1>The Family Cemetery</h1>
+  <p class="hook">They've got more to say.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Mountain families buried their people on their own land,</b> usually on a hill, facing east toward the sunrise.</li>
+      <li><b>The carvings on old stones mean something.</b> A lamb marks a child. A broken chain means the family lost a link.</li>
+      <li><b>On Decoration Day</b> families come back to clean the graves, cover them with flowers and eat dinner among their dead.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#stones">1 · Read a Stone</a><a href="#hill">2 · The Hilltop</a><a href="#plants">3 · The Plants</a><a href="#luck">4 · Your Luck</a><a href="#law">5 · The Law</a>
+  </nav>
+</div>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.game{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:0 0 16px}
+.game h3{font-size:19px;margin:0 0 12px}
+.tiles{display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(132px,1fr))}
+.tiles button{font:600 15px/1.25 Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px 10px 4px 4px;padding:14px 10px;min-height:64px;cursor:pointer;text-align:center}
+.tiles button:hover,.tiles button:focus-visible{border-color:var(--acc);outline:0}
+.tiles button[aria-pressed="true"]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--bg))}
+.means{margin:16px 0 0;padding:4px 0 4px 18px;border-left:3px solid var(--acc);min-height:112px}
+.means b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;margin-bottom:4px}
+.means span{font-size:16px}
+</style>
+<main class="wrap">
+  <section class="ch" id="stones">
+    <h2><span>Chapter 1</span>Read a Stone</h2>
+    <p>The sign on our wall explains five carvings you'll find on old gravestones. Here are eight more. A lot of the people who ordered these stones couldn't read, and a picture said it for them.</p>
+    <div class="game">
+      <h3>Tap a carving to find out what it's telling you.</h3>
+      <div class="tiles" id="tiles">
+        <button type="button" aria-pressed="false" data-k="down">A hand pointing down</button>
+        <button type="button" aria-pressed="false" data-k="clasp">Two hands clasped</button>
+        <button type="button" aria-pressed="false" data-k="stump">A tree stump</button>
+        <button type="button" aria-pressed="false" data-k="column">A broken column</button>
+        <button type="button" aria-pressed="false" data-k="anchor">An anchor</button>
+        <button type="button" aria-pressed="false" data-k="dove">A dove</button>
+        <button type="button" aria-pressed="false" data-k="urn">An urn with a cloth over it</button>
+        <button type="button" aria-pressed="false" data-k="wheat">A sheaf of wheat</button>
+      </div>
+      <div class="means" id="means" aria-live="polite"><b>Start with the hand pointing down.</b><span>It doesn't mean what you'd guess.</span></div>
+    </div>
+    <p>Around 1900, whole gravestones were carved to look like tree trunks, bark and all, some of them right here in West Virginia. Look at the bottom of one and you'll often find stone ferns or ivy. Those stand for life that doesn't end.</p>
+  </section>
+
+  <section class="ch" id="hill">
+    <h2><span>Chapter 2</span>Why the Hilltop?</h2>
+    <p>Family graveyards in these mountains are nearly always up high, on a knob or a ridge. Nobody is completely sure why.</p>
+    <p>Some say it kept the graves above the floods. Some say it put the dead closer to heaven, with the best view of the sunrise on resurrection morning.</p>
+    <p>The West Virginia poet Louise McNeill had a plainer idea. Bottomland was for corn. The hilltop, she joked, was poor ground that wasn't good for raising anything except graves.</p>
+    <p>However they chose the spot, it started with one grave, the first of the family to die on that land. Everybody after was laid in beside them.</p>
+  </section>
+
+<style>
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+  <section class="ch" id="plants">
+    <h2><span>Chapter 3</span>The Plants That Remember</h2>
+    <p>Families planted certain things on graves, and those plants are often still there long after the stones have fallen and the family has moved away. If you know them, you can spot a lost graveyard in the woods.</p>
+    <div class="two">
+      <div><small>Cedar</small><p>An evergreen, for life that goes on. One old cedar standing among younger hardwoods is a sign somebody planted it. Some people believed the tree had powers of its own.</p></div>
+      <div><small>Periwinkle</small><p>A low vine with small purple-blue flowers, also called myrtle. It stays green all year and smothers the weeds, so it was planted to keep a graveyard tidy. It can carpet a whole hillside.</p></div>
+      <div><small>Yucca</small><p>A spiky plant that looks like it belongs in the desert. It is nearly impossible to kill, which is the point.</p></div>
+      <div><small>Daffodils and lilies</small><p>They come back every spring on their own. A patch of daffodils blooming deep in the woods means somebody once knelt there and planted them.</p></div>
+    </div>
+    <p>The last clue is in the ground. A coffin gives way in time, and the earth above it settles. Look for shallow dips about the length of a person, lined up in a row.</p>
+    <p class="big">Periwinkle underfoot, one big cedar, and a row of hollows. You are standing in somebody's family.</p>
+  </section>
+
+<style>
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.checks button{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px 12px 44px;min-height:48px;text-align:left;cursor:pointer;position:relative}
+.checks button::before{content:"";position:absolute;left:14px;top:14px;width:18px;height:18px;border:2px solid var(--soft);border-radius:4px}
+.checks button[aria-pressed="true"]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 14%,var(--bg))}
+.checks button[aria-pressed="true"]::before{border-color:var(--acc);background:var(--acc)}
+.checks button:hover,.checks button:focus-visible{border-color:var(--acc);outline:0}
+.checks small{display:block;color:var(--soft);font-size:14px;margin-top:2px}
+.tally{margin:16px 0 0;min-height:56px;font-family:"Libre Baskerville",serif;font-size:19px;line-height:1.4}
+.reset{margin-top:10px;font:600 15px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer}
+</style>
+  <section class="ch" id="luck">
+    <h2><span>Chapter 4</span>How's Your Luck?</h2>
+    <p>People in the mountains kept a long list of things you must never do around a grave or a funeral. Here are seven of them.</p>
+    <div class="game">
+      <h3>Tap every one you've done.</h3>
+      <ul class="checks" id="checks">
+        <li><button type="button" aria-pressed="false">Breathed normally while passing a graveyard<small>You were supposed to hold your breath, so nothing could get in.</small></button></li>
+        <li><button type="button" aria-pressed="false">Pointed at a funeral procession<small>Bad luck.</small></button></li>
+        <li><button type="button" aria-pressed="false">Whistled in a cemetery<small>It calls the Devil.</small></button></li>
+        <li><button type="button" aria-pressed="false">Taken a flower off a grave<small>Whoever is down there will follow you home.</small></button></li>
+        <li><button type="button" aria-pressed="false">Stepped on a grave<small>Bad luck, and bad manners.</small></button></li>
+        <li><button type="button" aria-pressed="false">Dropped out of a funeral procession before it got there<small>You're next.</small></button></li>
+        <li><button type="button" aria-pressed="false">Left the graveside before the coffin was lowered<small>Another death will follow.</small></button></li>
+      </ul>
+      <p class="tally" id="tally" aria-live="polite">None so far. Either you were raised right or you're not being honest.</p>
+      <button type="button" class="reset" id="reset" hidden>Clear them all</button>
+    </div>
+    <p>There was good luck to be had, too. Rain on a funeral meant the person was bound for heaven, and thunder meant they had already arrived. And dirt from a fresh grave, sprinkled on a wart, was supposed to take it right off.</p>
+  </section>
+
+  <section class="ch" id="law">
+    <h2><span>Chapter 5</span>They're Still Somebody's People</h2>
+    <p>West Virginia has a law about old graveyards on private land, because so much family land has been sold, mined or timbered with the graves still on it.</p>
+    <p>If your people are buried on land that now belongs to someone else, the owner has to let you cross to reach them. The law covers family, descendants and close friends of the dead, and people researching their family history.</p>
+    <p>There are rules going the other way, too. You have to tell the owner ahead of time. You go at a reasonable hour. You walk, unless there is a road and the owner says in writing that you may drive it. And if you break something, you pay for it.</p>
+    <p class="big">In West Virginia, a family's right to visit its dead outlasts its right to the land.</p>
+    <p>So if you come on a graveyard in the woods, with the periwinkle and the cedar and the row of hollows, leave it the way you found it. Somebody may be coming back on Decoration Day with flowers.</p>
+  </section>
+</main>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Any old churchyard</h3><p>Take this page with you. Country churchyards all over Fayette County have stones from the 1800s, and now you can read them.</p><p class="m">Stay on the paths, and don't lean on the stones. Old ones snap.</p></div>
+    <div class="place"><h3>Spring Hill Cemetery</h3><p>A big hilltop cemetery laid out like a park in the 1800s, with every kind of carving on this page and a view over the whole city.</p><p class="m">Charleston · about an hour northwest of Dark Holler</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Gerald Milnes, "Cemeteries," e-WV: The West Virginia Encyclopedia. Hilltops, Louise McNeill, facing east, cedars, the tree-trunk stones, Spring Hill.</li>
+      <li>Oregon Heritage Bulletin 7, "Cemetery Symbols"; Family Tree Magazine; Allen County Public Library; Chicora Foundation; Cave Hill Cemetery. What the carvings mean.</li>
+      <li>Rachel Black, "Pushing Up Yucca... and Other Traditional Cemetery Plants," West Virginia State Historic Preservation Office; West Virginia Explorer on periwinkle and cedar; Society for Historical Archaeology, "Abandoned Burial Grounds."</li>
+      <li>Judy Stewart, "Death and Burial in the Mountains: Superstitions, Customs, Practices," <i>Appalachian Heritage</i>, 1973; Smoky Mountain Living, "Superstition in Southern Appalachia"; and general collections of graveyard beliefs.</li>
+      <li>West Virginia Code, chapter 37, article 13A, "Graves Located upon Privately Owned Lands."</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Cemetery &amp; Still</h2>
+  <div class="more"><a href="moonshine.html">Moonshine</a><a href="headless.html">The Headless Man</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+(function(){
+  var M={
+    down:["God reaching down for the soul.","It looks like bad news, but it's the opposite. It can also mean the death was sudden."],
+    clasp:["Goodbye, or a marriage.","Look at the cuffs. If one sleeve is a man's and one is a woman's, it is a husband and wife."],
+    stump:["A life cut short.","It can also mean he belonged to the Woodmen of the World, a lodge that gave its members a tree-stump stone."],
+    column:["A life cut down in its prime.","Often it marks the head of the family."],
+    anchor:["Hope.","It has nothing to do with boats. Early Christians used the anchor as a hidden cross."],
+    dove:["The soul, at peace.","Also purity, love and the Holy Spirit. You see it a lot on the graves of the young."],
+    urn:["Mourning.","The urn stands for death and the cloth for grief. It was the height of fashion in the 1800s."],
+    wheat:["A long life, brought in like a harvest.","You'll find it on the stones of people who died old."]
+  };
+  var tiles=document.getElementById("tiles"),means=document.getElementById("means");
+  tiles.addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    [].forEach.call(tiles.children,function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+    var m=M[b.dataset.k];means.innerHTML="";
+    var h=document.createElement("b"),s=document.createElement("span");h.textContent=m[0];s.textContent=m[1];means.appendChild(h);means.appendChild(s);
+  });
+
+  var checks=document.getElementById("checks"),tally=document.getElementById("tally"),reset=document.getElementById("reset");
+  var btns=checks.querySelectorAll("button");
+  var SAY=["None so far. Either you were raised right or you're not being honest.",
+    "One. You'll probably be all right.",
+    "Two. Carry a buckeye in your pocket for a while.",
+    "Three. That's about average for a person who has been to a funeral.",
+    "Four. You might hold your breath on the drive home.",
+    "Five. Somebody should have told you sooner.",
+    "Six. We'd keep an eye on the weather.",
+    "All seven. It was nice having you at Dark Holler."];
+  function count(){var n=0;[].forEach.call(btns,function(b){if(b.getAttribute("aria-pressed")==="true")n++});return n}
+  function draw(){var n=count();tally.textContent=SAY[n];reset.hidden=n===0}
+  checks.addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    b.setAttribute("aria-pressed",b.getAttribute("aria-pressed")==="true"?"false":"true");draw();
+  });
+  reset.addEventListener("click",function(){[].forEach.call(btns,function(b){b.setAttribute("aria-pressed","false")});draw()});
+  var h=window.claude&&window.claude.hot;
+  if(h&&h.snapshot)h.snapshot(function(){return{c:[].map.call(btns,function(b){return b.getAttribute("aria-pressed")==="true"?1:0})}});
+  function start(d){if(d&&d.c)[].forEach.call(btns,function(b,i){b.setAttribute("aria-pressed",d.c[i]?"true":"false")});draw()}
+  if(h&&h.ready)h.ready(start);else start(h&&h.data||{});
+})();
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

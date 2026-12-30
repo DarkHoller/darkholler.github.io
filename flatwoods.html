@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Flatwoods Monster</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the 1952 Flatwoods Monster sighting in Braxton County. It names the seven witnesses, tells what happened that night and in New York afterward, lays out the explanations piece by piece, and has a believe-it-or-not vote, places to visit and a source list. Dark night palette with a moss-green accent, like a museum's online companion to an exhibit sign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Same system as the Homestead story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   COLOUR near-black ground, bone ink; the Woods accent is moss green (the Homestead's is haint blue)
+   TYPE Libre Baskerville headlines and quotes, Figtree body (matches the museum signs)
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#101311;--panel:#1a1e1b;--line:#2b312d;--ink:#ece8df;--soft:#a8aea9;--acc:#a9d08e;--deep:#0a0c0b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:56vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(20px,5vw,24px);line-height:1.42}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.who{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.who li{display:grid;grid-template-columns:auto 1fr;gap:12px;align-items:baseline;border-bottom:1px solid var(--line);padding-bottom:10px}
+.who li:last-child{border-bottom:0}
+.who b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:18px}
+.who span{color:var(--soft);font-size:15px;text-align:right}
+.photo{border:1px dashed #3a403b;border-radius:8px;padding:16px;margin:18px 0;font-size:14px;color:var(--soft);background:#141816}
+.photo b{color:var(--ink);display:block;font-weight:600;margin-bottom:2px}
+
+.case{list-style:none;margin:0 0 6px;padding:0;display:grid;gap:12px}
+.case li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.case b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:19px;line-height:1.3;margin-bottom:6px}
+.poll{display:grid;gap:10px;margin:16px 0 6px}
+.poll button{text-align:left;font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;cursor:pointer;position:relative;overflow:hidden}
+.poll button:focus-visible{outline:2px solid var(--acc)}
+.poll .bar{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--acc) 22%,transparent);width:0;transition:width .5s}
+.poll .t{position:relative;display:flex;justify-content:space-between;gap:10px}
+.note{font-size:13px;color:var(--soft)}
+.file{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0 8px}
+.file dl{margin:0 0 14px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:16px}
+.file dt{color:var(--soft)}
+.file dd{margin:0}
+.ask{font-family:"Libre Baskerville",serif;font-size:20px;margin:0 0 12px}
+.vote{display:flex;flex-wrap:wrap;gap:8px}
+.vote button{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid #454c46;border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer}
+.vote button:hover{border-color:var(--acc)}
+.vote button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.vote button[aria-pressed="true"].y{background:var(--acc);border-color:var(--acc);color:var(--deep);font-weight:600}
+.vote button[aria-pressed="true"].m{background:#d8c184;border-color:#d8c184;color:var(--deep);font-weight:600}
+.vote button[aria-pressed="true"].n{background:#e0917a;border-color:#e0917a;color:var(--deep);font-weight:600}
+.after{margin:12px 0 0;font-size:15px;color:var(--soft);min-height:1.5em}
+
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#stories">Stories</a><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 480" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A dark hilltop at dusk. A streak of fire crosses the sky. A small group with a flashlight climbs toward a big oak tree, where two eyes glow in the shadows.">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c1016"/><stop offset=".55" stop-color="#1c2a2a"/><stop offset="1" stop-color="#4a3a2a"/></linearGradient>
+      <linearGradient id="trail" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3b866" stop-opacity="0"/><stop offset="1" stop-color="#f3b866" stop-opacity=".9"/></linearGradient>
+      <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#d8e58a" stop-opacity=".55"/><stop offset="1" stop-color="#d8e58a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="beam" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#f1e7c4" stop-opacity=".5"/><stop offset="1" stop-color="#f1e7c4" stop-opacity="0"/></linearGradient>
+      <filter id="soft"><feGaussianBlur stdDeviation="4"/></filter>
+    </defs>
+    <rect width="800" height="480" fill="url(#sky)"/>
+    <g fill="#e8e2d0" opacity=".7"><circle cx="90" cy="60" r="1.4"/><circle cx="210" cy="110" r="1.1"/><circle cx="330" cy="50" r="1.3"/><circle cx="470" cy="90" r="1"/><circle cx="700" cy="70" r="1.4"/><circle cx="610" cy="140" r="1"/></g>
+    <path d="M760 40 L560 190" stroke="url(#trail)" stroke-width="5" stroke-linecap="round"/>
+    <circle cx="558" cy="192" r="9" fill="#f6c878"/><circle cx="558" cy="192" r="26" fill="#f3b866" opacity=".3" filter="url(#soft)"/>
+    <path d="M0 400 Q200 300 420 290 Q620 280 800 360 V480 H0z" fill="#0b0e0c"/>
+    <g fill="#0b0e0c">
+      <rect x="546" y="210" width="20" height="110"/>
+      <path d="M556 300 q-60-20 -70-70" stroke="#0b0e0c" stroke-width="12" fill="none"/>
+      <ellipse cx="556" cy="190" rx="120" ry="78"/><ellipse cx="480" cy="226" rx="62" ry="44"/><ellipse cx="640" cy="222" rx="66" ry="46"/>
+    </g>
+    <circle cx="545" cy="214" r="34" fill="url(#glow)"/>
+    <ellipse cx="533" cy="214" rx="6" ry="7" fill="#e6ef9a"/><ellipse cx="557" cy="214" rx="6" ry="7" fill="#e6ef9a"/>
+    <path d="M250 352 L520 230 L540 262z" fill="url(#beam)"/>
+    <g fill="#060807">
+      <rect x="236" y="336" width="10" height="30" rx="3"/><circle cx="241" cy="330" r="6"/>
+      <rect x="216" y="342" width="9" height="26" rx="3"/><circle cx="220" cy="337" r="5"/>
+      <rect x="198" y="350" width="8" height="20" rx="3"/><circle cx="202" cy="346" r="4.5"/>
+      <rect x="182" y="352" width="8" height="20" rx="3"/><circle cx="186" cy="348" r="4.5"/>
+      <rect x="164" y="352" width="9" height="24" rx="3"/><circle cx="168" cy="347" r="5"/>
+      <path d="M262 366 q10-10 20-2 l-2 8 h-16z"/>
+    </g>
+  </svg>
+  <span class="ill">Illustration · placeholder for AI art</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Woods · Flatwoods, Braxton County, 1952</p>
+  <h1>The Flatwoods Monster</h1>
+  <p class="hook">They walked up that hill. They ran back down.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>September 12, 1952.</b> Boys playing ball in Flatwoods watch a ball of fire drop behind a hill.</li>
+      <li><b>Seven people climb up to look.</b> The flashlight lands on something ten feet tall, with a blood-red face and glowing eyes. It hisses and glides toward them.</li>
+      <li><b>They run.</b> It has never been seen again.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#seven">1 · The Seven</a><a href="#night">2 · That Night</a><a href="#ny">3 · New York</a><a href="#year">4 · Why 1952</a><a href="#what">5 · What Was It?</a><a href="#japan">6 · Big in Japan</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="seven">
+    <h2><span>Chapter 1</span>The Seven</h2>
+    <p>The sign in the Woods says seven people saw it. Here is who they were.</p>
+    <ul class="who">
+      <li><b>Kathleen May</b><span>a beautician, and a mother</span></li>
+      <li><b>Eddie May</b><span>her son, 13</span></li>
+      <li><b>Freddie May</b><span>her son, 12</span></li>
+      <li><b>Gene Lemon</b><span>17, National Guard</span></li>
+      <li><b>Neil Nunley</b><span>14</span></li>
+      <li><b>Ronnie Shaver</b><span>10</span></li>
+      <li><b>Tommy Hyer</b><span>10</span></li>
+    </ul>
+    <p>And one dog, the Mays' own, named Richie.</p>
+    <p>Eddie, Freddie and Tommy saw the fire come down and ran to tell Mrs. May. She believed them. She sent for Gene Lemon, and up the hill they all went.</p>
+    <p>Gene was out front. He saw two eyes shining in the dark and swung the light toward them. Mrs. May thought at first it was only a possum or a raccoon.</p>
+    <p class="big">Then Gene fell over backward, and everybody ran. The dog ran too, with its tail down.</p>
+    <figure class="qc"><blockquote>"It looked worse than Frankenstein."</blockquote><cite>Kathleen May, 1952</cite></figure>
+  </section>
+
+  <section class="ch" id="night">
+    <h2><span>Chapter 2</span>That Night</h2>
+    <p>Back at the house, some of the boys were sick. Their throats burned and they couldn't keep anything down. Gene Lemon had it worst, and his throat bothered him for weeks.</p>
+    <p>The sheriff was already out that evening, ten miles away, chasing a report of <b>an airplane burning on a hillside</b>. He never found a plane. When he got to Flatwoods he didn't find a monster either.</p>
+    <p>The man who ran the local paper, A. Lee Stewart Jr., talked to the witnesses that night. Then he climbed the hill himself, <b>with a shotgun</b>.</p>
+    <figure class="qc"><blockquote>"People don't make up that kind of story that quickly."</blockquote><cite>A. Lee Stewart Jr., Braxton Democrat, 1952</cite></figure>
+    <p>Not everybody agreed. The state police called it hysteria. By their count, the monster had grown from seven feet tall to seventeen in a single day.</p>
+  </section>
+
+  <section class="ch" id="ny">
+    <h2><span>Chapter 3</span>New York</h2>
+    <p>Within two weeks, Mrs. May and Gene Lemon were in New York City, telling the story on national television.</p>
+    <p>The show had an artist draw the monster from what Mrs. May told him. His drawing is the one the whole world knows: the spade-shaped hood, the round face, the claws.</p>
+    <p class="big">The most famous picture of the Flatwoods Monster was drawn by a man who never set foot in Flatwoods.</p>
+    <p>People close to the story have said ever since that he dressed it up to look scarier than what the seven described.</p>
+    <div class="photo"><b>Photo wanted</b>Kathleen May and Gene Lemon holding the drawing, 1952. The Flatwoods Monster Museum has it. Ask before using.</div>
+  </section>
+
+  <section class="ch" id="year">
+    <h2><span>Chapter 4</span>Why 1952</h2>
+    <p>It helps to know what kind of year it was.</p>
+    <p>That spring, one of the biggest magazines in the country ran a long story asking whether flying saucers were real. The Air Force had an office collecting sightings. The atomic bomb was seven years old.</p>
+    <p>And there was a war on in Korea. <b>Four young men from Braxton County</b> had already died in it.</p>
+    <p>People were looking up, and they were worried about what they'd see.</p>
+  </section>
+
+  <section class="ch" id="what">
+    <h2><span>Chapter 5</span>What Was It?</h2>
+    <p>The Air Force looked into it. So did writers, UFO hunters, and in 2000 a well-known investigator of strange claims, who came to Flatwoods and talked to people who were there. Here is what they came up with, one piece at a time.</p>
+    <ul class="case">
+      <li><small>The ball of fire</small><b>A meteor.</b>One was seen that evening over Maryland, Pennsylvania and West Virginia. It only looked like it landed.</li>
+      <li><small>The pulsing red light</small><b>Airplane beacons.</b>Three of them could be seen from that hilltop any night of the year.</li>
+      <li><small>The skid marks</small><b>A 1942 Chevy pickup.</b>A local man said he drove up that same night to look around and circled through the field.</li>
+      <li><small>The smell</small><b>Grass.</b>A kind that grows all over the county. The first men up the hill didn't notice any smell at all.</li>
+      <li><small>The sickness</small><b>Fright.</b>That was the Air Force's answer. The boy who was sickest was the one who had been out front.</li>
+      <li><small>The monster</small><b>A barn owl on a tree limb.</b>It has a round pale face and eyes that shine in a flashlight. It has long claws. It hisses and screeches, and it glides without a sound. From below, in the dark, nobody could see where it ended.</li>
+    </ul>
+    <p>It's a tidy answer. It also leans on seven people mistaking a bird for something ten feet tall, and the man who made the case admitted the pointed hood doesn't fit an owl very well.</p>
+    <p>The May brothers were boys that night. As old men, they still stood by every word.</p>
+    <div class="file" data-k="flatwoods"><dl><dt>Witnesses</dt><dd>Seven people and one dog</dd><dt>Left behind</dt><dd>Skid marks, a smell, and some very sick boys</dd><dt>Weak spot</dt><dd>A meteor, a pickup truck and a barn owl explain most of it</dd></dl>
+      <p class="ask">Do you believe it?</p>
+      <div class="vote"></div>
+      <p class="after" aria-live="polite"></p>
+    </div>
+
+
+  </section>
+
+  <section class="ch" id="japan">
+    <h2><span>Chapter 6</span>Big in Japan</h2>
+    <p>For a long time, Flatwoods didn't much want to talk about its monster.</p>
+    <p>Japan did. The creature turned up there as toys and figurines, and as the big enemy at the end of several video games. It has a part in a <i>Legend of Zelda</i> game. Years later it walked into <i>Fallout 76</i>, a game set in West Virginia.</p>
+    <p class="big">For years, the Flatwoods Monster was more famous in Tokyo than in Braxton County.</p>
+    <p>Braxton County has caught up. It goes by the Green Monster now, or the Phantom of Flatwoods. Its friends call it Braxxie.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Flatwoods Monster Museum</h3><p>Inside the Braxton County visitors center. It started as one shelf of monster souvenirs and took over the place.</p><p class="m">208 Main Street, Sutton · a little over an hour north of Dark Holler on US 19 · check hours before you go</p></div>
+    <div class="place"><h3>The Monster Chairs</h3><p>Five of them, scattered around the county. Each is ten feet tall, with steps built in so you can climb up and sit. The museum hands out a map.</p><p class="m">Flatwoods, Sutton and Gassaway</p></div>
+    <div class="place"><h3>Flatwoods</h3><p>The signs at the edge of town read "Home of the Green Monster." The hill itself is private land.</p><p class="m">Just off I-79, a few miles north of Sutton</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Joe Nickell, "The Flatwoods UFO Monster," Skeptical Inquirer 24:6 (November/December 2000). The meteor, the beacons, the pickup, the smell, the owl.</li>
+      <li>Roy Wenzl, "The Flatwoods Monster," History.com. The witnesses, A. Lee Stewart, the state police, the Air Force, the Korean War deaths, the May brothers today.</li>
+      <li>Gray Barker, They Knew Too Much About Flying Saucers (1956), chapter on Flatwoods. The seven names and ages; Kathleen May's words.</li>
+      <li>Snopes, "What Was the Flatwoods Monster?" The dog; Gene Lemon's sickness.</li>
+      <li>Clio, "Flatwoods Monster." The sheriff.</li>
+      <li>West Virginia Public Broadcasting, "The W.Va. Monster That Crept Into International Pop Culture." The museum, the chairs, the names.</li>
+      <li>Roadside America, "The Monster That Wouldn't Die"; WV MetroNews (2017). Japan and the video games.</li>
+      <li>Braxton County Convention and Visitors Bureau, "See the Chairs."</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from Dark Holler</h2>
+  <div class="more"><a href="mothman.html">Mothman</a><a href="grafton.html">The Grafton Monster</a><a href="white-things.html">The White Things &amp; Sheepsquatch</a><a href="vegetable-man.html">Vegetable Man</a><a href="ogua.html">The Ogua</a><a href="bat-boy.html">Bat Boy</a><a href="bigfoot.html">Bigfoot in West Virginia</a><a href="ghost.html">The Greenbrier Ghost</a><a href="granny.html">Granny Women &amp; Witch Lore</a><a href="omens.html">Death Omens</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let votes={};try{votes=JSON.parse(localStorage.getItem('cryptid-votes')||'{}')||{}}catch(e){votes={}}
+const f=document.querySelector('.file'),k=f.dataset.k,box=f.querySelector('.vote'),after=f.querySelector('.after');
+const say=()=>{after.textContent=votes[k]==='y'?'One more believer. Your vote is saved for your score.':votes[k]==='m'?'Wise. It was a dark hill. Your vote is saved for your score.':votes[k]==='n'?'Fair enough. Your vote is saved for your score.':''};
+const mk=(v,label)=>{const b=document.createElement('button');b.type='button';b.className=v;b.textContent=label;b.setAttribute('aria-pressed',votes[k]===v);
+  b.addEventListener('click',()=>{votes[k]=v;try{localStorage.setItem('cryptid-votes',JSON.stringify(votes))}catch(e){}box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));say()});return b};
+box.append(mk('y','I believe it'),mk('m','You never know'),mk('n','Not a chance'));say();
+const keys=['flatwoods','mothman','grafton','white','veg','ogua','bat','bigfoot'];const tally=document.createElement('p');tally.className='after';f.append(tally);
+const upd=()=>{const d=keys.filter(x=>votes[x]).length,y=keys.filter(x=>votes[x]==='y').length;tally.textContent=d?('Your score so far: you believe in '+y+' of the '+d+' you have voted on. There are '+keys.length+' in all.'):''};upd();box.addEventListener('click',upd);
+}
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

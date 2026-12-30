@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Something Else Is Down Here</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the spirits coal miners said shared the mine with them: the Tommyknockers and the ghosts of dead miners. It covers what a Tommyknocker looks like, how miners paid them, a West Virginia ghost who asked to be reburied, Big John of Grant Town, and why miners would not go back where a man had died. Visitors answer four questions to see whether the Tommyknockers would look after them. Dark night palette with a pale blue accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   Folklore page: leans toward wonder, never claims more than the sources. Each chapter names its subject in its first sentence.
+   COLOUR near-black ground, bone ink; the Coal Mine accent is the pale blue of a safety-lamp flame
+   TYPE Libre Baskerville headlines and quotes, Figtree body
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#8fc0ea;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#looks">Tommyknockers</a><a href="#quiz">Would they like you?</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A dark mine tunnel held up by timbers. A dinner bucket sits on the floor with a crust of bread beside it. Deep in the wall, two small points of light look out.">
+    <rect width="800" height="380" fill="#08090c"/>
+    <path d="M120 380 L260 110 H540 L680 380z" fill="#121013"/>
+    <path d="M260 110 L330 380 M540 110 L470 380" stroke="#0a090b" stroke-width="3"/>
+    <g stroke="#2e2419" stroke-width="14" stroke-linecap="square"><path d="M214 380 L286 150"/><path d="M586 380 L514 150"/><path d="M272 146 H528"/></g>
+    <g fill="#8fc0ea"><circle cx="604" cy="250" r="3.2"/><circle cx="620" cy="250" r="3.2"/></g>
+    <circle cx="612" cy="250" r="26" fill="#8fc0ea" opacity=".06"/>
+    <rect x="340" y="318" width="44" height="34" rx="6" fill="#4a4f57"/>
+    <path d="M344 318 q18 -22 36 0" fill="none" stroke="#4a4f57" stroke-width="4"/>
+    <path d="M400 346 q14 -10 30 0 q-14 8 -30 0z" fill="#b08a55"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Coal Mine · Cornwall to West Virginia</p>
+  <h1>Something Else Is Down Here</h1>
+  <p class="hook">The ones who knock, and the ones who stayed.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>A mine is full of noises.</b> Miners listened hard, because a crack or a thump could be the only warning before the roof fell.</li>
+      <li><b>Some said the knocking was the Tommyknockers,</b> little spirits in the walls, brought over by miners from Cornwall.</li>
+      <li><b>West Virginia miners told of other company too:</b> white mules, a dead man come back for his tools, a father who led his son to his own body.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#looks">1 · What They Look Like</a><a href="#pay">2 · Paying Them</a><a href="#moved">3 · The Wrong Grave</a><a href="#john">4 · Big John</a><a href="#stay">5 · Why They Stay</a><a href="#quiz">6 · Would They Like You?</a>
+  </nav>
+</div>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<main class="wrap">
+  <section class="ch" id="looks">
+    <h2><span>Chapter 1</span>What a Tommyknocker Looks Like</h2>
+    <p>The Tommyknockers on our sign are only ever heard. But the miners of Cornwall, in the far southwest of England, said they had seen them, and they agreed on the details.</p>
+    <div class="two">
+      <div><small>Size</small><p>About two feet tall.</p></div>
+      <div><small>Face</small><p>A big head, a wrinkled face and white whiskers.</p></div>
+      <div><small>Build</small><p>Long arms, long enough to reach your dinner.</p></div>
+      <div><small>Clothes</small><p>A tiny copy of whatever the miners themselves were wearing.</p></div>
+    </div>
+    <p>A Tommyknocker would help itself to any tool or bite of food you left lying around. That was the price of having one.</p>
+    <p>Miners in other countries had the same neighbors under other names. In Germany they were the little miners, or the mountain ghosts. Some Cornish miners made small clay figures of them, with matchsticks for eyes, and set them up underground to stand guard.</p>
+  </section>
+
+  <section class="ch" id="pay">
+    <h2><span>Chapter 2</span>Paying the Tommyknockers</h2>
+    <p>A Tommyknocker expected to be paid, and the pay was food.</p>
+    <p>A Cornish miner's dinner was a pasty, a meat pie folded shut so he could eat it out of his hand. It was his pepperoni roll. He never finished it. The last bite went into the dark for the Tommyknockers, as thanks for the last warning and a down payment on the next one.</p>
+    <p>Cornish miners were the best in the world at hard-rock mining, and American mine owners hired every one they could get. The owners learned that the Tommyknockers came with them.</p>
+    <p class="big">In 1956 a big mine in California shut down. Before the owners sealed it, the miners asked them to wait, so the Tommyknockers could get out and find work in another mine.</p>
+    <p>The owners waited.</p>
+    <p>Back in 1929, when there was talk of putting radios in mines, a miner wrote to a newspaper to complain. There weren't many Tommyknockers left, he said, and the noise would scare off the last of them.</p>
+  </section>
+
+  <section class="ch" id="moved">
+    <h2><span>Chapter 3</span>The Man in the Wrong Grave</h2>
+    <p>This ghost story was printed in a West Virginia newspaper, the Bluefield Daily Telegraph, in 1936. It comes from the Pocahontas coalfield, in the southern part of the state.</p>
+    <p>About thirty years earlier, an explosion had killed a number of men in a mine there. The dead were brought out, named as well as anyone could name them, and buried.</p>
+    <p>Some time afterward, the spirit of one of those miners came to a mine foreman. He had a complaint. The body buried under his name wasn't his.</p>
+    <p>His own body, he said, was still lying near the mouth of the mine. He wanted it found and moved to the cemetery, where it belonged.</p>
+    <p>The newspaper gave the name of a mining company man who could tell more about it. We'd like to imagine that somebody went and looked, and that he got the proper burial he deserved.</p>
+  </section>
+
+  <section class="ch" id="john">
+    <h2><span>Chapter 4</span>Big John</h2>
+    <p>Big John is the best-known mine ghost of Grant Town, in Marion County. That is the same town the story of the blue flame on our wall comes from.</p>
+    <p>A miner rides down into the Grant Town mine by himself. It is quiet. Then he hears something breathing that isn't him.</p>
+    <p>He turns his lamp on it. It is a big man, standing there with no head on his shoulders. He is holding it in his hands.</p>
+    <p>We left Big John off our wall for one reason. The graveyard next door already has a headless man, and we thought two was plenty.</p>
+  </section>
+
+  <section class="ch" id="stay">
+    <h2><span>Chapter 5</span>Why They Stay Where They Fell</h2>
+    <p>Miners in many countries believed that a man killed underground did not leave the spot right away. Nearly every ghost on this page is standing where he died.</p>
+    <p>In the coal mines of Wales, a newspaper wrote in 1894, the men held that a dead miner's spirit stayed near the place until he was properly buried. So when a man was killed, work stopped. Nobody went back down until after the funeral.</p>
+    <p>That may be what is behind the dark box on our sign, about companies shutting the room where a man had died until new men came who hadn't heard. It was easier than arguing.</p>
+    <p>And it happened right here. After explosions killed more than a hundred men at the Parral and Stuart mines outside Oak Hill, miners would not go back in. The company ended up changing the mines' names.</p>
+    <p class="big">A coal company could fight a union. It had a much harder time with a ghost.</p>
+  </section>
+
+<style>
+.game{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:0 0 16px}
+.q{margin:0 0 16px}
+.q h3{font-size:18px;margin:0 0 8px}
+.opts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr))}
+.opts button{font:600 15px/1.3 Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-height:48px;text-align:left;cursor:pointer}
+.opts button:hover,.opts button:focus-visible{border-color:var(--acc);outline:0}
+.opts button[aria-pressed="true"]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--bg))}
+.verdict{margin:6px 0 0;padding:14px 0 4px 18px;border-left:3px solid var(--acc);font-family:"Libre Baskerville",serif;font-size:19px;line-height:1.45;min-height:96px}
+.again{margin-top:14px;font:600 15px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer}
+</style>
+  <section class="ch" id="quiz">
+    <h2><span>Chapter 6</span>Would the Tommyknockers Look After You?</h2>
+    <p>It's your first shift. Four choices decide how you get along with the neighbors.</p>
+    <div class="game" id="game">
+      <div class="q"><h3>Dinner. There's one bite left.</h3>
+        <div class="opts" data-q="0"><button type="button" aria-pressed="false" data-s="1">Toss it into the dark</button><button type="button" aria-pressed="false" data-s="0">Eat it. You're hungry.</button></div></div>
+      <div class="q"><h3>You hear knocking in the wall.</h3>
+        <div class="opts" data-q="1"><button type="button" aria-pressed="false" data-s="1">Grab your bucket and go</button><button type="button" aria-pressed="false" data-s="0">Knock back and laugh</button></div></div>
+      <div class="q"><h3>Your good pick is missing.</h3>
+        <div class="opts" data-q="2"><button type="button" aria-pressed="false" data-s="1">Shrug. They'll bring it back.</button><button type="button" aria-pressed="false" data-s="0">Cuss the little thieves out loud</button></div></div>
+      <div class="q"><h3>The new man says there's no such thing.</h3>
+        <div class="opts" data-q="3"><button type="button" aria-pressed="false" data-s="1">Tell him to hush, they can hear</button><button type="button" aria-pressed="false" data-s="0">Agree with him</button></div></div>
+      <p class="verdict" id="verdict" aria-live="polite">Answer all four.</p>
+      <button type="button" class="again" id="again" hidden>Start a new shift</button>
+    </div>
+  </section>
+</main>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Beckley Exhibition Coal Mine</h3><p>Partway through the ride, the guide turns off every light. Sit in that dark for ten seconds and listen. Then decide what you think is knocking.</p><p class="m">Beckley · about half an hour south of Dark Holler · open in the warm months</p></div>
+    <div class="place"><h3>The book</h3><p><i>The Telltale Lilac Bush and Other West Virginia Ghost Tales</i>, by Ruth Ann Musick, has a whole chapter of mine ghosts collected from West Virginia miners and their families.</p><p class="m">Still in print</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Eva Smith-Carroll, "Tommy Knockers &amp; Mine Ghosts," AppalachianHistory.net, 2020. What they look like, the clay figures, the 1929 radio complaint, the 1936 Bluefield Daily Telegraph story, the 1894 Welsh belief, and Phil Conley's 1963 Beckley column.</li>
+      <li>CIM Magazine, "Knock Knock, Who's There?" and Wikipedia, "Knocker (folklore)." The pasty, the Cornish miners in America, the 1956 California mine.</li>
+      <li>West Virginia Explorer, July 12, 2024, on Big John of Grant Town.</li>
+      <li>Historical Marker Database, "Disaster Underground," Whipple Junction, for Parral and Stuart.</li>
+      <li>Ruth Ann Musick, <i>The Telltale Lilac Bush</i> (1965), chapter 12, "Mine Ghosts."</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Coal Mine</h2>
+  <div class="more"><a href="layland.html">Waiting at the Mouth of the Mine</a><a href="monongah.html">The Hill of Coal</a><a href="fire.html">The Fire Under the Town</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+(function(){
+  var game=document.getElementById("game"),verdict=document.getElementById("verdict"),again=document.getElementById("again");
+  var ans=[null,null,null,null];
+  var V=["They've taken your pick, your dinner and your left boot. You never do find the boot.",
+    "They don't care for you. Things go missing. You learn to keep one hand on your bucket.",
+    "They're making up their minds. Leave a bigger bite tomorrow.",
+    "They like you. Your tools stay put, and you'll get your knock when you need it.",
+    "They've adopted you. Somewhere in the wall, a very small miner is wearing a jacket just like yours."];
+  function draw(){
+    [].forEach.call(game.querySelectorAll(".opts"),function(g){var q=+g.dataset.q;
+      [].forEach.call(g.children,function(b){b.setAttribute("aria-pressed",ans[q]===+b.dataset.s?"true":"false")})});
+    var done=ans.every(function(a){return a!==null}),left=ans.filter(function(a){return a===null}).length;
+    again.hidden=left===4;
+    if(!done){verdict.textContent=left===4?"Answer all four.":left+" to go.";return}
+    verdict.textContent=V[ans.reduce(function(a,b){return a+b},0)];
+  }
+  game.addEventListener("click",function(e){
+    var b=e.target.closest(".opts button");if(!b)return;
+    ans[+b.parentNode.dataset.q]=+b.dataset.s;draw();
+  });
+  again.addEventListener("click",function(){ans=[null,null,null,null];draw()});
+  var h=window.claude&&window.claude.hot;
+  if(h&&h.snapshot)h.snapshot(function(){return{a:ans}});
+  function start(d){if(d&&d.a&&d.a.length===4)ans=d.a.map(function(x){return x===0||x===1?x:null});draw()}
+  if(h&&h.ready)h.ready(start);else start(h&&h.data||{});
+})();
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

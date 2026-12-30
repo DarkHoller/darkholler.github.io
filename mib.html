@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Men in Black &amp; Indrid Cold</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the Men in Black and Indrid Cold, the smiling stranger a Parkersburg salesman said he met on the highway in 1966. It gives a short recap, the rest of the salesman's story, the first man who said the Men in Black visited him, a real 1967 Air Force letter, a five-question could-you-pass-for-human quiz, the explanations with a reader poll, places to visit and a source list. Dark night palette with a red-orange accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   COLOUR near-black ground, bone ink; the TNT Area accent is red-eye orange
+   TYPE Libre Baskerville headlines and quotes, Figtree body (matches the museum signs)
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#f2805f;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:52vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(20px,5vw,24px);line-height:1.42}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.desc dl{margin:0 0 16px;display:grid;gap:10px}
+.desc dl div{border-left:3px solid var(--acc);padding:1px 0 1px 14px}
+.desc dt{font-size:14px;color:var(--acc)}
+.desc dd{margin:0;font-family:"Libre Baskerville",serif;font-size:18px;line-height:1.4}
+.case{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:12px}
+.case li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.case b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:19px;line-height:1.3;margin-bottom:6px}
+.memo{background:#e9e3d2;color:#22201c;border-radius:4px;padding:18px 20px;margin:20px 0;font-family:"Courier New",Courier,monospace;font-size:15px;line-height:1.5}
+.memo b{display:block;margin-bottom:8px;letter-spacing:.04em}
+.memo p{margin:0 0 8px}
+.memo p:last-child{margin:0}
+.quiz{display:grid;gap:14px;margin:8px 0 6px}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.q p{margin:0 0 10px;font-family:"Libre Baskerville",serif;font-size:18px;line-height:1.35}
+.q div{display:grid;gap:8px}
+.q button,.poll button{text-align:left;font:inherit;color:var(--ink);background:transparent;border:1px solid #4d4740;border-radius:10px;padding:10px 14px;min-height:46px;cursor:pointer}
+.q button:hover{border-color:var(--acc)}
+.q button:focus-visible,.poll button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.q button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--deep);font-weight:600}
+.verdict{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:14px 0 6px;min-height:5.5em}
+.verdict small{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.verdict p{margin:0;font-family:"Libre Baskerville",serif;font-size:19px;line-height:1.4}
+.poll{display:grid;gap:10px;margin:16px 0 6px}
+.poll button{background:var(--panel);border-color:var(--line);position:relative;overflow:hidden}
+.poll .bar{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--acc) 22%,transparent);width:0;transition:width .5s}
+.poll .t{position:relative;display:flex;justify-content:space-between;gap:10px}
+.note{font-size:13px;color:var(--soft)}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0}
+.fact small{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.fact p{margin:0;font-family:"Libre Baskerville",serif;font-size:18px;line-height:1.45}
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#quiz">The test</a><a href="#stories">Stories</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A highway at night. A dark craft shaped like the glass of an old oil lamp hovers over the road. A man in a long coat stands in a truck's headlights.">
+    <defs>
+      <linearGradient id="isky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0b10"/><stop offset=".75" stop-color="#191718"/><stop offset="1" stop-color="#2a1f1a"/></linearGradient>
+      <linearGradient id="ibeam" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f1e7c4" stop-opacity=".55"/><stop offset="1" stop-color="#f1e7c4" stop-opacity="0"/></linearGradient>
+      <radialGradient id="iglow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f2805f" stop-opacity=".35"/><stop offset="1" stop-color="#f2805f" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="800" height="440" fill="url(#isky)"/>
+    <g fill="#e8e2d0" opacity=".6"><circle cx="80" cy="60" r="1.3"/><circle cx="230" cy="36" r="1"/><circle cx="700" cy="56" r="1.3"/><circle cx="640" cy="130" r="1"/><circle cx="380" cy="70" r="1.1"/></g>
+    <path d="M0 330 Q200 280 420 300 Q640 320 800 290 V440 H0z" fill="#100e0d"/>
+    <path d="M0 440 L330 318 L470 318 L800 440z" fill="#0a0908"/>
+    <path d="M400 322 L400 440" stroke="#3a352f" stroke-width="3" stroke-dasharray="18 16"/>
+    <ellipse cx="560" cy="250" rx="110" ry="40" fill="url(#iglow)"/>
+    <g fill="#050505">
+      <path d="M500 250 q0 -70 60 -76 q60 6 60 76z"/>
+      <rect x="486" y="250" width="148" height="12" rx="3"/>
+    </g>
+    <rect x="520" y="236" width="80" height="4" fill="#f2805f" opacity=".7"/>
+    <path d="M160 390 L470 352 L470 410z" fill="url(#ibeam)"/>
+    <g fill="#050505"><path d="M40 420 v-50 q0 -10 10 -10 h60 l20 26 h30 q8 0 8 8 v26z"/><circle cx="70" cy="420" r="12"/><circle cx="142" cy="420" r="12"/></g>
+    <circle cx="166" cy="392" r="4" fill="#f1e7c4"/>
+    <g fill="#060505"><circle cx="446" cy="338" r="9"/><path d="M432 350 h28 l6 70 h-40z"/></g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the TNT Area · Parkersburg and Point Pleasant, 1966 to 1967</p>
+  <h1>Men in Black &amp; Indrid Cold</h1>
+  <p class="hook">This card will not self-destruct. Probably.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>November 2, 1966.</b> A Parkersburg salesman, Woodrow Derenberger, says a strange craft stopped him on the highway and a smiling man named Cold spoke to him without moving his lips.</li>
+      <li><b>Then the visitors came.</b> People who talked about what they'd seen told of men in dark suits who asked odd questions and didn't seem quite human.</li>
+      <li><b>They had tells.</b> Thick-soled shoes, old cars that smelled new, and no idea what a ballpoint pen was.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#cold">1 · The Smiling Man</a><a href="#first">2 · The First One</a><a href="#memo">3 · The Air Force</a><a href="#quiz">4 · The Test</a><a href="#who">5 · Who Were They?</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch desc" id="cold">
+    <h2><span>Chapter 1</span>The Smiling Man, in Full</h2>
+    <p>The sign tells you what the stranger said. Here is everything else Woodrow Derenberger told the police and the TV cameras that week.</p>
+    <dl>
+      <div><dt>Where and when</dt><dd>Interstate 77, a little before 7:30 in the evening</dd></div>
+      <div><dt>The craft</dt><dd>Shaped like the glass of an old kerosene lamp: flat on the bottom, domed on top</dd></div>
+      <div><dt>The man</dt><dd>About six feet tall, olive skin, dark brown hair, a glossy dark blue coat</dd></div>
+      <div><dt>His manner</dt><dd>Smiling, courteous and friendly</dd></div>
+      <div><dt>How long they talked</dt><dd>About ten minutes. Then the craft rose and was gone.</dd></div>
+    </dl>
+    <p>Derenberger went home and called the police. The local papers stayed on the story for about three weeks, and other people came forward to say they had seen a man like that too.</p>
+    <p><b>Where the grin came from.</b> Three weeks before, two boys in Elizabeth, New Jersey, said a very tall man in shiny green coveralls had stood behind a fence and grinned at them. In 1970 the writer John Keel told the two stories side by side.</p>
+    <p class="big">The smiling man from Parkersburg has been called the Grinning Man ever since.</p>
+    <p><b>And then it got bigger.</b> By 1969 Derenberger said he had flown to Cold's planet twice. A book about it, <i>Visitors from Lanulos</i>, came out in 1971. He died in 1990.</p>
+  </section>
+
+  <section class="ch" id="first">
+    <h2><span>Chapter 2</span>The First One They Visited</h2>
+    <p>The Men in Black were not new when they turned up in West Virginia.</p>
+    <p>In 1952 a man named Albert Bender, of Bridgeport, Connecticut, started the International Flying Saucer Bureau. It has been called the first big flying saucer club in the world, and it took off fast.</p>
+    <p>A year later he shut it down. He said three men dressed in black had come to his house. They already knew what was in a report he hadn't published yet, and they wanted it kept that way. He was sick for three days afterward.</p>
+    <figure class="qc"><blockquote>"We advise those engaged in saucer work to please be very cautious."</blockquote><cite>Albert Bender's last word to his members, 1953</cite></figure>
+    <p>One of those members was Gray Barker of West Virginia, who has his own sign in the TNT Area. He turned Bender's story into a book, and the Men in Black have been with us ever since.</p>
+    <p>Bender said nothing more for nine years. Then he moved to California, managed a motel, and started a fan club for Max Steiner, the composer who wrote the music for <i>King Kong</i> and <i>Gone with the Wind</i>. John Wayne, Fred Astaire and Vincent Price all joined.</p>
+    <p class="big">The man the Men in Black told to keep quiet lived to be 94.</p>
+  </section>
+
+  <section class="ch" id="memo">
+    <h2><span>Chapter 3</span>The Air Force Noticed</h2>
+    <p>This part is not a legend.</p>
+    <p>On March 1, 1967, in the middle of the Mothman year, one of the highest-ranking generals in the Air Force sent a letter to every command he had.</p>
+    <div class="memo">
+      <b>SUBJECT: IMPERSONATIONS OF AIR FORCE OFFICERS</b>
+      <p>In plain words: men in uniform have been going to people who saw unidentified flying objects and telling them not to talk about it.</p>
+      <p>They are not ours. If you hear of one, report it to Air Force investigators.</p>
+    </div>
+    <p class="note">Our summary, not the general's wording. The letter was signed by Lt. Gen. Hewitt T. Wheless, Assistant Vice Chief of Staff.</p>
+    <p class="big">So the Air Force's official position was this: somebody is doing it, and it isn't us.</p>
+  </section>
+
+  <section class="ch" id="quiz">
+    <h2><span>Chapter 4</span>Could You Pass for Human?</h2>
+    <p>The sign lists the things that gave the Men in Black away. Let's see how you'd do. Five questions. Answer honestly.</p>
+    <div class="quiz" id="qz"></div>
+    <div class="verdict" aria-live="polite"><small>Your file</small><p id="verdict">Answer all five and we'll open one.</p></div>
+  </section>
+
+  <section class="ch" id="who">
+    <h2><span>Chapter 5</span>Who Were They?</h2>
+    <p>There are four main answers, and every one has somebody behind it.</p>
+    <ul class="case">
+      <li><small>Albert Bender, at first</small><b>Government agents.</b>Secret ones, sent to keep what people knew about flying saucers quiet. That is the version the movies kept.</li>
+      <li><small>Albert Bender, nine years later</small><b>Visitors from another planet.</b>In his own book he said the three men were not from here at all.</li>
+      <li><small>A man who was in on one</small><b>Pranksters.</b>A writer named John Sherwood says that when he was 18, Gray Barker talked him into making up a story about three mysterious "blackmen," and then printed it as true.</li>
+      <li><small>A scholar of folklore</small><b>A very old story in a new suit.</b>A dark stranger turns up, knows too much, and warns you off. People used to tell that one about the Devil.</li>
+    </ul>
+    <p>And sometimes it was just a mix-up. In 1967 John Keel, the writer who collected most of these stories, went looking for a telephone to call a tow truck. The people at the door took him for a Man in Black.</p>
+    <p class="serif" style="font-size:20px;margin-top:20px">Who do you think was knocking?</p>
+    <div class="poll" id="poll"></div>
+    <p class="note">Preview: votes are sample numbers and stay on this device.</p>
+    <div class="fact"><small>He's still out there, sort of</small><p>In 2023 the video game <i>Fallout 76</i>, set in West Virginia, added Indrid Cold as a stranger you can bump into on the road.</p></div>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The Mothman Museum</h3><p>There's a Man in Black standing inside. He doesn't say much.</p><p class="m">Main Street, Point Pleasant · about two hours northwest of Dark Holler</p></div>
+    <div class="place"><h3>The Gray Barker collection</h3><p>The files of the man who gave the Men in Black to the world, flying saucers included.</p><p class="m">The public library in Clarksburg · check hours before you go</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Wikipedia, "Indrid Cold." The highway, the craft, the man, the police, the three weeks of coverage, the New Jersey boys, Lanulos, Fallout 76.</li>
+      <li>Wikipedia, "Albert K. Bender." The bureau, the three men, his warning, the nine years, the motel and the music society.</li>
+      <li>Wikipedia, "Men in black." John Sherwood and Gray Barker; John Keel and the tow truck; the comparison to tales of the Devil.</li>
+      <li>Lt. Gen. Hewitt T. Wheless, U.S. Air Force, letter to all commands, "Impersonations of Air Force Officers," March 1, 1967, as described in testimony to the U.S. House Oversight Committee (November 13, 2024) and in John Keel's papers at johnkeel.com.</li>
+      <li>John A. Keel, The Mothman Prophecies (1975). The tells in the quiz.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the TNT Area</h2>
+  <div class="more"><a href="mothman.html">Mothman and the Silver Bridge</a><a href="barker.html">Gray Barker</a><a href="calls.html">The Calls</a><a href="cornstalk.html">The Curse of Cornstalk</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* The test: each question has a human answer (0) and a Man in Black answer (1). */
+const qs=[
+ ["Somebody hands you a ballpoint pen.",["Click it and sign my name","Stare at it. What a marvelous device."]],
+ ["The waitress sets down a bowl of Jell-O.",["Eat it with a spoon","Pick up the bowl and try to drink it"]],
+ ["Look down. What's on your feet?",["Whatever was by the door","Shoes with very thick rubber soles. Always."]],
+ ["Tell us about your car.",["There are french fries under the seat","It's twenty years old and smells brand new"]],
+ ["A stranger says she saw a flying saucer last night.",["Ask her what it looked like","Tell her she didn't see anything"]]
+];
+const res=["Human. Probably. Carry on.","Mostly human. We'd keep an eye on the shoes.","Mostly human. We'd keep an eye on the shoes.","We have a few questions. Please stay where you are.","We have a few questions. Please stay where you are.","Welcome back, agent. You never saw this page."];
+const ans=qs.map(()=>null),box=document.getElementById('qz'),out=document.getElementById('verdict');
+const show=()=>{const left=ans.filter(a=>a===null).length;out.textContent=left?(left===qs.length?"Answer all five and we'll open one.":left+" to go."):res[ans.reduce((a,b)=>a+b,0)]};
+qs.forEach(([q,opts],i)=>{const d=document.createElement('div');d.className='q';d.innerHTML=`<p>${i+1}. ${esc(q)}</p><div></div>`;
+  opts.forEach((o,v)=>{const b=document.createElement('button');b.type='button';b.textContent=o;b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',()=>{ans[i]=v;d.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));show()});d.lastElementChild.append(b)});
+  box.append(d)});
+show();
+/* The poll: sample numbers until the pages share one address. */
+const opts=[["gov","Government men"],["prank","Pranksters and nerves"],["else","Somebody from somewhere else"],["old","An old story in a new suit"]];
+const base={gov:31,prank:27,else:24,old:18};
+let mine=null;try{mine=localStorage.getItem('mib-vote')}catch(e){}
+const poll=document.getElementById('poll');
+const draw=()=>{const c={...base};if(mine&&c[mine]!=null)c[mine]++;const total=Object.values(c).reduce((a,b)=>a+b,0);
+  poll.innerHTML=opts.map(([k,l])=>{const p=Math.round(c[k]/total*100);return `<button type="button" data-k="${k}" aria-pressed="${mine===k}"><span class="bar" style="width:${mine?p:0}%"></span><span class="t"><span>${esc(l)}${mine===k?' ✓':''}</span><span>${mine?p+'%':''}</span></span></button>`}).join('');
+  poll.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{mine=b.dataset.k;try{localStorage.setItem('mib-vote',mine)}catch(e){}draw()}))};
+draw();
+}
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

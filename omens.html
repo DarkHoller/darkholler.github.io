@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Death Omens</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about Appalachian death omens and what families did when someone died at home. Visitors tap every omen that has happened to them from a list of fifty and see a running count, then read about laying out the dead and sitting up all night, with darker details behind a tap. Dark night palette with haint-blue accents, like a museum's online companion to an exhibit sign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Same system as the Greenbrier Ghost page: lamp-lit night page read after scanning a QR card.
+   COLOUR near-black ground, bone ink, haint blue as the one pop
+   TYPE Libre Baskerville headlines, Figtree body (matches the museum signs)
+   LAYOUT one reading column, 680px. Blocks used here: hero, the omen count (the room's game, taken home), one chapter, darker details behind a tap, sources.
+   Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#111214;--panel:#1b1d21;--line:#2c2f35;--ink:#ece8df;--soft:#a9adb4;--blue:#8cc4d4;--deep:#0b0c0e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--blue)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav a{color:var(--soft);text-decoration:none;font-size:15px}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#stories">Stories</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--blue);margin:0 0 10px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.lede p{margin:0 0 14px}
+</style>
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A cabin wall at night with a stopped clock, a mirror covered by a cloth, and a small bird on the sill of a moonlit window.">
+    <defs>
+      <radialGradient id="lamp" cx="12%" cy="80%" r="60%"><stop offset="0" stop-color="#c98a43" stop-opacity=".45"/><stop offset=".5" stop-color="#5a3a22" stop-opacity=".18"/><stop offset="1" stop-color="#0b0c0e" stop-opacity="0"/></radialGradient>
+      <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1714"/><stop offset="1" stop-color="#0e0d0c"/></linearGradient>
+    </defs>
+    <rect width="800" height="400" fill="url(#wall)"/>
+    <g opacity=".35" stroke="#2a241e" stroke-width="2"><line x1="0" y1="70" x2="800" y2="70"/><line x1="0" y1="160" x2="800" y2="160"/><line x1="0" y1="250" x2="800" y2="250"/><line x1="0" y1="340" x2="800" y2="340"/></g>
+    <rect width="800" height="400" fill="url(#lamp)"/>
+    <rect x="110" y="70" width="110" height="190" rx="6" fill="#2b2018"/><circle cx="165" cy="130" r="40" fill="#d9d2c4" opacity=".8"/>
+    <g stroke="#1a1410" stroke-width="4" stroke-linecap="round"><line x1="165" y1="130" x2="165" y2="102"/><line x1="165" y1="130" x2="184" y2="140"/></g>
+    <line x1="165" y1="176" x2="165" y2="236" stroke="#8a7a5a" stroke-width="4"/><circle cx="165" cy="240" r="10" fill="#8a7a5a"/>
+    <rect x="330" y="60" width="130" height="200" rx="8" fill="#3b2c1f"/>
+    <path d="M318 52 h154 q6 60 -6 120 q-10 60 4 104 q-40 14 -74 0 q-36 12 -74 0 q12-48 2-108 q-10-56 -6-116z" fill="#1c1c1f"/>
+    <path d="M318 52 h154 l-6 20 h-142z" fill="#26262a"/>
+    <rect x="560" y="70" width="170" height="190" fill="#0f1a22" stroke="#2b241d" stroke-width="10"/>
+    <line x1="645" y1="70" x2="645" y2="260" stroke="#2b241d" stroke-width="6"/><line x1="560" y1="165" x2="730" y2="165" stroke="#2b241d" stroke-width="6"/>
+    <circle cx="696" cy="112" r="16" fill="#c7d6dc" opacity=".5"/>
+    <path d="M592 252 q8-22 30-16 l12-8 -4 12 q8 10 -6 14z" fill="#07090a"/>
+  </svg>
+  <span class="ill">Illustration · placeholder for AI art</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Old Homestead · 1880 to 1920</p>
+  <h1>Death Omens</h1>
+  <p class="hook">Everything up here is a warning.</p>
+  <div class="lede">
+    <p>Mountain families read the world for signs that somebody was about to die. A bird in the house. A knock at the door. A dream about a comb.</p>
+    <p>And death, they said, always came in threes.</p>
+  </div>
+</div>
+
+<style>
+.count h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:18px 0 8px}
+.count>p{margin:0 0 16px}
+.grp{background:var(--panel);border:1px solid var(--line);border-radius:10px;margin:0 0 10px;padding:0 16px}
+.grp summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px;font-family:"Libre Baskerville",serif;font-size:19px}
+.grp summary::-webkit-details-marker{display:none}
+.grp summary span{font-family:Figtree,sans-serif;font-size:14px;color:var(--blue);font-variant-numeric:tabular-nums;white-space:nowrap}
+.grp summary:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.grp .lead{font-size:14px;color:var(--soft);margin:0 0 6px}
+.grp ul{list-style:none;margin:0;padding:0 0 10px}
+.grp label{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid var(--line);cursor:pointer}
+.grp input{flex:none;width:22px;height:22px;margin:2px 0 0;accent-color:var(--blue)}
+.grp input:checked+span{color:var(--blue)}
+.grp .tip{font-size:14px;color:var(--soft);margin:0;padding:10px 0 14px;border-top:1px solid var(--line)}
+.tally{position:sticky;bottom:0;z-index:4;background:color-mix(in srgb,var(--deep) 94%,transparent);backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:10px 10px 0 0;padding:12px 16px;margin-top:14px;display:flex;gap:14px;align-items:center}
+.tally b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:34px;line-height:1;color:var(--blue);font-variant-numeric:tabular-nums;min-width:1.2em;text-align:center}
+.tally span{font-size:15px;line-height:1.35}
+.fine{font-size:13px;color:var(--soft);margin:12px 0 0}
+</style>
+<section class="wrap count" id="count">
+  <h2>Count your warnings</h2>
+  <p>Here are fifty of the old signs. Tap every one that has happened to you.</p>
+  <div id="groups"></div>
+  <div class="tally" aria-live="polite"><b id="n">0</b><span id="msg">No warnings yet. Open a list and start counting.</span></div>
+  <p class="fine">Most of these were collected in the mountains of Kentucky, North Carolina and Virginia. The spark from the fire comes from Hardy County, West Virginia. Your count is kept only on this phone.</p>
+</section>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:26px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 6px;text-wrap:balance}
+.ch .sub{font-family:"Libre Baskerville",serif;font-style:italic;color:#d9d4c8;margin:0 0 16px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+details.curtain{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:0 20px;margin:22px 0 6px}
+details.curtain summary{cursor:pointer;list-style:none;padding:18px 0;font-family:"Libre Baskerville",serif;font-size:20px;min-height:44px}
+details.curtain summary::-webkit-details-marker{display:none}
+details.curtain summary::after{content:"＋";float:right;color:var(--blue)}
+details.curtain[open] summary::after{content:"−"}
+.warn{font-size:14px;color:var(--soft);margin:0 0 14px}
+details.curtain ul{padding-left:20px;margin:0 0 18px}
+details.curtain li{margin-bottom:12px}
+</style>
+<main class="wrap">
+  <section class="ch" id="home">
+    <h2>When Death Came Home</h2>
+    <p class="sub">Born in this house. Died in this house.</p>
+    <p>When the signs came true, there was no funeral home to call. The women washed and dressed the body. The men built the coffin and dug the grave.</p>
+    <p>The dead were laid out on a cooling board, which might be a plank, a table or the ironing board. Coins went on the eyes to keep them closed. A cloth tied under the chin kept the mouth shut.</p>
+    <p><b>The clocks were stopped</b> at the hour of death, so another death wouldn't follow too soon.</p>
+    <p><b>The mirrors were covered.</b> Catch your reflection in one, and you'd be next.</p>
+    <p>Then the neighbors came with food and sat up all night with the body, keeping the flies, the rats and the cats away.</p>
+    <p class="big">Cats got watched closest. People said a cat could steal a dead person's soul.</p>
+    <p>Afterward, folks remembered the tokens: the signs that had warned them it was coming.</p>
+    <details class="curtain">
+      <summary>Behind the curtain</summary>
+      <p class="warn">Heads-up: this part describes how bodies were handled at home.</p>
+      <ul>
+        <li><b>In winter, the dead might have to wait.</b> A body could be kept in its coffin in the barn until the ground thawed enough to dig.</li>
+        <li><b>The cooling board had a job to do.</b> Getting a body to lie flat sometimes meant soaking the limbs in warm water, or breaking bones.</li>
+        <li><b>Coffins were often made ahead of time.</b></li>
+      </ul>
+    </details>
+  </section>
+</main>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--blue)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Daniel and Lucy Thomas, Kentucky Superstitions (1920).</li>
+      <li>Blind Pig and the Acorn, "Death Superstitions and Traditions in Appalachia" and "Appalachian Burial Customs &amp; Superstitions."</li>
+      <li>AppalachianHistory.net, "Death, Witches and Superstitions" and "Put the corpse in the barn till spring."</li>
+      <li>North Carolina Ghosts, "Signs and Omens."</li>
+      <li>Judy Stewart, "Death and Burial in the Mountains," Appalachian Heritage 1:3 (1973).</li>
+      <li>John Heatwole, Shenandoah Voices (the Hardy County omen), via Beth Trissel.</li>
+      <li>e-WV: The West Virginia Encyclopedia, funeral customs entry.</li>
+      <li>LitHub, "The Rituals of Death and Dying in Central Appalachia"; AppalachianHistory.net, "An Old Time Appalachian Burial."</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Old Homestead</h2>
+  <div class="more"><a href="ghost.html">The Greenbrier Ghost</a><a href="granny.html">Granny Women &amp; Witch Lore</a><a href="jack.html">Jack Tales &amp; Tailypo</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+{
+const groups=[
+ ["Birds & Beasts","Somebody is about to die if…",[
+  "A bird flies into the house.","A screech owl calls at dusk.","A whippoorwill sings in a tree by the house.","A woodpecker pecks on your roof.","A pigeon flies against the window.","A buzzard flies close to the house.","Birds build a nest with your hair.","A dog howls three nights in a row.","A black dog follows you down the road.","A cow moos after midnight.","A hen lays an egg that's too small.","A thousand-legged worm counts your teeth."],
+  "To hush an owl, take off your shoes and cross them. To call off the egg, throw it over the henhouse roof."],
+ ["Around the House","Somebody is about to die if…",[
+  "A picture falls off the wall.","A clock that quit years ago strikes the hour.","You hear three knocks at the door.","A bell rings all by itself.","A board warps on the porch.","You rock an empty rocking chair.","You hang your hat on a doorknob.","You sweep dirt out the door after dark.","You sweep under a sick person's bed.","You bring your old broom to a new house.","You sneeze at the table.","You start a quilt on a Friday. You won't live to finish it.","The fire throws a spark while you sit up with the sick."],""],
+ ["Dreams & Skies","Somebody is about to die if you dream of the first eight, or go outside and see the rest.",[
+  "A dream of a birth.","A dream of a wedding.","A dream of an angel.","A dream of a coffin.","A dream of a snake.","A dream of a fine-tooth comb.","A dream of a woman with wild, uncombed hair.","A dream of helping somebody get dressed.","A star falls.","You lie on your back and count the stars.","A rainbow bends over a house.","A peach tree blooms twice in one year.","An apple tree falls while it's in bloom."],""],
+ ["At the Burying","There will be another one soon if…",[
+  "You look in a mirror nobody covered.","A dying man calls your name last.","You give a pin to dress the corpse.","You borrow somebody's mourning clothes.","You nick yourself with the razor that shaved the dead.","You see your reflection in the hearse.","The hearse stops in front of your house.","A black cat crosses the procession.","A horse spooks on the way to the grave.","The grave is left open overnight.","You step over a grave.","You shiver for no reason at all."],""]
+];
+const KEY='dh-omens';
+let picked=new Set();
+try{const s=JSON.parse(localStorage.getItem(KEY)||'[]');if(Array.isArray(s))picked=new Set(s.map(Number))}catch(e){}
+const host=document.getElementById('groups'),n=document.getElementById('n'),msg=document.getElementById('msg');
+const counters=[];
+let id=0;
+groups.forEach(([name,lead,items,tip],g)=>{
+  const d=document.createElement('details');d.className='grp';if(g===0)d.open=true;
+  const s=document.createElement('summary');s.append(name);
+  const c=document.createElement('span');s.append(c);d.append(s);
+  const p=document.createElement('p');p.className='lead';p.textContent=lead;d.append(p);
+  const ul=document.createElement('ul');
+  const ids=[];
+  items.forEach(text=>{
+    const my=++id;ids.push(my);
+    const li=document.createElement('li'),lab=document.createElement('label'),box=document.createElement('input'),t=document.createElement('span');
+    box.type='checkbox';box.id='omen-'+my;box.checked=picked.has(my);t.textContent=text;
+    box.addEventListener('change',()=>{box.checked?picked.add(my):picked.delete(my);try{localStorage.setItem(KEY,JSON.stringify([...picked]))}catch(e){}draw()});
+    lab.append(box,t);li.append(lab);ul.append(li);
+  });
+  d.append(ul);
+  if(tip){const t=document.createElement('p');t.className='tip';t.textContent=tip;d.append(t)}
+  counters.push([c,ids]);host.append(d);
+});
+function draw(){
+  counters.forEach(([c,ids])=>{const k=ids.filter(i=>picked.has(i)).length;c.textContent=k+' of '+ids.length});
+  const k=picked.size;n.textContent=k;
+  msg.textContent=k===0?'No warnings yet. Open a list and start counting.':
+    k<3?(k===1?'One warning.':'Two warnings.')+' They come in threes, remember.':
+    k<10?'Warned '+k+' times. Somebody should have sent for the preacher by now.':
+    k<25?'Warned '+k+' times. By the old signs, you’ve been dead for years.':
+    'Warned '+k+' times. Granny would not let you in the house.';
+}
+draw();
+}
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

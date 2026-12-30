@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Sodder Children</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the five Sodder children, who vanished when their family's house near Fayetteville burned on Christmas Eve 1945. It gives the family's background, the night hour by hour, the warnings before the fire, the people who said they saw the children afterward, the fire chief's buried box, the appeals to the FBI and the state, the leads the family chased, the photograph that came in the mail, and how the family kept looking. Plainly told, with no games. Dark night palette with a moss-green accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   This page's one interactive: the admission log as a tap-to-count list (the web twin of the room's intake form).
+   COLOUR near-black ground, bone ink, moss green as the Woods accent
+   TYPE Libre Baskerville headlines, Figtree body. LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#101311;--panel:#1a1e1b;--line:#2b312d;--ink:#ece8df;--soft:#a8aea9;--acc:#a9d08e;--deep:#0a0c0b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px;align-items:center}
+.top nav a{color:var(--soft);text-decoration:none}
+.count{font-size:14px;color:var(--acc);font-weight:600}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.who{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:14px}
+.who li{border-left:3px solid var(--acc);padding:2px 0 2px 14px}
+.who b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:19px;line-height:1.3;margin-bottom:2px}
+.log h3{font-family:Figtree,sans-serif;font-weight:600;font-size:14px;color:var(--acc);margin:18px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid #454c46;border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;text-align:left}
+.chips button:hover{border-color:var(--acc)}
+.chips button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.chips button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--deep);font-weight:600}
+.verdict{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0 8px}
+.verdict small{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.verdict p{margin:0;font-family:"Libre Baskerville",serif;font-size:19px;line-height:1.45}
+.note{font-size:13px;color:var(--soft)}
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+
+.roll{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.roll li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px;font-family:"Libre Baskerville",serif;font-size:19px}
+.roll li:last-child{border-bottom:0}
+.roll span{font-family:Figtree,sans-serif;font-size:15px;color:var(--soft)}
+.clock{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:14px}
+.clock li{display:grid;grid-template-columns:86px 1fr;gap:12px}
+.clock b{color:var(--acc);font-size:15px;font-weight:600;padding-top:2px}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-family:"Libre Baskerville",serif;font-size:clamp(20px,5vw,24px);line-height:1.42}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.care{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.care p{margin:0}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#stories">Stories</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A dark winter road at night. A plain billboard stands on a bank beside it, with five small empty frames in a row.">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1012"/><stop offset="1" stop-color="#1a2520"/></linearGradient></defs>
+    <rect width="800" height="380" fill="url(#sky)"/>
+    <g fill="#e8e2d0" opacity=".6"><circle cx="90" cy="50" r="1.3"/><circle cx="240" cy="90" r="1"/><circle cx="430" cy="40" r="1.3"/><circle cx="620" cy="80" r="1.1"/><circle cx="720" cy="40" r="1.3"/></g>
+    <path d="M0 380 V300 Q200 250 420 262 Q640 274 800 240 V380z" fill="#0a0d0b"/>
+    <rect x="250" y="120" width="300" height="130" fill="#141a16" stroke="#2b312d" stroke-width="3"/>
+    <rect x="290" y="250" width="10" height="40" fill="#0a0d0b"/><rect x="500" y="250" width="10" height="40" fill="#0a0d0b"/>
+    <g fill="#0f1411" stroke="#a9d08e" stroke-opacity=".45" stroke-width="1.5">
+      <rect x="270" y="160" width="40" height="52"/><rect x="325" y="160" width="40" height="52"/><rect x="380" y="160" width="40" height="52"/><rect x="435" y="160" width="40" height="52"/><rect x="490" y="160" width="40" height="52"/>
+    </g>
+    <rect x="270" y="136" width="260" height="6" fill="#2b312d"/><rect x="270" y="224" width="200" height="5" fill="#2b312d"/><rect x="270" y="234" width="150" height="5" fill="#2b312d"/>
+  </svg>
+  <span class="ill">Placeholder · your art or photo goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Woods · near Fayetteville, Christmas Eve 1945</p>
+  <h1>The Sodder Children</h1>
+  <p class="hook">The Sodders never stopped looking.</p>
+  <span class="tag">7-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Christmas Eve, 1945.</b> The Sodder family's house burns to the ground in under an hour. Five of the children are never seen again.</li>
+      <li><b>No bones are found.</b> The state calls it bad wiring and issues five death certificates.</li>
+      <li><b>The family believes the children were taken.</b> They put up a billboard and search for more than forty years.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#family">1 · The Family</a><a href="#night">2 · The Night</a><a href="#before">3 · Before</a><a href="#seen">4 · Sightings</a><a href="#box">5 · The Box</a><a href="#law">6 · The Law</a><a href="#leads">7 · The Leads</a><a href="#photo">8 · The Photograph</a><a href="#after">9 · After</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="family">
+    <h2><span>Chapter 1</span>The Family</h2>
+    <p>George Sodder was born Giorgio Soddu on the island of Sardinia in 1895. He came to America at thirteen. He worked on the railroads in Pennsylvania, then came to West Virginia and built a trucking business, hauling dirt, freight and coal.</p>
+    <p>He married Jennie Cipriani. They had ten children.</p>
+    <p>On Christmas Eve 1945, one son was away in the Army. The other nine were home.</p>
+    <ul class="roll">
+      <li>Maurice<span>14</span></li><li>Martha<span>12</span></li><li>Louis<span>9</span></li><li>Jennie<span>8</span></li><li>Betty<span>5</span></li>
+    </ul>
+    <p>Those five were upstairs. John, 23, George Jr., 16, and Marion, 17, got out. So did Sylvia, who was two and asleep in her parents' room.</p>
+  </section>
+
+  <section class="ch" id="night">
+    <h2><span>Chapter 2</span>The Night, Hour by Hour</h2>
+    <ul class="clock">
+      <li><b>After midnight</b><span>The phone rings. A woman Jennie doesn't know asks for a name Jennie has never heard. There is laughing in the background, and glasses clinking. Jennie tells her she has the wrong house.</span></li>
+      <li><b>On the way back to bed</b><span>The downstairs lights are still on. The curtains are open and the front door is unlocked. Marion is asleep on the sofa. Jennie turns off the lights, closes the curtains, locks the door, and takes it that the younger ones have gone up to bed.</span></li>
+      <li><b>A little later</b><span>Something hits the roof with a bang, then rolls.</span></li>
+      <li><b>About 1 a.m.</b><span>Jennie wakes to smoke. George breaks a window to get back inside and cuts his arm open. He can't see through the smoke. He goes for water to fight the fire, but the rain barrel is frozen solid.</span></li>
+      <li><b>Meanwhile</b><span>Marion runs to a neighbor's to call the fire department. No operator answers. Another neighbor tries from a tavern. No operator answers him either, so he drives into town to find the fire chief.</span></li>
+      <li><b>About 8 a.m.</b><span>The firefighters arrive. The station is two and a half miles away. The house has been ashes for hours.</span></li>
+    </ul>
+    <p>The police later found the woman who made the phone call. She said she had dialed a wrong number.</p>
+  </section>
+
+  <section class="ch" id="before">
+    <h2><span>Chapter 3</span>Before the Fire</h2>
+    <p>The sign in the Woods tells about the insurance salesman who warned George that his house would go up in smoke. Looking back, the family remembered more.</p>
+    <p><b>The man at the fuse boxes.</b> Months earlier a stranger came by looking for work. He walked around back, pointed at the two fuse boxes, and said they were going to cause a fire someday. The power company had just checked the wiring and passed it.</p>
+    <p><b>The man in the car.</b> Before Christmas, a man in a parked car had been seen watching the younger children on their way home from school.</p>
+    <p class="big">And the insurance salesman who made the threat later sat on the coroner's jury that ruled the fire an accident.</p>
+  </section>
+
+  <section class="ch" id="seen">
+    <h2><span>Chapter 4</span>The People Who Said They Saw Them</h2>
+    <p>After the fire, people came forward.</p>
+    <p><b>A woman</b> said she saw the children looking out of a car that drove past while the house was burning.</p>
+    <p><b>A woman at a roadside stop</b> between Fayetteville and Charleston said she served them breakfast the next morning. She remembered a car with Florida plates.</p>
+    <p><b>A woman at a Charleston hotel</b> said she saw four of the five about a week later, with two men and two women. They checked in around midnight. She tried to talk to the children. One of the men said something in Italian, and after that nobody in the group would speak to her.</p>
+    <p><b>A man on a work bus</b> said he had seen balls of fire being thrown onto the roof.</p>
+    <p>And little Sylvia found a hard rubber object in the yard. George decided it was a kind of firebomb.</p>
+  </section>
+
+  <section class="ch" id="box">
+    <h2><span>Chapter 5</span>The Box</h2>
+    <p>Fire Chief F. J. Morris had told the family there was nothing left to find. Later he was said to have told someone a different story: that he had found a heart in the ashes, put it in a dynamite box, and buried it at the site.</p>
+    <p>The Sodders dug up the box and took it to a funeral director.</p>
+    <p class="big">It was beef liver. It had never been near a fire.</p>
+    <p>The rumor in town was that the chief had buried it himself, hoping the family would find it and stop looking.</p>
+  </section>
+
+  <section class="ch" id="law">
+    <h2><span>Chapter 6</span>The Law</h2>
+    <p>In 1947 George and Jennie wrote to the head of the FBI, J. Edgar Hoover. He wrote back that he would like to help, but that this was a local matter and outside his authority.</p>
+    <p>After the 1949 dig, the bones went to the Smithsonian in Washington. Its report said they came from one person, somewhere between sixteen and twenty-two, and had never been in a fire.</p>
+    <p>Two hearings followed in Charleston. The governor and the head of the state police told the Sodders their search was hopeless.</p>
+    <p>The state closed the case.</p>
+  </section>
+
+  <section class="ch" id="leads">
+    <h2><span>Chapter 7</span>The Leads</h2>
+    <p>The reward on the billboard started at $5,000. The family raised it to $10,000. The tips came from all over.</p>
+    <p>A letter from St. Louis said Martha was living in a convent there. A man in a bar in Texas claimed he'd overheard two people talking about a Christmas Eve fire in West Virginia. Somebody in Florida said the children were staying with one of Jennie's relatives.</p>
+    <p>George saw a photograph of schoolchildren in New York and was sure one of the girls was Betty. He went. The girl's parents would not speak to him.</p>
+    <p>He followed them. He always came home without the children.</p>
+  </section>
+
+  <section class="ch" id="photo">
+    <h2><span>Chapter 8</span>The Photograph</h2>
+    <p>The sign mentions a photograph that came in the mail more than twenty years after the fire. It was addressed to Jennie and postmarked in Kentucky. It showed a man in his middle twenties.</p>
+    <p>This is what was written on the back:</p>
+    <figure class="qc"><blockquote>"Louis Sodder. I love brother Frankie. Ilil Boys. A90132 or 35."</blockquote><cite>Nobody has ever worked out what it means.</cite></figure>
+    <p>The Sodders didn't give it to the newspapers. If it was Louis, they were afraid of what might happen to him. They added the man's face to the billboard.</p>
+    <p>Then they hired a detective and sent him to Kentucky.</p>
+    <p class="big">They never heard from him again.</p>
+  </section>
+
+  <section class="ch" id="after">
+    <h2><span>Chapter 9</span>After</h2>
+    <p>Days after the fire, George had covered the cellar hole with five feet of dirt, to make a memorial where the house had stood.</p>
+    <p>George died in 1969. Jennie put a fence around the property and kept adding rooms to the house. She wore black every day until she died in 1989.</p>
+    <p>Sylvia, the two-year-old, was the last of the children who had been there that night. She died in 2021, at seventy-nine, still believing her brothers and sisters got out.</p>
+    <div class="care"><p><b>What nobody knows.</b> Either five children died in that house and the fire left less behind than anyone expected, or somebody took them and five people grew up somewhere under other names. Eighty years on, there is no proof of either one.</p></div>
+    <div class="care"><p><b>If you drive past.</b> The spot is on Route 16 north of Fayetteville. A family lives there now. Please don't stop.</p></div>
+  </section>
+</main>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Karen Abbott, "The Children Who Went Up in Smoke," Smithsonian Magazine, December 25, 2012 (since updated). Nearly everything on this page.</li>
+      <li>Wikipedia, "Sodder children disappearance." The fuse boxes, the noise on the roof.</li>
+      <li>A&amp;E, "The Sodder Children," on the man on the bus and the fire department.</li>
+      <li>West Virginia State Police and fire marshal reports of January 1946, as reported by WBOY, December 2026.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Woods</h2>
+  <div class="more"><a href="asylum.html">The Lunatic Asylum</a><a href="flatwoods.html">The Flatwoods Monster</a><a href="stories.html">Cryptids of West Virginia</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

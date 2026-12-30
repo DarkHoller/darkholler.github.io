@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Lunatic Asylum</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the Trans-Allegheny Lunatic Asylum in Weston. Visitors tap real entries from the hospital's 1864 to 1889 admission log to count how many would have applied to them, then read what the list really was, the Civil War gold taken from the Weston bank, how the huge stone building was made, the 1935 fire, and how the hospital closed and was sold at auction, and the ghost hunters and YouTubers who have investigated it since. Dark night palette with a moss-green accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   This page's one interactive: the admission log as a tap-to-count list (the web twin of the room's intake form).
+   COLOUR near-black ground, bone ink, moss green as the Woods accent
+   TYPE Libre Baskerville headlines, Figtree body. LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#101311;--panel:#1a1e1b;--line:#2b312d;--ink:#ece8df;--soft:#a8aea9;--acc:#a9d08e;--deep:#0a0c0b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px;align-items:center}
+.top nav a{color:var(--soft);text-decoration:none}
+.count{font-size:14px;color:var(--acc);font-weight:600}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.who{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:14px}
+.who li{border-left:3px solid var(--acc);padding:2px 0 2px 14px}
+.who b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:19px;line-height:1.3;margin-bottom:2px}
+.log h3{font-family:Figtree,sans-serif;font-weight:600;font-size:14px;color:var(--acc);margin:18px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid #454c46;border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;text-align:left}
+.chips button:hover{border-color:var(--acc)}
+.chips button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.chips button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--deep);font-weight:600}
+.verdict{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0 8px}
+.verdict small{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.verdict p{margin:0;font-family:"Libre Baskerville",serif;font-size:19px;line-height:1.45}
+.note{font-size:13px;color:var(--soft)}
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><span class="count" id="count" aria-live="polite"></span><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A very long stone building with a tall clock tower in the middle, seen at night. A few windows are lit.">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1012"/><stop offset="1" stop-color="#1a2520"/></linearGradient>
+      <radialGradient id="moon" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#d9e2d2" stop-opacity=".45"/><stop offset="1" stop-color="#d9e2d2" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="800" height="400" fill="url(#sky)"/>
+    <circle cx="150" cy="80" r="90" fill="url(#moon)"/><circle cx="150" cy="80" r="20" fill="#d9e2d2" opacity=".7"/>
+    <g fill="#0a0d0b">
+      <rect x="20" y="250" width="760" height="110"/>
+      <rect x="20" y="232" width="110" height="20"/><rect x="670" y="232" width="110" height="20"/>
+      <rect x="210" y="225" width="90" height="30"/><rect x="500" y="225" width="90" height="30"/>
+      <rect x="350" y="170" width="100" height="190"/>
+      <rect x="378" y="90" width="44" height="82"/>
+      <path d="M372 92 L400 40 L428 92z"/>
+      <rect x="398" y="24" width="4" height="20"/>
+      <rect x="0" y="356" width="800" height="44"/>
+    </g>
+    <circle cx="400" cy="128" r="12" fill="#e8dfb8" opacity=".85"/>
+    <g fill="#e8c888" opacity=".8">
+      <rect x="64" y="280" width="8" height="16"/><rect x="232" y="300" width="8" height="16"/><rect x="560" y="276" width="8" height="16"/><rect x="706" y="304" width="8" height="16"/><rect x="394" y="220" width="10" height="20"/>
+    </g>
+    <g fill="#141a16">
+      <rect x="100" y="278" width="8" height="16"/><rect x="136" y="278" width="8" height="16"/><rect x="172" y="278" width="8" height="16"/><rect x="268" y="278" width="8" height="16"/><rect x="304" y="278" width="8" height="16"/><rect x="470" y="278" width="8" height="16"/><rect x="506" y="278" width="8" height="16"/><rect x="620" y="278" width="8" height="16"/><rect x="656" y="278" width="8" height="16"/><rect x="742" y="278" width="8" height="16"/>
+      <rect x="64" y="310" width="8" height="16"/><rect x="100" y="310" width="8" height="16"/><rect x="136" y="310" width="8" height="16"/><rect x="172" y="310" width="8" height="16"/><rect x="268" y="310" width="8" height="16"/><rect x="304" y="310" width="8" height="16"/><rect x="470" y="310" width="8" height="16"/><rect x="506" y="310" width="8" height="16"/><rect x="560" y="310" width="8" height="16"/><rect x="620" y="310" width="8" height="16"/><rect x="656" y="310" width="8" height="16"/><rect x="742" y="310" width="8" height="16"/>
+    </g>
+  </svg>
+  <span class="ill">Placeholder · your art or photo goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Woods · Weston, Lewis County, 1864 to 1994</p>
+  <h1>The Lunatic Asylum</h1>
+  <p class="hook">The log book runs to 125 reasons. See how many are yours.</p>
+  <span class="tag">6-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>The state hospital at Weston opened in 1864,</b> built for 250 patients. By the 1950s it held more than 2,300.</li>
+      <li><b>Its first log book</b> lists causes like "novel reading" and "bite of a rattle snake."</li>
+      <li><b>In 1952</b> a doctor performed 228 lobotomies in West Virginia's state hospitals in twelve days. Weston closed in 1994. People say it's haunted.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#log">1 · The Log Book</a><a href="#really">2 · What It Really Was</a><a href="#gold">3 · The Gold</a><a href="#stone">4 · The Building</a><a href="#fire">5 · The Fire</a><a href="#end">6 · The End</a><a href="#ghosts">7 · The Ghost Hunters</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch log" id="log">
+    <h2><span>Chapter 1</span>What Would They Have Written Down for You?</h2>
+    <p>Every entry below is copied from the hospital's first log book, 1864 to 1889. The spelling is theirs.</p>
+    <p><b>Tap every one that has ever applied to you.</b></p>
+    <div id="groups"></div>
+    <div class="verdict" aria-live="polite"><small>Your admission</small><p id="verdict"></p></div>
+  </section>
+
+  <section class="ch" id="really">
+    <h2><span>Chapter 2</span>What the List Really Was</h2>
+    <p>It's a funny list. It is also a little misleading, and you ought to know how.</p>
+    <p>Nobody was locked up <i>for</i> reading a novel. When a patient came in, the clerk wrote down what the family or the doctor believed had <b>brought the trouble on</b>. A woman arrived in a bad way, her people said it started with a death in the family, and the book got "Grief."</p>
+    <p>So the list isn't 125 crimes. It's 125 guesses, made by people who had no better way to explain why someone they loved had changed.</p>
+    <p class="big">Read it again that way and "Death of sons in the war" stops being funny.</p>
+    <p>The list was pulled from the log book in 1993 by Marjorie E. Carr, for a pamphlet on the hospital's history. It has been passed around ever since.</p>
+  </section>
+
+  <section class="ch" id="gold">
+    <h2><span>Chapter 3</span>The Gold</h2>
+    <p>The asylum was half built when the Civil War started. Virginia had left the Union, and its government in Richmond wanted the unspent building money back.</p>
+    <p>It was sitting in a bank in Weston. In gold.</p>
+    <p><b>The Union got there first.</b> In June 1861 the 7th Ohio Infantry marched into town and took <b>$27,000 in gold</b> out of the bank. They sent it north to Wheeling.</p>
+    <p class="big">That gold helped pay for the government that became the State of West Virginia.</p>
+    <p>The soldiers camped on the asylum grounds. Both armies held the place at one time or another, and Confederate raiders made off with the building supplies.</p>
+  </section>
+
+  <section class="ch" id="stone">
+    <h2><span>Chapter 4</span>The Building</h2>
+    <p>It is two-tenths of a mile long. Walk from one end to the other and back and you've nearly gone half a mile.</p>
+    <p>Prisoners did the early digging. Then stonemasons were brought in from Germany and Ireland to cut the blue sandstone by hand. The work took twenty-three years. The clock tower, two hundred feet tall, went up in 1871.</p>
+    <p>People in Weston will tell you it's the largest hand-cut stone building in North America, and that only the Kremlin beats it in the whole world. Nobody has measured the Kremlin to check.</p>
+    <p><b>The shape was supposed to be the cure.</b> Asylums of this kind were built long and thin, in stepped wings, so that every room got sunlight and moving air. The idea was that a calm, bright, orderly building would help heal a troubled mind.</p>
+    <p>It was meant to run like its own town, with a farm, a dairy, a waterworks and a cemetery.</p>
+    <p>Then they put nine times too many people in it.</p>
+  </section>
+
+  <section class="ch" id="fire">
+    <h2><span>Chapter 5</span>The Fire</h2>
+    <p>On October 3, 1935, a patient set the building on fire.</p>
+    <p>Six men's wards burned. A cupola came down through the roof. The governor was at the Forest Festival in Elkins when he heard, and he left in a hurry for Weston.</p>
+    <p>The burned wing was rebuilt with federal relief money. For years afterward it was the nicest part of the hospital.</p>
+  </section>
+
+  <section class="ch" id="end">
+    <h2><span>Chapter 6</span>The End, and the Auction</h2>
+    <p>In 1986 the state had a new plan for the old hospital: turn it into a prison. A court said no.</p>
+    <p>Then the families of patients took the state to court. <b>In May 1994 the hospital closed by court order,</b> and the patients moved to a new one across town.</p>
+    <p>The building sat empty for thirteen years.</p>
+    <p>On August 29, 2007, the state put it up for auction. The bidding opened at $500,000. The winner was Joe Jordan, a contractor from Morgantown whose business was tearing out asbestos.</p>
+    <p class="big">He paid $1.5 million, and gave the place back the name it started with.</p>
+    <p>One thing nobody can tell you is how many people died there in 130 years. There is no official count.</p>
+  </section>
+
+  <section class="ch" id="ghosts">
+    <h2><span>Chapter 7</span>The Ghost Hunters</h2>
+    <p>The new owner opened the doors to tours in 2008. The ghost hunters showed up almost at once, and they have not stopped coming.</p>
+    <p><b>Television came first.</b> The crew of <i>Ghost Hunters</i> investigated that same year. Then on the night before Halloween, 2009, the three men of <i>Ghost Adventures</i> had themselves locked inside and broadcast live for <b>seven hours straight</b>. It was the first live investigation they had ever tried. The owner said afterward that the building got more active because of it.</p>
+    <p>A later show, <i>Paranormal Lockdown</i>, sent two investigators in to live there for 72 hours.</p>
+    <p><b>Then came YouTube.</b> Sam and Colby, two of the best-known ghost hunters online, spent a night inside and called it America's most haunted asylum. Plenty of smaller channels have done the same.</p>
+    <p><b>Who they're looking for.</b> The guides have names for the regulars:</p>
+    <ul class="who">
+      <li><b>Lily</b>The little girl on the fourth floor. Visitors leave her toys, and people swear the rubber balls roll on their own. One crew said she followed them up and down the hall while they played her music box.</li>
+      <li><b>Ruth</b>On the first floor. The story is that she couldn't stand men, and threw things at them.</li>
+      <li><b>Big Jim</b>A magazine writer on an overnight hunt set a flashlight on the floor of his room and asked him to turn it on. Her headline says she still can't explain what she saw.</li>
+      <li><b>Slewfoot</b>Said to have been a murderer. Nobody leaves him toys.</li>
+    </ul>
+    <p><b>How they hunt.</b> Mostly with recorders. An investigator asks a question out loud in an empty room, waits, and plays the tape back to listen for an answer. Others carry a "ghost box," a radio that skips through stations so a spirit can pick out words.</p>
+    <p class="big">Does any of it prove anything? Not in a way a scientist would sign off on.</p>
+    <p>A quarter-million square feet of empty stone and old pipes makes plenty of noise by itself. But thousands of people have walked those halls at night, and a good many came out sure they weren't alone.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Trans-Allegheny Lunatic Asylum</h3><p>History tours by day and ghost hunts at night, led by guides dressed as nurses from the 1800s. Some people stay overnight.</p><p class="m">Weston, Lewis County · about an hour and three-quarters north of Dark Holler · check the season before you drive</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>"Reasons for Admission, West Virginia Hospital for the Insane (Weston), October 22, 1864 to December 12, 1889," from the hospital's first log book, as compiled by Marjorie E. Carr (1993), Weston Hospital Collection, West Virginia Archives and History. Reprinted at AppalachianHistory.net.</li>
+      <li>Snopes, "Reasons for Admission to Insane Asylums in the 19th Century," on what the list does and doesn't show.</li>
+      <li>e-WV: The West Virginia Encyclopedia, "Weston State Hospital," by Gerald D. Swick. The building's length, the 1935 fire, the closing.</li>
+      <li>West Virginia Civil War Trails marker, "Trans-Allegheny Lunatic Asylum," Weston. The 7th Ohio and the $27,000 in gold.</li>
+      <li>Wikipedia, "Trans-Allegheny Lunatic Asylum." Prison labor, the stonemasons, the clock tower, the prison plan, the lawsuit, the 2007 auction.</li>
+      <li>Pittsburgh Tribune-Review, on touring the asylum. The Kremlin comparison, as told by a guide.</li>
+      <li>Syfy, Ghost Hunters, "Haunted Asylum"; Travel Channel, Ghost Adventures Live (October 30, 2009) and Aftershocks; Paranormal Lockdown, "Trans-Allegheny Lunatic Asylum."</li>
+      <li>Sam and Colby, "Overnight in America's Most Haunted Asylum."</li>
+      <li>Michael Kleen, "Trans-Allegheny Lunatic Asylum: West Virginia's Dark Tourist Destination" (2020); Washingtonian (October 2018). The named ghosts.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Woods</h2>
+  <div class="more"><a href="flatwoods.html">The Flatwoods Monster</a><a href="stories.html">Cryptids of West Virginia</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+{
+const groups=[
+ ["Habits",["Novel reading","Laziness","Hard study","Egotism","Greediness","Superstition","Bad company","Bad whiskey","Snuff eating for two years","Politics","Over study of religion","Salvation army"]],
+ ["Home and heart",["Grief","Disappointed love","Domestic trouble","Marriage of son","Desertion by husband","Ill treatment by husband","Doubt about mother's ancestors","Parents were cousins","Business nerves","Fever & loss of law suit","Trouble"]],
+ ["The body",["Asthma","Indigestion","Sunstroke","Time of life","Kicked in the head by a horse","Dog bite","Bite of a rattle snake","Women trouble","Imaginary female trouble"]],
+ ["The war",["The war","Death of sons in the war","Explosion of shell nearby","Decoyed into the army","Fighting fire"]]
+];
+let picked=[];try{picked=JSON.parse(localStorage.getItem('asylum-picked')||'[]')||[]}catch(e){picked=[]}
+const host=document.getElementById('groups'),verdict=document.getElementById('verdict'),count=document.getElementById('count');
+const update=()=>{
+  const n=picked.length;
+  count.textContent=n?n+(n===1?' reason':' reasons'):'';
+  verdict.textContent=n===0?'Nothing yet. Tap a few. They would have found something.'
+   :n<=2?'The book has '+n+(n===1?' reason':' reasons')+' for you. You might have talked your way out.'
+   :n<=5?'The book has '+n+' reasons for you. Pack a bag.'
+   :n<=9?'The book has '+n+' reasons for you. They\u2019re holding a bed.'
+   :'The book has '+n+' reasons for you. You\u2019d have had a ward to yourself, if there had been any room.';
+};
+groups.forEach(([name,items])=>{
+  const h=document.createElement('h3');h.textContent=name;host.append(h);
+  const box=document.createElement('div');box.className='chips';host.append(box);
+  items.forEach(t=>{
+    const b=document.createElement('button');b.type='button';b.textContent=t;b.setAttribute('aria-pressed',picked.includes(t));
+    b.addEventListener('click',()=>{const on=!picked.includes(t);picked=on?[...picked,t]:picked.filter(x=>x!==t);b.setAttribute('aria-pressed',on);try{localStorage.setItem('asylum-picked',JSON.stringify(picked))}catch(e){}update()});
+    box.append(b);
+  });
+});
+update();
+}
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

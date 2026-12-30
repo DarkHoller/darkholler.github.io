@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trapper Boys</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about trapper boys, the children who minded ventilation doors in coal mines around 1908. It explains where the name comes from, what the door was for, what a shift was like, the laws that were supposed to stop it, and how one boy in a famous Lewis Hine photograph was finally identified. Visitors can tap through a ten-hour shift at the door. Dark night palette with a brass accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   COLOUR near-black ground, bone ink; the Coal-Camp House accent is scrip brass
+   TYPE Libre Baskerville headlines and quotes, Figtree body
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#dba54a;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#name">Why "trapper"?</a><a href="#shift">Work a shift</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A heavy wooden door in a dark mine tunnel, lit by one small lamp. Chalk drawings of birds cover the boards, with the initials V P in the top corner.">
+    <defs>
+      <radialGradient id="glow" cx=".3" cy=".62" r=".7"><stop offset="0" stop-color="#3a2c1c"/><stop offset=".5" stop-color="#17120e"/><stop offset="1" stop-color="#070605"/></radialGradient>
+      <radialGradient id="fl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe6a8"/><stop offset=".4" stop-color="#dba54a" stop-opacity=".5"/><stop offset="1" stop-color="#dba54a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="800" height="380" fill="url(#glow)"/>
+    <path d="M250 380 V70 H590 V380z" fill="#241b13"/>
+    <g stroke="#120d09" stroke-width="3"><path d="M318 70V380M386 70V380M454 70V380M522 70V380"/></g>
+    <path d="M250 120 H590 M250 320 H590" stroke="#17110c" stroke-width="16"/>
+    <path d="M236 380 V56 H604 V380" fill="none" stroke="#0a0806" stroke-width="18"/>
+    <g fill="none" stroke="#d9d3c4" stroke-width="2.4" stroke-linecap="round" opacity=".85">
+      <path d="M300 190 q16 -16 30 0 q14 -16 30 0"/><path d="M400 170 q14 -14 26 0 q12 -14 26 0"/><path d="M480 220 q16 -16 30 0 q14 -16 30 0"/><path d="M340 250 q12 -12 22 0 q10 -12 22 0"/>
+      <path d="M290 290 h70 M296 300 h54"/>
+    </g>
+    <text x="548" y="104" font-family="Libre Baskerville,serif" font-size="22" fill="#d9d3c4" opacity=".85">V.P.</text>
+    <circle cx="150" cy="300" r="80" fill="url(#fl)"/>
+    <path d="M150 300 q-6 -16 0 -26 q6 10 0 26z" fill="#ffe6a8"/>
+    <rect x="138" y="300" width="24" height="22" rx="3" fill="#0a0806"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Coal-Camp House · West Virginia, 1908</p>
+  <h1>Trapper Boys</h1>
+  <p class="hook">He left his initials on the door.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>A trapper boy sat alone in the dark</b> and opened a door when the coal cars came through, then shut it again.</li>
+      <li><b>In 1908 photographer Lewis Hine</b> went into West Virginia's mines to show the country who was working there. One boy, Vance, had covered his door in chalk birds.</li>
+      <li><b>Hine's pictures helped change the law.</b></li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#name">1 · The Name</a><a href="#door">2 · The Door</a><a href="#shift">3 · A Shift</a><a href="#up">4 · The Next Job</a><a href="#law">5 · The Law</a><a href="#vp">6 · V.P.</a>
+  </nav>
+</div>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(22px,5.6vw,28px);line-height:1.38}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+</style>
+<main class="wrap">
+  <section class="ch" id="name">
+    <h2><span>Chapter 1</span>Why "Trapper"?</h2>
+    <p>It has nothing to do with trapping animals.</p>
+    <p>The doors inside a coal mine were called trap doors, or just traps. The child who minded the trap was the trapper. A boy would say he "trapped" for a living, and the job was called "trapping."</p>
+    <p>The word came over from the coal mines of Britain, where children had been doing the same job since at least the 1840s. Miners here also called them door boys or trap boys.</p>
+  </section>
+
+  <section class="ch" id="door">
+    <h2><span>Chapter 2</span>What the Door Was For</h2>
+    <p>A coal mine has to be fed air. Fans pushed fresh air in from outside, and the doors steered it, down this tunnel and not that one, all the way to where the men were digging.</p>
+    <p>A door left open sent the air the wrong way. Then gas could gather where the men were working, and gas is what blows up a mine.</p>
+    <p>But the coal cars had to get through. So somebody had to sit at each door, open it when a mule and its cars came along, and shut it right behind them.</p>
+    <p class="big">One of the most important safety jobs in the mine went to its youngest worker.</p>
+    <p>In West Virginia, boys as young as nine did it.</p>
+  </section>
+
+<style>
+.game{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:0 0 16px}
+.game h3{font-size:19px;margin:0 0 6px}
+.game .sub{margin:0 0 14px;font-size:15px;color:var(--soft)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:0 0 14px}
+.stats div{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 8px;text-align:center}
+.stats small{display:block;font-size:12px;color:var(--soft)}
+.stats b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+.btns button{font:600 16px/1.3 Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 16px;min-height:48px;cursor:pointer}
+.btns button:hover,.btns button:focus-visible{border-color:var(--acc);outline:0}
+.btns .go{background:color-mix(in srgb,var(--acc) 18%,var(--bg));border-color:var(--acc);flex:1 1 200px}
+.msg{margin:14px 0 0;min-height:50px;font-size:16px}
+</style>
+  <section class="ch" id="shift">
+    <h2><span>Chapter 3</span>A Shift at the Door</h2>
+    <p>Work started at seven in the morning and ended at half past five. A man who studied West Virginia's mines in 1908 asked one trapper how often he opened his door in a day. Sometimes a dozen times, the boy said. Sometimes fifty.</p>
+    <p>The rest of the time he sat. He had one small lamp. He could hear the timbers creak, the cars rattle somewhere off in the dark, and now and then the thud of a blast.</p>
+    <div class="game">
+      <h3>Try a busy day: fifty cars.</h3>
+      <p class="sub">Each tap is one car through the door. Stop whenever you like. He couldn't.</p>
+      <div class="stats">
+        <div><small>Time</small><b id="clk">7:00 a.m.</b></div>
+        <div><small>Doors</small><b id="cnt">0 of 50</b></div>
+        <div><small>Earned</small><b id="pay">0¢</b></div>
+      </div>
+      <div class="btns">
+        <button type="button" class="go" id="go">A car is coming. Open the door.</button>
+        <button type="button" id="again" hidden>Start over</button>
+      </div>
+      <p class="msg" id="msg" aria-live="polite">It is seven o'clock. Sit down. Wait.</p>
+    </div>
+    <p>One boy the investigator met was called Son. He looked about twelve. He had been trapping for more than six years.</p>
+    <p>Another told him he would rather be in school.</p>
+  </section>
+
+  <section class="ch" id="up">
+    <h2><span>Chapter 4</span>The Next Job Up</h2>
+    <p>Trapping was where a boy started. It was not where the danger was.</p>
+    <p>If he did well he was made a driver. Now he had a mule and a string of loaded coal cars to bring out through low tunnels in the dark. It paid better, up to $1.25 a day. It was also how boys got hurt, caught between cars or under them.</p>
+    <p>A driver named Frank was about fourteen and had been in the mine three years when his leg was crushed. He spent a year in the hospital.</p>
+    <p>Other boys shoveled coal beside their fathers, or swept the tracks up top at the tipple, where the coal was dumped into railroad cars.</p>
+    <p class="note">You may have heard of breaker boys, who sat in rows picking slate out of coal. That was Pennsylvania. West Virginia's coal didn't need it.</p>
+  </section>
+
+<style>
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:3.6em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:18px;color:var(--acc)}
+</style>
+  <section class="ch" id="law">
+    <h2><span>Chapter 5</span>"That Lets Us Out"</h2>
+    <p>All of this was against the law, or was supposed to be.</p>
+    <ul class="years">
+      <li><b>1887</b><span>West Virginia says no child under twelve may work in a mine.</span></li>
+      <li><b>1907</b><span>The age is raised to fourteen. If there is any doubt about a boy's age, his parent signs a paper swearing to it.</span></li>
+      <li><b>1919</b><span>The age is raised to sixteen. A national child labor group announces that West Virginia has done the impossible.</span></li>
+    </ul>
+    <p>The paper was the problem. A family that needed the money would swear a twelve-year-old was fourteen. The investigator asked a mine foreman whether boys under fourteen worked for him.</p>
+    <figure class="qc"><blockquote>"Yes, they do; but if they bring an affidavit, that lets us out!"</blockquote><cite>A West Virginia mine foreman, 1908</cite></figure>
+    <p>The boys knew the game too. Lewis Hine met a driver named Harry near Grafton who he guessed was about twelve. Harry didn't want his picture taken. He was afraid someone would see it and make him go to school.</p>
+    <p>Even after 1919, boys went on working in southern West Virginia's mines into the 1930s.</p>
+  </section>
+
+  <section class="ch" id="vp">
+    <h2><span>Chapter 6</span>V.P.</h2>
+    <p>Lewis Hine had been a schoolteacher before he was a photographer. He wrote a few lines about every child he photographed: a name, an age, the pay. For the boy with the birds he wrote down only a first name. Vance.</p>
+    <p>For a hundred and one years that was all anybody knew.</p>
+    <p>Then a man in Massachusetts named Joe Manning, who tracks down the children in Hine's photographs, looked closely at the door. Up in the corner, in among the birds and the warnings, the boy had chalked two letters.</p>
+    <p class="big">V.P.</p>
+    <p>It was enough to find him. His name was Vance Palmer. He was born in 1893, he worked in a mine in Harrison County, and he lived until 1945.</p>
+    <p>Hine never saw the birds or the initials until he developed the picture. Vance never knew that the door he drew on to pass the time would end up in the Library of Congress.</p>
+  </section>
+</main>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The photographs</h3><p>The Library of Congress has put more than 5,000 of Hine's child labor pictures online, free, at full size, each with the notes he wrote about the child. He kept the mine pictures together in an album he called "Coal mines."</p><p><a href="https://www.loc.gov/collections/national-child-labor-committee/?q=trapper">See all the trapper boys</a><br><a href="https://www.loc.gov/collections/national-child-labor-committee/?q=coal+mine+West+Virginia">See Hine's West Virginia coal mine pictures</a></p><p>Or start with ours, and zoom in on Vance's door to find the initials yourself.</p><p class="m"><a href="https://www.loc.gov/item/2018673797/">Vance at his door</a> · <a href="https://www.loc.gov/pictures/item/2018673782/">The Turkey Knob trapper boy</a> · <a href="https://www.loc.gov/collections/national-child-labor-committee/about-this-collection/">The whole collection</a></p></div>
+    <div class="place"><h3>MacDonald</h3><p>The Turkey Knob Mine, where Hine photographed the stooping boy on our sign, was at MacDonald, a few miles from here near Mount Hope.</p><p class="m">Fayette County</p></div>
+    <div class="place"><h3>Beckley Exhibition Coal Mine</h3><p>Ride into a real mine and see for yourself how dark it is with the lamps off.</p><p class="m">Beckley · about half an hour south · open in the warm months</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>E. N. Clopper, <i>Child Labor in West Virginia</i>, National Child Labor Committee pamphlet no. 86, 1908 (West Virginia Archives and History). The trapper's day, Son, Frank, pay, hours, the 1907 law, the foreman.</li>
+      <li>WVU Libraries, "Before the Holiday: Remembering Child Labor in West Virginia," 2018. Hine, his caption for Vance, Joe Manning and the initials, Vance Palmer's dates.</li>
+      <li>Library of Congress, National Child Labor Committee collection. Hine's captions for Vance, the Turkey Knob trapper boy and Harry.</li>
+      <li>e-WV: The West Virginia Encyclopedia, "Coal Mining Methods." Boys as young as nine.</li>
+      <li>Historical Marker Database, "Young Miners," Ashland, McDowell County. The 1887 and 1907 laws, trap boys, boys working into the 1930s.</li>
+      <li>Owen R. Lovejoy, "West Virginia Did the Impossible," <i>West Virginia School Journal</i>, April 1919. The 1919 law.</li>
+      <li>British parliamentary reports on children in mines, 1842, for "trap-doors" and "trappers."</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Coal-Camp House</h2>
+  <div class="more"><a href="scrip.html">Paid in Scrip</a><a href="brooklyn.html">What's in a Name?</a><a href="minewars.html">The Mine Wars and Blair Mountain</a><a href="whipple.html">The Whipple Company Store</a><a href="hawksnest.html">Hawks Nest</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+(function(){
+  var n=0,MAX=50,START=7*60,SPAN=630;
+  var go=document.getElementById("go"),again=document.getElementById("again"),
+      clk=document.getElementById("clk"),cnt=document.getElementById("cnt"),pay=document.getElementById("pay"),msg=document.getElementById("msg");
+  var SAY={1:"Shut it behind them. Sit back down.",3:"Nothing to do now but wait for the next one.",8:"Your lamp lights about as far as you can reach.",14:"You can hear a mule somewhere. Not yours.",20:"Dinner. You eat it here.",27:"Somebody left a piece of chalk.",34:"You've drawn four birds.",41:"The men at the far end are breathing because this door is shut.",47:"Nearly quitting time. You think. There's no clock."};
+  function t(m){var h=Math.floor(m/60),mm=Math.round(m%60);if(mm===60){h++;mm=0}var ap=h>=12?"p.m.":"a.m.";h=h>12?h-12:h;return h+":"+(mm<10?"0":"")+mm+" "+ap}
+  function draw(){
+    clk.textContent=t(START+SPAN*n/MAX);
+    cnt.textContent=n+" of "+MAX;
+    var c=75*n/MAX;pay.textContent=(c%1?c.toFixed(1):c)+"\u00a2";
+    again.hidden=n===0;
+    if(n===0){msg.textContent="It is seven o'clock. Sit down. Wait.";go.textContent="A car is coming. Open the door.";}
+    else if(n>=MAX){msg.textContent="Half past five. Ten and a half hours, fifty doors, seventy-five cents. Same again tomorrow.";go.textContent="Go back in tomorrow";}
+    else{if(SAY[n])msg.textContent=SAY[n];go.textContent="Another car. Open the door.";}
+  }
+  go.addEventListener("click",function(){n=n>=MAX?0:n+1;draw()});
+  again.addEventListener("click",function(){n=0;draw()});
+  var h=window.claude&&window.claude.hot;
+  if(h&&h.snapshot)h.snapshot(function(){return{n:n}});
+  function start(d){n=Math.max(0,Math.min(MAX,(d&&d.n)|0));draw()}
+  if(h&&h.ready)h.ready(start);else start(h&&h.data||{});
+})();
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

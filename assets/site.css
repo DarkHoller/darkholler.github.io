@@ -4,7 +4,7 @@
    TYPE    Libre Baskerville headlines, Figtree text (same as the museum signs)
    LAYOUT  one column, 760px at most. One dark theme on purpose. */
 :root{color-scheme:dark;--bg:#0f1110;--panel:#191b1a;--line:#2c302e;--ink:#ece8df;--soft:#a9ada9;--bone:#e8dfc8;--deep:#090a0a;
-  --homestead:#9cc4d6;--woods:#a9d08e;--tnt:#f0934a;--camp:#dba54a;--cemetery:#bda6e6;--mine:#8fc0ea}
+  --homestead:#8cc4d4;--woods:#a9d08e;--tnt:#f2805f;--camp:#dba54a;--cemetery:#bda6e6;--mine:#8fc0ea}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:64px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
@@ -117,3 +117,12 @@ body.prm .btn.ghost{border-color:#b9a27c}
 .trio{grid-template-columns:repeat(3,1fr);gap:8px}
 .trio .photo{padding:8px;font-size:12px}
 .trio .photo b{display:none}
+
+/* drive tour map */
+.mapbox{background:var(--deep);border:1px solid var(--line);border-radius:12px;padding:8px;margin:0 0 12px}
+.map{display:block;width:100%;height:auto}
+.grp{font-size:21px;margin:22px 0 10px}
+.grp small,.stops small{font-family:Figtree,sans-serif;font-size:13px;color:var(--soft);font-weight:400}
+.stops li{display:flex;gap:12px;align-items:flex-start}
+.pin{flex:none;width:28px;height:28px;border-radius:50%;background:var(--bone);color:var(--deep);font-style:normal;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.pin.dot{width:12px;height:12px;margin:9px 8px 0}

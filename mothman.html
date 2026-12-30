@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mothman and the Silver Bridge</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about Mothman and the 1967 Silver Bridge collapse at Point Pleasant. It gives a short recap, the original description, the first night in more detail, how the town reacted, the engineering of the bridge failure, the explanations, a believe-it-or-not vote, how the monster revived the town, places to visit and a source list. Dark night palette with a red-orange accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   COLOUR near-black ground, bone ink; the TNT Area accent is red-eye orange (Woods is moss green, Homestead haint blue)
+   TYPE Libre Baskerville headlines and quotes, Figtree body (matches the museum signs)
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#f2805f;--deep:#0b0a09;--mid:#d8c184;--no:#93a7b5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:52vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+.desc{margin:22px 0 6px}
+.desc h2{font-size:22px;margin:0 0 6px}
+.desc .from{font-size:14px;color:var(--soft);margin:0 0 14px}
+.desc dl{margin:0;display:grid;gap:10px}
+.desc dl div{border-left:3px solid var(--acc);padding:1px 0 1px 14px}
+.desc dt{font-size:14px;color:var(--acc)}
+.desc dd{margin:0;font-family:"Libre Baskerville",serif;font-size:18px;line-height:1.4}
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(20px,5vw,24px);line-height:1.42}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.told{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0}
+.told small{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.told p{margin:0 0 12px}
+.told p:last-child{margin:0}
+.told .big{margin:14px 0}
+.photo{border:1px dashed #40392f;border-radius:8px;padding:16px;margin:18px 0;font-size:14px;color:var(--soft);background:#171513}
+.photo b{color:var(--ink);display:block;font-weight:600;margin-bottom:2px}
+.steps{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.steps li{border-left:3px solid var(--acc);padding:2px 0 2px 14px}
+.steps b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:18px}
+.case{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:12px}
+.case li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.case b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:19px;line-height:1.3;margin-bottom:6px}
+.file{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:18px 0 8px}
+.file dl{margin:0 0 14px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:16px}
+.file dt{color:var(--soft)}
+.file dd{margin:0}
+.ask{font-family:"Libre Baskerville",serif;font-size:20px;margin:0 0 12px}
+.vote{display:flex;flex-wrap:wrap;gap:8px}
+.vote button{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid #4d4740;border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer}
+.vote button:hover{border-color:var(--acc)}
+.vote button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.vote button[aria-pressed="true"].y{background:var(--acc);border-color:var(--acc);color:var(--deep);font-weight:600}
+.vote button[aria-pressed="true"].m{background:var(--mid);border-color:var(--mid);color:var(--deep);font-weight:600}
+.vote button[aria-pressed="true"].n{background:var(--no);border-color:var(--no);color:var(--deep);font-weight:600}
+.after{margin:12px 0 0;font-size:15px;color:var(--soft);min-height:1.5em}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:3.4em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:18px;color:var(--acc)}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0}
+.fact small{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.fact p{margin:0;font-family:"Libre Baskerville",serif;font-size:18px;line-height:1.45}
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.sec h3.sub{font-family:Figtree,sans-serif;font-weight:600;font-size:15px;color:var(--acc);margin:18px 0 4px}
+.sec h3.sub+p{margin:0 0 10px;font-size:15px;color:var(--soft)}
+.gal{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin:6px 0 10px}
+.gal div{aspect-ratio:4/5;border:1px dashed #40392f;border-radius:10px;background:#171513;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;font-size:14px;color:var(--soft)}
+.gal b{color:var(--ink);font-weight:600;display:block}
+.note{font-size:13px;color:var(--soft)}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#stories">Meet the others</a><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 440" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A dark road at night running past low concrete domes. A car's headlights point down the road. Above it, a wide winged shape with two red eyes.">
+    <defs>
+      <linearGradient id="msky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0b10"/><stop offset=".7" stop-color="#1a1718"/><stop offset="1" stop-color="#2a1f1a"/></linearGradient>
+      <radialGradient id="eye" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ff5a3c" stop-opacity=".7"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></radialGradient>
+      <linearGradient id="lamp" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f1e7c4" stop-opacity=".5"/><stop offset="1" stop-color="#f1e7c4" stop-opacity="0"/></linearGradient>
+    </defs>
+    <rect width="800" height="440" fill="url(#msky)"/>
+    <g fill="#e8e2d0" opacity=".6"><circle cx="70" cy="50" r="1.3"/><circle cx="190" cy="96" r="1"/><circle cx="330" cy="40" r="1.2"/><circle cx="640" cy="60" r="1.3"/><circle cx="730" cy="120" r="1"/><circle cx="520" cy="30" r="1"/></g>
+    <g fill="#15120f"><path d="M0 330 q60 -70 140 0z"/><path d="M560 322 q70 -84 160 0z"/><path d="M690 330 q50 -56 110 0z"/></g>
+    <g fill="#0d0b0a"><path d="M0 440 V300 l30 -70 30 70 V440z"/><path d="M150 440 V310 l24 -56 24 56 V440z"/><path d="M740 440 V290 l30 -76 30 76 V440z"/></g>
+    <path d="M0 440 V326 Q400 300 800 326 V440z" fill="#0a0908"/>
+    <path d="M0 384 Q400 352 800 384" stroke="#2a2622" stroke-width="2" fill="none" stroke-dasharray="26 22"/>
+    <path d="M250 366 L560 344 L560 392z" fill="url(#lamp)"/>
+    <g fill="#050505"><path d="M150 380 q4 -20 30 -22 l30 -2 q20 -18 44 -4 l8 12 q10 2 10 16z"/><circle cx="182" cy="382" r="10"/><circle cx="250" cy="382" r="10"/></g>
+    <circle cx="270" cy="366" r="3.5" fill="#f1e7c4"/>
+    <g fill="#060505">
+      <path d="M430 150 Q360 96 262 120 Q330 136 352 176 Q386 166 418 200z"/>
+      <path d="M470 150 Q540 96 638 120 Q570 136 548 176 Q514 166 482 200z"/>
+      <path d="M426 146 q24 -30 48 0 l-6 120 q-18 16 -36 0z"/>
+    </g>
+    <circle cx="440" cy="158" r="20" fill="url(#eye)"/><circle cx="460" cy="158" r="20" fill="url(#eye)"/>
+    <circle cx="440" cy="158" r="4.5" fill="#ff6a48"/><circle cx="460" cy="158" r="4.5" fill="#ff6a48"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the TNT Area · Point Pleasant, Mason County, 1966 to 1967</p>
+  <h1>Mothman and the Silver Bridge</h1>
+  <p class="hook">He's still got more to tell you.</p>
+  <span class="tag">6-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>November 15, 1966.</b> Two young couples driving in the TNT area see a huge winged figure with glowing red eyes. They say it follows their car at 100 miles an hour.</li>
+      <li><b>For thirteen months,</b> more than a hundred people say they see it too.</li>
+      <li><b>December 15, 1967.</b> The Silver Bridge falls into the Ohio River and 46 people die. After that, the story goes, the sightings stop.</li>
+    </ul>
+  </div>
+  <section class="desc">
+    <h2>The original description</h2>
+    <p class="from">As the two couples gave it to the police and the newspapers, November 1966.</p>
+    <dl>
+      <div><dt>Height</dt><dd>Six to seven feet</dd></div>
+      <div><dt>Shape</dt><dd>"A man with wings"</dd></div>
+      <div><dt>Wings</dt><dd>About ten feet across</dd></div>
+      <div><dt>Eyes</dt><dd>Glowing red</dd></div>
+      <div><dt>Takeoff</dt><dd>Straight up, "like a helicopter"</dd></div>
+      <div><dt>Sound</dt><dd>A squeal, like a record played too fast</dd></div>
+    </dl>
+  </section>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#chevy">1 · The Chevy</a><a href="#town">2 · The Town</a><a href="#link">3 · One Link</a><a href="#what">4 · What Was It?</a><a href="#bills">5 · The Comeback</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="chevy">
+    <h2><span>Chapter 1</span>Four People in a '57 Chevy</h2>
+    <p>The sign names the four. Here is the rest of their night.</p>
+    <p>Roger Scarberry was at the wheel of his black 1957 Chevy. It was late, and they were passing the old power plant in the TNT area, about seven miles north of town.</p>
+    <p>The thing was standing near the road. Roger headed for town as fast as the car would go. It rose into the air and came after them.</p>
+    <p>Linda Scarberry said they were doing 100 to 105 miles an hour down Route 62, and it glided along over the car the whole way.</p>
+    <p>They didn't go to the police. Not at first. They pulled in at the Dairyland downtown and argued about what to do. Linda wanted to report it. Roger and Steve were sure the police would just laugh at them.</p>
+    <p class="big">They ended up at Tiny's Diner, and the call was made from there.</p>
+    <p>Deputy Millard Halstead came out. He had known all four of them for years, and he didn't take them for troublemakers. He could see they were truly frightened.</p>
+    <p>So he drove out to the power plant to look. Nothing was there. But when he switched on his police radio, a loud garbled noise drowned out the dispatcher. It sounded like a record played much too fast.</p>
+    <figure class="qc"><blockquote>"If I had seen it by myself, I wouldn't have said anything."</blockquote><cite>Roger Scarberry</cite></figure>
+  </section>
+
+  <section class="ch" id="town">
+    <h2><span>Chapter 2</span>A Town on Edge</h2>
+    <p>The sign says crowds drove out to look. Some of them brought hunting rifles, and they kept it up for several nights.</p>
+    <p>The stories piled up fast.</p>
+    <ul class="steps">
+      <li><b>The dog.</b>A contractor named Newell Partridge said his television started buzzing one night. He went out with a flashlight, and it caught two red eyes that shone "like bicycle reflectors." His German shepherd, Bandit, ran at them. Partridge found paw prints that went around in circles and then stopped. Bandit never came home.</li>
+      <li><b>The gravediggers.</b>A crew digging a grave that same month said a winged figure as big as a man flew through the trees over their heads.</li>
+      <li><b>The firemen.</b>Two volunteer firemen saw it as well. They called it a very large bird with red eyes.</li>
+    </ul>
+    <div class="told">
+      <small>Were you there?</small>
+      <p>The sign says the schools kept the children inside at recess. We heard that from a tour guide in Point Pleasant, and we're still looking for it in writing.</p>
+      <p>If you went to school in Mason County in 1966, we'd love to hear from you.</p>
+    </div>
+  </section>
+
+  <section class="ch" id="link">
+    <h2><span>Chapter 3</span>One Link</h2>
+    <p>The sign says one cracked link brought the bridge down. Here is how small that crack was.</p>
+    <p>The bridge opened in 1928 and got its name from its shiny aluminum paint. It didn't hang from wire cables the way most big bridges do. It hung from chains made of long steel bars, and each link in the chain was just two bars side by side.</p>
+    <p>The crack was in a bar the investigators called number 330, on the Ohio side. It was <b>about a tenth of an inch deep</b>, and it was down inside the joint, where nobody inspecting the bridge could have seen it.</p>
+    <p>When that bar broke, its partner couldn't hold the load alone. With only two bars to a link, there was nothing left to catch it.</p>
+    <p class="big">A crack a tenth of an inch deep put thirty-two cars and trucks in the river.</p>
+    <p>It was rush hour, ten days before Christmas.</p>
+    <p><b>What came of it.</b> President Johnson ordered an investigation. In 1968, Congress set up the first national program for inspecting bridges. The Silver Bridge had a twin upriver at St. Marys. It was closed at once, and torn down in 1971.</p>
+    <p>Bridges all over the country are inspected on a schedule today because of this one.</p>
+  </section>
+
+  <section class="ch" id="what">
+    <h2><span>Chapter 4</span>What Was It?</h2>
+    <p>The sign gives you the professor's answer, a sandhill crane. He wasn't the only one with a theory.</p>
+    <ul class="case">
+      <li><small>The sheriff</small><b>A heron.</b>Mason County's sheriff, George Johnson, thought people were seeing an unusually large one.</li>
+      <li><small>The farmer</small><b>A snowy owl.</b>A man named Ace Henry shot one in 1966. The papers called it a giant owl, with wings nearly five feet across. It was stuffed, and you can see it today at the Mothman Museum.</li>
+      <li><small>The investigator</small><b>A barred owl.</b>The same man who decided the Flatwoods Monster was a barn owl says this one was an owl too. The red glow, he says, was its eyes catching the light, the way a cat's do in your headlights.</li>
+      <li><small>The writer</small><b>Something much stranger.</b>John Keel, who wrote the book that made Mothman famous, tied it to flying saucers and to visitors from somewhere other than space.</li>
+    </ul>
+    <p>The bird answers all have the same trouble. No heron, crane or owl keeps up with a Chevy at a hundred miles an hour.</p>
+    <p>Then again, four scared people in a dark car are not a speedometer.</p>
+    <div class="file" data-k="mothman">
+      <dl><dt>Witnesses</dt><dd>Four the first night. More than a hundred by the end.</dd><dt>Left behind</dt><dd>A police report and a stack of newspaper stories</dd><dt>Weak spot</dt><dd>It was dark, and there were big owls around</dd></dl>
+      <p class="ask">Do you believe it?</p>
+      <div class="vote"></div>
+      <p class="after" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="ch" id="bills">
+    <h2><span>Chapter 5</span>The Monster That Pays the Bills</h2>
+    <p>Thirty-five years after the sightings, downtown Point Pleasant had a lot of empty storefronts. Then the town went back to its monster.</p>
+    <ul class="years">
+      <li><b>2002</b><span>The first Mothman Festival. It lasted one day and amounted to a few card tables selling hot dogs and books.</span></li>
+      <li><b>2003</b><span>A twelve-foot stainless steel Mothman by sculptor Bob Roach went up downtown. People take his picture from the front and from the back. The back has its own nickname: the Shiny Hiney.</span></li>
+      <li><b>2006</b><span>Jeff Wamsley, who runs the festival, opened the Mothman Museum.</span></li>
+      <li><b>Today</b><span>The festival runs three days and draws about 20,000 people to a town of fewer than 5,000. One early year, the banks ran out of cash by Saturday.</span></li>
+    </ul>
+    <p>The county's tourism director says that one weekend brings in about as much as the rest of the year put together. He calls it Christmas.</p>
+    <p class="big">Point Pleasant never caught its monster. It gave him a job.</p>
+    <div class="fact"><small>And he travels</small><p>Since 2011, people in Chicago have been reporting a big winged something in the sky there, too.</p></div>
+  </section>
+</main>
+
+<section class="wrap sec">
+  <h2>So what did it look like?</h2>
+  <p>Nobody got a photograph. All anybody has is the description at the top of this page.</p>
+  <h3 class="sub">Painted that same month</h3><p>A Point Pleasant man named Jack Park painted the creature from the newspaper descriptions. An Ohio paper printed it on December 2, 1966.</p>
+  <div class="photo"><b>Picture wanted</b>Jack Park's 1966 painting, from The Athens Messenger. Ask the paper before using.</div>
+  <h3 class="sub">From the description alone</h3><p>Pictures made by computer, given only the words above and nothing else.</p>
+  <div class="gal"><div><b>Picture 1</b>Made by AI from the description</div><div><b>Picture 2</b>Made by AI from the description</div></div>
+  <h3 class="sub">How artists see it</h3><p>Artists get to add what the witnesses left out.</p>
+  <div class="gal"><div><b>Artwork 1</b>Artist's name, with a link to their shop</div><div><b>Artwork 2</b>Artist's name, with a link to their shop</div></div>
+  <p class="note">Placeholders. Each artist's picture needs their permission before it goes here.</p>
+</section>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The statue</h3><p>Twelve feet of stainless steel, red eyes and all. Free, and out on the street day and night.</p><p class="m">Fourth and Main, downtown Point Pleasant</p></div>
+    <div class="place"><h3>The Mothman Museum</h3><p>Newspaper clippings, the witnesses' own accounts, and the owl.</p><p class="m">Main Street, a few steps from the statue · check hours before you go</p></div>
+    <div class="place"><h3>The TNT area</h3><p>The real one. Dozens of concrete igloos sit back in the woods of the McClintic Wildlife Management Area. Go in daylight.</p><p class="m">About seven miles north of town on Route 62</p></div>
+    <div class="place"><h3>The Silver Bridge memorial</h3><p>Downtown, where the bridge once met the riverbank. All 46 names are there.</p><p class="m">Point Pleasant riverfront</p></div>
+    <div class="place"><h3>The Mothman Festival</h3><p>Speakers, music, vendors, a hayride, and bus tours of the TNT area.</p><p class="m">The third weekend of September</p></div>
+  </div>
+  <p class="note" style="margin-top:12px">Point Pleasant is about two hours northwest of Dark Holler.</p>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>NPR, "Devotees of the mysterious Mothman descend on its West Virginia hometown" (October 1, 2025). The Chevy, the speed, the festival's start and size, the statue, the tourism director.</li>
+      <li>Gwen Mallow, "An Ode to a Hometown Creature: Mothman of Point Pleasant, West Virginia," Smithsonian Folklife Magazine (2021). The chase, the rifles, the dog, the museum.</li>
+      <li>Laura Studarus, "Mothman legend," History.com. The gravediggers, Roger Scarberry's words, Chicago.</li>
+      <li>West Virginia Public Broadcasting, "From Mothman to the Silver Bridge: 13 Months in the Life of a Local Journalist." Jack Park's painting.</li>
+      <li>Wikipedia, "Mothman." The description, the firemen, the sheriff, the snowy owl, the barred owl.</li>
+      <li>Wikipedia, "Silver Bridge." The chain design, bar 330, the crack, the vehicles, the 1968 law, St. Marys.</li>
+      <li>Linda Scarberry's written statement for the police, 1966, as reprinted by Eleanor Hasken in Contemporary Legend. The Dairyland and Tiny's.</li>
+      <li>John A. Keel, The Mothman Prophecies (1975). The deputy and his radio.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from Dark Holler</h2>
+  <div class="more"><a href="grafton.html">The Grafton Monster</a><a href="white-things.html">The White Things &amp; Sheepsquatch</a><a href="vegetable-man.html">Vegetable Man</a><a href="ogua.html">The Ogua</a><a href="bat-boy.html">Bat Boy</a><a href="bigfoot.html">Bigfoot in West Virginia</a><a href="flatwoods.html">The Flatwoods Monster</a><a href="mib.html">Men in Black &amp; Indrid Cold</a><a href="barker.html">Gray Barker</a><a href="calls.html">The Calls</a><a href="cornstalk.html">The Curse of Cornstalk</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+{
+let votes={};try{votes=JSON.parse(localStorage.getItem('cryptid-votes')||'{}')||{}}catch(e){votes={}}
+const f=document.querySelector('.file'),k=f.dataset.k,box=f.querySelector('.vote'),after=f.querySelector('.after');
+const say=()=>{after.textContent=votes[k]==='y'?'One more believer. Your vote is saved for your score.':votes[k]==='m'?'Wise. It was a strange thirteen months. Your vote is saved for your score.':votes[k]==='n'?'Fair enough. Your vote is saved for your score.':''};
+const mk=(v,label)=>{const b=document.createElement('button');b.type='button';b.className=v;b.textContent=label;b.setAttribute('aria-pressed',votes[k]===v);
+  b.addEventListener('click',()=>{votes[k]=v;try{localStorage.setItem('cryptid-votes',JSON.stringify(votes))}catch(e){}box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));say()});return b};
+box.append(mk('y','I believe it'),mk('m','You never know'),mk('n','Not a chance'));say();
+/* Running score across the eight cryptid pages, shown here instead of on a separate index page. */
+const keys=['flatwoods','mothman','grafton','white','veg','ogua','bat','bigfoot'];const tally=document.createElement('p');tally.className='after';f.append(tally);
+const upd=()=>{const d=keys.filter(x=>votes[x]).length,y=keys.filter(x=>votes[x]==='y').length;tally.textContent=d?('Your score so far: you believe in '+y+' of the '+d+' you have voted on. There are '+keys.length+' in all.'):''};upd();box.addEventListener('click',upd);
+}
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

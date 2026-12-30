@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Curse of Cornstalk</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about Cornstalk, the Shawnee leader murdered at Fort Randolph in Point Pleasant in 1777, and the curse later attached to his name. It tells the 1774 battle, his years as a peacemaker, how he came to be held in the fort, what he is recorded as saying, the trial that convicted nobody, where the curse story really came from, and where his grave is today. Told straight, with no games. Dark night palette with a red-orange accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   This one is a real man's murder: told straight, no games or votes.
+   COLOUR near-black ground, bone ink; the TNT Area accent is red-eye orange
+   TYPE Libre Baskerville headlines and quotes, Figtree body
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#f2805f;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(22px,5.6vw,28px);line-height:1.38}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:3.6em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:18px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+.note{font-size:13px;color:var(--soft)}
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#curse">The curse</a><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A log fort at dusk on a point of land where two rivers meet. A few stalks of corn stand in the foreground.">
+    <defs>
+      <linearGradient id="ksky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0c0e15"/><stop offset=".6" stop-color="#2a2020"/><stop offset="1" stop-color="#5a3526"/></linearGradient>
+      <linearGradient id="kriv" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3a2a24"/><stop offset="1" stop-color="#15110f"/></linearGradient>
+    </defs>
+    <rect width="800" height="380" fill="url(#ksky)"/>
+    <path d="M0 210 Q200 180 400 200 Q600 220 800 190 V240 H0z" fill="#14100e"/>
+    <rect x="0" y="236" width="800" height="144" fill="url(#kriv)"/>
+    <path d="M0 300 L420 250 L800 320 V380 H0z" fill="#0c0a09"/>
+    <g fill="#060505">
+      <path d="M300 262 V214 l8 -10 8 10 v-6 l8 -10 8 10 v-6 l8 -10 8 10 v-6 l8 -10 8 10 v-6 l8 -10 8 10 v-6 l8 -10 8 10 v-6 l8 -10 8 10 v-6 l8 -10 8 10 v-6 l8 -10 8 10 V262z"/>
+      <rect x="284" y="196" width="30" height="70"/><path d="M280 196 l19 -18 19 18z"/>
+      <rect x="446" y="196" width="30" height="70"/><path d="M442 196 l19 -18 19 18z"/>
+    </g>
+    <rect x="372" y="236" width="18" height="26" fill="#f2805f" opacity=".5"/>
+    <g stroke="#060505" stroke-width="5" fill="none" stroke-linecap="round">
+      <path d="M90 380 V230"/><path d="M90 300 q-30 -10 -44 -40"/><path d="M90 280 q30 -12 40 -44"/><path d="M90 250 q-18 -14 -22 -40"/>
+      <path d="M150 380 V260"/><path d="M150 320 q26 -10 36 -36"/><path d="M150 296 q-24 -10 -30 -36"/>
+      <path d="M700 380 V250"/><path d="M700 310 q-28 -10 -40 -40"/><path d="M700 286 q26 -12 34 -40"/>
+    </g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the TNT Area · Point Pleasant, 1774 to 1777</p>
+  <h1>The Curse of Cornstalk</h1>
+  <p class="hook">The history behind the curse.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>In 1777</b> the Shawnee leader Cornstalk came to Fort Randolph, at Point Pleasant, to warn that war was coming. The fort held him hostage.</li>
+      <li><b>On November 10,</b> after a soldier was killed outside the walls, militiamen murdered Cornstalk, his son and two others who had nothing to do with it.</li>
+      <li><b>People say he cursed the town</b> with his dying breath. Nobody can prove he said a word.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#battle">1 · The Battle</a><a href="#peace">2 · The Peacemaker</a><a href="#fort">3 · The Fort</a><a href="#said">4 · What He Said</a><a href="#trial">5 · The Trial</a><a href="#curse">6 · The Curse</a><a href="#graves">7 · Three Graves</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="battle">
+    <h2><span>Chapter 1</span>Three Years Earlier, on the Same Ground</h2>
+    <p>Cornstalk had been to Point Pleasant before, and not as a guest.</p>
+    <p>On October 10, 1774, he led about 300 Shawnee and allied warriors against a Virginia army camped on the point where the Kanawha River meets the Ohio. They were one wing of an army of about 2,300. His men drove the Virginians back at first. Then more soldiers came up, and near sundown he pulled his warriors back across the Ohio.</p>
+    <p>His name in his own language was Hokoleskwa. It means a blade of corn.</p>
+  </section>
+
+  <section class="ch" id="peace">
+    <h2><span>Chapter 2</span>The Peacemaker</h2>
+    <p>After that battle Cornstalk made peace, and then he kept it.</p>
+    <p>He accepted the Ohio River as the line between his people and the settlers. To prove he meant it, he handed over four hostages. One of them was his own son.</p>
+    <ul class="years">
+      <li><b>1775</b><span>He sits in council with the Americans at Fort Pitt, working for peace.</span></li>
+      <li><b>1776</b><span>The Revolution is on, and the British want the Shawnee on their side. Cornstalk tells the Americans his people are committed to peace, and has their complaints sent on to the Continental Congress.</span></li>
+      <li><b>1777</b><span>Other Shawnee leaders have decided on war, whatever he says.</span></li>
+    </ul>
+    <p class="big">By the fall of 1777 he was the strongest voice for peace the Shawnee had.</p>
+  </section>
+
+  <section class="ch" id="fort">
+    <h2><span>Chapter 3</span>How He Came to Be Inside the Fort</h2>
+    <p>The commander at Fort Randolph was a captain named Matthew Arbuckle. That fall he made up his own mind, without orders, to lock up any Shawnee who came within his reach.</p>
+    <p>In October two Shawnee men came to the fort, and he held them.</p>
+    <p>Cornstalk's son Elinipsico came to ask why. Cornstalk came too. Arbuckle kept them all.</p>
+    <p>On November 10 a militiaman from the fort was killed nearby. Nobody knew which Indians had done it. The four inside the fort could not have.</p>
+    <p>It didn't matter. A crowd of angry soldiers went for the four prisoners.</p>
+  </section>
+
+  <section class="ch" id="said">
+    <h2><span>Chapter 4</span>What He Is Recorded as Saying</h2>
+    <p>Men who were at the fort left sworn testimony and memoirs. None of them writes down a curse.</p>
+    <p>What they do record is a man who had seen this coming. He told the officers that as a young man, every time he went to war, he thought it might be his last. Now here he was among them, he said, and they could kill him if they pleased.</p>
+    <figure class="qc"><blockquote>"I can die but once."</blockquote><cite>Cornstalk, at Fort Randolph, November 1777</cite></figure>
+    <p>The soldiers killed him, his son and the two other men.</p>
+  </section>
+
+  <section class="ch" id="trial">
+    <h2><span>Chapter 5</span>Nobody Paid</h2>
+    <p>Virginia's governor was Patrick Henry, the man of "give me liberty or give me death." He was furious. He called the killers "vile assassins" and offered rewards of $100 to $200 to bring them in.</p>
+    <p>Some of them did stand trial. Their fellow soldiers refused to testify against them.</p>
+    <p class="big">Every one of them was acquitted.</p>
+    <p>Historians say the Shawnee who wanted war had already chosen it, so the murder didn't start the fighting. What it did was silence the one strong voice against it, and leave a great many Native people unwilling to trust the Americans again. The year after, Cornstalk's own followers packed up and moved away.</p>
+  </section>
+
+  <section class="ch" id="curse">
+    <h2><span>Chapter 6</span>Where the Curse Came From</h2>
+    <p>Not from Cornstalk, as far as anyone can show.</p>
+    <div class="two">
+      <div><small>By the mid-1800s</small><p>People around Point Pleasant are saying he cursed the town as he died, so that it would never grow.</p></div>
+      <div><small>The 1920s</small><p>Point Pleasant puts on an outdoor play for an anniversary of the 1774 battle. The actor playing Cornstalk delivers a grand dying curse. The famous words people quote today are from that script. A local historian puts it 144 years after the man died.</p></div>
+      <div><small>The 1960s</small><p>Mothman comes, the Silver Bridge falls, and the curse gets the blame for both. Some people say Cornstalk sent Mothman himself.</p></div>
+    </div>
+    <p>Since then nearly every piece of bad luck in the county has been laid at his feet.</p>
+    <p>Historians who have looked at it call the curse a local invention. They point out that it fits an old habit: giving a Native man magic powers is easier than looking at what was done to him.</p>
+    <p class="big">The murder is in the sworn record. The curse is from a play.</p>
+  </section>
+
+  <section class="ch" id="graves">
+    <h2><span>Chapter 7</span>Three Graves</h2>
+    <p>Even dead, he wasn't left alone.</p>
+    <ul class="years">
+      <li><b>1777</b><span>He is buried at the fort.</span></li>
+      <li><b>1840</b><span>The grave is found again, and his remains are moved to the grounds of the Mason County courthouse.</span></li>
+      <li><b>1954</b><span>The courthouse is torn down. He is buried a third time, on the old battlefield.</span></li>
+    </ul>
+    <p>He is still there, on the point between the two rivers, on the ground where he fought in 1774.</p>
+    <p>His sister Nonhelema outlived him. She went on working at Fort Randolph, the very fort where he was killed, as an interpreter and a messenger. Another of his sons became an important Shawnee chief in the 1780s.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Tu-Endie-Wei State Park</h3><p>The battlefield, and Cornstalk's grave. It's a small, quiet park right in town, where the Kanawha runs into the Ohio.</p><p class="m">Point Pleasant · about two hours northwest of Dark Holler · a few blocks from the Mothman statue</p></div>
+    <div class="place"><h3>The floodwall murals</h3><p>Point Pleasant's river wall is painted with scenes from its history. One of them shows the murder.</p><p class="m">Along the riverfront, downtown</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Wikipedia, "Cornstalk (Shawnee leader)," drawing on historian John Sugden. His name, the 1774 battle, the peace, Arbuckle, the killings, Patrick Henry, the trial, the three burials, his family.</li>
+      <li>Clio, "Murder of Chief Cornstalk, Point Pleasant Floodwall." What he said, the absence of a curse in the testimony, the play, the mid-1800s rumors, the historians' conclusion.</li>
+      <li>WOWK-TV, "The Hidden History of the Battle of Point Pleasant, Part 3," with local historian Craig Hesson. The curse's origin and the 1960s.</li>
+      <li>e-WV: The West Virginia Encyclopedia, "Cornstalk"; Encyclopedia Virginia, "Cornstalk (d. 1777)."</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the TNT Area</h2>
+  <div class="more"><a href="mothman.html">Mothman and the Silver Bridge</a><a href="mib.html">Men in Black &amp; Indrid Cold</a><a href="barker.html">Gray Barker</a><a href="calls.html">The Calls</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Greenbrier Ghost</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum, telling the 1897 Greenbrier Ghost murder case in short chapters with large quote cards from period newspapers. It has a tap-to-open section of darker details, a reader poll, places to visit and a source list. Dark night palette with haint-blue accents, like a museum's online companion to an exhibit sign.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a ghost story told at night, but sourced like a museum
+   IDEA the online "back of the sign": a lamp-lit page you read in the dark after scanning a QR card
+   PICTURE a lamp-lit 1897 bedroom with a pale figure at the foot of the bed (stand-in for AI illustration A)
+   COLOUR near-black ground, bone ink, haint blue as the one pop, lamplight only inside the picture
+   TYPE Libre Baskerville headlines and quotes, Figtree body (matches the museum signs)
+   LAYOUT phone: picture, title, 30-second version, then chapters; laptop: same single reading column, 680px */
+:root{color-scheme:dark;--bg:#111214;--panel:#1b1d21;--line:#2c2f35;--ink:#ece8df;--soft:#a9adb4;--blue:#8cc4d4;--deep:#0b0c0e}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--blue)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#stories">Stories</a><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<style>
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:62vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--blue);margin:0 0 10px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 520" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A lamp-lit cabin bedroom at night. A pale figure in a dark dress stands at the foot of the bed.">
+    <defs>
+      <radialGradient id="lamp" cx="22%" cy="58%" r="60%"><stop offset="0" stop-color="#c98a43" stop-opacity=".55"/><stop offset=".45" stop-color="#5a3a22" stop-opacity=".25"/><stop offset="1" stop-color="#0b0c0e" stop-opacity="0"/></radialGradient>
+      <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1714"/><stop offset="1" stop-color="#0e0d0c"/></linearGradient>
+      <linearGradient id="ghost" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfe3e8" stop-opacity=".55"/><stop offset=".7" stop-color="#8cc4d4" stop-opacity=".22"/><stop offset="1" stop-color="#8cc4d4" stop-opacity="0"/></linearGradient>
+      <filter id="blur"><feGaussianBlur stdDeviation="3"/></filter>
+    </defs>
+    <rect width="800" height="520" fill="url(#wall)"/>
+    <g opacity=".35" stroke="#2a241e" stroke-width="2">
+      <line x1="0" y1="60" x2="800" y2="60"/><line x1="0" y1="140" x2="800" y2="140"/><line x1="0" y1="220" x2="800" y2="220"/><line x1="0" y1="300" x2="800" y2="300"/><line x1="0" y1="380" x2="800" y2="380"/>
+    </g>
+    <rect x="520" y="70" width="150" height="170" fill="#0f1a22" stroke="#2b241d" stroke-width="10"/>
+    <line x1="595" y1="70" x2="595" y2="240" stroke="#2b241d" stroke-width="6"/><line x1="520" y1="155" x2="670" y2="155" stroke="#2b241d" stroke-width="6"/>
+    <circle cx="640" cy="110" r="16" fill="#c7d6dc" opacity=".5"/>
+    <rect x="0" y="430" width="800" height="90" fill="#15120f"/>
+    <rect width="800" height="520" fill="url(#lamp)"/>
+    <rect x="120" y="330" width="90" height="100" fill="#241b14"/><rect x="112" y="322" width="106" height="12" fill="#3a2a1c"/>
+    <path d="M150 322 q-6-40 15-48 q21 8 15 48z" fill="#e8b46a" opacity=".85"/>
+    <ellipse cx="165" cy="292" rx="40" ry="46" fill="#f0c27a" opacity=".18" filter="url(#blur)"/>
+    <path d="M300 300 h380 v130 h-380z" fill="#2a2119"/>
+    <path d="M300 300 q190-30 380 0 v40 h-380z" fill="#d9d2c4" opacity=".75"/>
+    <rect x="292" y="240" width="18" height="190" fill="#3b2c1f"/><rect x="672" y="270" width="18" height="160" fill="#3b2c1f"/>
+    <path d="M330 300 q20-48 60-40 q22 6 18 40z" fill="#cfc6b5" opacity=".9"/>
+    <circle cx="372" cy="262" r="20" fill="#2f251c"/>
+    <path d="M356 300 q10-26 30-26 q12 4 14 26z" fill="#4a3a2c"/>
+    <g>
+      <path d="M720 200 q-30 10 -34 70 q-8 90 -26 160 h120 q-18-70 -26-160 q-4-60 -34-70z" fill="url(#ghost)"/>
+      <ellipse cx="720" cy="178" rx="22" ry="27" fill="#cfe3e8" opacity=".35"/>
+      <path d="M700 172 q20-22 40 0 v16 q-20 -8 -40 0z" fill="#0b0c0e" opacity=".55"/>
+    </g>
+  </svg>
+  <span class="ill">Illustration · placeholder for AI art</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Old Homestead · Greenbrier County, 1897</p>
+  <h1>The Greenbrier Ghost</h1>
+  <p class="hook">A murder solved, the legend says, by the victim herself.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}
+.jump a{flex:none;font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--blue)}
+</style>
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>January 1897.</b> Zona Shue, a bride of three months, is found dead at home. The doctor blames her heart.</li>
+      <li><b>Then her mother speaks up.</b> She says Zona's ghost came to her four nights running and said her husband broke her neck.</li>
+      <li><b>They dug Zona up.</b> Her neck was broken. Her husband, Trout Shue, went to prison for life.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#bride">1 · The Bride</a><a href="#body">2 · The Body</a><a href="#nights">3 · Four Nights</a><a href="#dig">4 · Dig Her Up</a><a href="#trial">5 · The Trial</a><a href="#after">6 · After</a>
+  </nav>
+</div>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--blue);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.qc{margin:22px 0;padding:22px 0 22px 20px;border-left:3px solid var(--blue)}
+.qc blockquote{margin:0;font-size:clamp(20px,5vw,24px);line-height:1.42}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:12px}
+.qc small{display:block;font-size:13px;color:var(--soft);margin-top:6px}
+.photo{border:1px dashed #3a3e45;border-radius:8px;padding:16px;margin:18px 0;font-size:14px;color:var(--soft);background:#15171a}
+.photo b{color:var(--ink);display:block;font-weight:600;margin-bottom:2px}
+.stand{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;margin:22px 0}
+.stand h3{font-size:16px;font-family:Figtree,sans-serif;font-weight:600;color:var(--blue);margin:0 0 14px}
+.stand p{margin:0 0 12px}
+.stand .q{color:var(--soft)}
+.stand .a{font-family:"Libre Baskerville",serif;font-size:19px;line-height:1.45}
+.stand cite{font-style:normal;font-size:14px;color:var(--soft)}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(22px,5.5vw,28px);line-height:1.3;margin:20px 0}
+</style>
+<main class="wrap">
+  <section class="ch" id="bride">
+    <h2><span>Chapter 1</span>The Bride</h2>
+    <p>Zona Heaster grew up in the Meadow Bluff district of Greenbrier County, at the foot of the mountains.</p>
+    <p>In the fall of 1896 she met a newcomer: Erasmus Stribbling Shue, called <b>"Trout,"</b> a blacksmith from Pocahontas County who'd come to work at James Crookshanks's shop.</p>
+    <p>They married that November.</p>
+    <p class="big">Within three months, Zona was dead.</p>
+  </section>
+
+  <section class="ch" id="body">
+    <h2><span>Chapter 2</span>The Body</h2>
+    <p>In January 1897, Trout sent a local boy to the house on an errand. The boy found Zona lying dead on the floor.</p>
+    <p>Dr. J. M. Knapp came to examine her. <b>Trout cradled her head in his arms and wouldn't let go.</b> The doctor noted marks on the right side of her neck and cheek, but called it heart failure.</p>
+    <p>At the wake, Trout never left the head of the coffin. He packed a folded sheet and a bundle of clothing tight around her neck.</p>
+    <div class="photo"><b>Illustration B goes here</b>An open coffin in a plain room. Only the folded sheet around the head shows. A man's large hands on the edge.</div>
+    <figure class="qc"><blockquote>"He seemed in good spirits, and showed no proper appreciation of the loss he had sustained."</blockquote><cite>Greenbrier Independent, 1897, on Trout Shue after his wife's death</cite></figure>
+  </section>
+
+  <section class="ch" id="nights">
+    <h2><span>Chapter 3</span>Four Nights</h2>
+    <p>Zona's mother, Mary Jane Heaster, never believed it was her heart.</p>
+    <p>She later swore under oath that her daughter came back to her <b>four times, on four nights</b>, wearing the dress she died in.</p>
+    <p>Zona told her what happened. Trout had flown into a rage over supper and broken her neck.</p>
+    <figure class="qc"><blockquote>"It was no dream. She came back and told me that he was mad that she didn't have no meat cooked for supper."</blockquote><cite>Mary Jane Heaster, on the witness stand, 1897</cite></figure>
+    <p>Mary Jane took the story to the county prosecutor, John Alfred Preston. He agreed to take another look.</p>
+  </section>
+
+  <section class="ch" id="dig">
+    <h2><span>Chapter 4</span>Dig Her Up</h2>
+    <p>A month after the funeral, Zona's body was dug up, over Trout's protests. They carried her to the local one-room schoolhouse.</p>
+    <p class="big">The children were sent home for the day. Three doctors laid Zona out where the desks had been.</p>
+    <p>Trout complained the whole time. He told people he knew he'd be arrested, and that they couldn't prove he did it.</p>
+    <div class="photo"><b>Illustration C goes here</b>A one-room schoolhouse on a winter night, lanterns in the windows, a farm wagon outside.</div>
+    <figure class="qc"><blockquote>"The neck was dislocated between the first and second cerebral vertebrae… The wind-pipe had been crushed in."</blockquote><cite>The autopsy findings, as printed in 1897</cite><small>"Cerebral" was the paper's slip for "cervical."</small></figure>
+    <p>Trout Shue was arrested and jailed in Lewisburg.</p>
+  </section>
+
+  <section class="ch" id="trial">
+    <h2><span>Chapter 5</span>The Trial</h2>
+    <p>In June 1897, people packed the Greenbrier County Courthouse in Lewisburg.</p>
+    <p><b>Trout took the stand.</b> He called the case "all spite work." He admitted he'd once served time in the penitentiary. He asked the jury to look at his face and decide if he was guilty. The crowd didn't like what they saw.</p>
+    <p><b>Then Mary Jane took the stand.</b> The lawyers pressed her: wasn't it all just a dream?</p>
+    <div class="stand">
+      <h3>On the witness stand</h3>
+      <p class="q">Are you sure these were not four dreams?</p>
+      <p class="a">"It was not a dream. I don't dream when I am wide awake, to be sure; and I know I saw her right there with me."</p>
+      <p class="q">Won't you admit it was a dream?</p>
+      <p class="a">"I am not going to say that; for I am not going to lie."</p>
+      <cite>Greenbrier Independent, July 1, 1897. Questions shortened; her answers as printed.</cite>
+    </div>
+    <p>The jury was out about <b>an hour and ten minutes</b>. The verdict: <b>murder in the first degree</b>, and life in prison.</p>
+    <figure class="qc"><blockquote>"The verdict meets general approval."</blockquote><cite>Greenbrier Independent, July 8, 1897</cite></figure>
+  </section>
+
+  <section class="ch" id="after">
+    <h2><span>Chapter 6</span>After</h2>
+    <p>Some neighbors didn't want to wait for prison. A mob gathered at Meadow Bluff to lynch Trout. The sheriff talked them out of it.</p>
+    <p>Trout Shue died in the state penitentiary at Moundsville.</p>
+    <p>Mary Jane Heaster lived until 1916. She never took back a word.</p>
+    <p class="big">Zona's gravestone still calls her what all of West Virginia knows her as: the Greenbrier Ghost.</p>
+  </section>
+</main>
+
+<style>
+.tl{margin:30px 0 8px}
+.tl h2,.sec h2{font-size:24px;margin:0 0 12px}
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 14px}
+.rail>div{flex:0 0 min(70%,220px);scroll-snap-align:start;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px}
+.rail b{display:block;color:var(--blue);font-size:15px;margin-bottom:6px;white-space:nowrap}
+.arrows{display:flex;gap:8px}
+.arrows button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:var(--panel);color:var(--ink);font-size:18px;cursor:pointer}
+.arrows button:focus-visible{outline:2px solid var(--blue)}
+</style>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+details.curtain{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:0 20px}
+details.curtain summary{cursor:pointer;list-style:none;padding:18px 0;font-family:"Libre Baskerville",serif;font-size:20px;min-height:44px}
+details.curtain summary::after{content:"＋";float:right;color:var(--blue)}
+details.curtain[open] summary::after{content:"−"}
+.warn{font-size:14px;color:var(--soft);margin:0 0 14px}
+details.curtain ul{padding-left:20px;margin:0 0 18px}
+details.curtain li{margin-bottom:12px}
+.poll{display:grid;gap:10px;margin:16px 0 6px}
+.poll button{text-align:left;font:inherit;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;min-height:48px;cursor:pointer;position:relative;overflow:hidden}
+.poll button:focus-visible{outline:2px solid var(--blue)}
+.poll .bar{position:absolute;inset:0 auto 0 0;background:color-mix(in srgb,var(--blue) 22%,transparent);width:0;transition:width .5s}
+.poll .t{position:relative;display:flex;justify-content:space-between;gap:10px}
+.note{font-size:13px;color:var(--soft)}
+</style>
+<section class="wrap sec">
+  <details class="curtain">
+    <summary>Behind the curtain</summary>
+    <p class="warn">Heads-up: this part describes injuries and a violent death.</p>
+    <ul>
+      <li><b>What the autopsy found.</b> Her windpipe was crushed and the ligaments in her neck were torn. Every other organ looked healthy.</li>
+      <li><b>The wives before Zona.</b> Trout had been married twice before, and neither marriage ended well.</li>
+      <li><b>Seven wives.</b> He is said to have bragged that he wanted to marry seven women. Zona was the third.</li>
+      <li><b>The ring.</b> After the funeral, Trout gave Mary Jane a ring and said Zona wanted her to have it. He would not give her Zona's own ring.</li>
+      <li><b>The sheet.</b> As the story goes, Trout handed Mary Jane the sheet from the coffin. When she washed it, the water turned red, and the stain would not come out.</li>
+    </ul>
+  </details>
+</section>
+
+<section class="wrap sec">
+  <h2>What we don't know</h2>
+  <p><b>The full trial record is lost.</b> Most of what survives is what the local paper printed.</p>
+  <p><b>Who brought up the ghost?</b> Several accounts say the prosecutor kept the ghost out of his case, and it was the defense that asked Mary Jane about it, hoping she'd sound foolish. If so, it backfired.</p>
+  <p><b>Did Mary Jane see a ghost?</b> Or did a mother who'd seen the marks on her daughter's neck, and watched Trout guard the coffin, find the one story that would make the men in charge listen?</p>
+  <p class="serif" style="font-size:20px;margin-top:20px">What do you think happened?</p>
+  <div class="poll" id="poll"></div>
+  <p class="note">Preview: votes are sample numbers and stay on this device.</p>
+</section>
+
+<style>
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+.dyk{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 0 12px}
+.dyk p{flex:0 0 min(78%,280px);scroll-snap-align:start;margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px;font-family:"Libre Baskerville",serif;font-size:17px;line-height:1.45}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--blue)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The state marker</h3><p>"Only known case in which testimony from ghost helped convict a murderer."</p><p class="m">US 60 near the Sam Black Church exit of I-64</p></div>
+    <div class="place"><h3>Zona's grave</h3><p>Soule Chapel Methodist Cemetery, about 5 miles from the marker. Her stone reads "Greenbrier Ghost." Visitors still leave small offerings.</p><p class="m">A working church cemetery. Please be respectful: Zona's family rests here too.</p></div>
+    <div class="place"><h3>Greenbrier County Courthouse</h3><p>Where Trout Shue was tried. Still standing in downtown Lewisburg.</p><p class="m">Lewisburg, WV</p></div>
+  </div>
+  <div class="photo"><b>Photos to take</b>The marker on US 60 · Zona's gravestone · Soule Chapel church · the courthouse. Plus the 1897 newspaper page, if a scan turns up.</div>
+</section>
+
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Greenbrier Independent, July 1 and July 8, 1897; Monroe Watchman, July 1, 1897. Reprinted by WV Archives &amp; History.</li>
+      <li>Monroe Watchman, Dec 16, 1971, reminiscence by a writer whose father attended the trial. WV Archives &amp; History.</li>
+      <li>e-WV: The West Virginia Encyclopedia, "Greenbrier Ghost," by Dennis J. Deitz.</li>
+      <li>WV Explorer, "The Greenbrier Ghost," drawing on the New York Sunday American (c. 1910) and the Lewisburg court records.</li>
+      <li>WV state highway marker text, via the Historical Marker Database.</li>
+      <li>Katie Letcher Lyle, The Man Who Wanted Seven Wives (Quarrier Press).</li>
+      <li>Skeptoid #679, "The Greenbrier Ghost," by Brian Dunning (2019).</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Old Homestead</h2>
+  <div class="more"><a href="omens.html">Death Omens</a><a href="granny.html">Granny Women &amp; Witch Lore</a><a href="jack.html">Jack Tales &amp; Tailypo</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+{
+
+
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+
+
+
+
+const opts=[["ghost","Zona's ghost really came back"],["dream","Mary Jane dreamed it, and believed it"],["knew","Mary Jane made it up, to get the body dug up"]];
+const base={ghost:41,dream:17,knew:52};
+let mine=null;try{mine=localStorage.getItem('gg-vote')}catch(e){}
+const poll=document.getElementById('poll');
+const draw=()=>{
+  const counts={...base};if(mine&&counts[mine]!=null)counts[mine]++;
+  const total=Object.values(counts).reduce((a,b)=>a+b,0);
+  poll.innerHTML=opts.map(([k,l])=>{const p=Math.round(counts[k]/total*100);return `<button type="button" data-k="${k}" aria-pressed="${mine===k}"><span class="bar" style="width:${mine?p:0}%"></span><span class="t"><span>${esc(l)}${mine===k?' ✓':''}</span><span>${mine?p+'%':''}</span></span></button>`}).join('');
+  poll.querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{mine=b.dataset.k;try{localStorage.setItem('gg-vote',mine)}catch(e){}draw()}));
+};
+draw();
+}
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

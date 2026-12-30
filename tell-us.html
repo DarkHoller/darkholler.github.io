@@ -5,10 +5,22 @@
 <meta name="robots" content="noindex">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Were you there?</title>
-<meta name="claude:search" content="A page of the Dark Holler museum website asking readers for memories, corrections and family stories about West Virginia folklore and history. The way to send them is not connected yet and the page says so. Dark night palette.">
+<meta name="claude:search" content="A page of the Dark Holler museum website with a short form for sending the museum a memory, a family story, a correction or artwork about West Virginia folklore and history. The form writes an email for the visitor to send from their own mail app. Dark night palette.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css">
+<style>
+.form{display:grid;gap:16px;margin:0 0 14px}
+.form label{display:grid;gap:6px;font-weight:600;font-size:15px}
+.form label small{font-weight:400;color:var(--soft)}
+.form input[type=text],.form select,.form textarea{font:inherit;color:var(--ink);background:var(--panel);border:1px solid #4a4f4b;border-radius:8px;padding:10px 12px;width:100%}
+.form textarea{min-height:170px;resize:vertical}
+.form .check{display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.form .check input{width:20px;height:20px;margin-top:3px;flex:none}
+.form button{font:inherit;cursor:pointer;border:0}
+.sent{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.sent pre{white-space:pre-wrap;font:inherit;font-size:15px;color:var(--soft);margin:10px 0}
+</style>
 </head>
 <body>
 <div class="wrap head">
@@ -17,17 +29,81 @@
   <p class="lede">Some of the best stories we have came from somebody who remembered.</p>
 </div>
 <main class="wrap">
-<section class="sec">
+  <section class="sec">
     <h2>What we're looking for</h2>
     <p><b>Memories.</b> Were you in school in Point Pleasant when recess moved indoors? Did your people work at Layland, Whipple or Hawks Nest?</p>
     <p><b>Stories your family tells.</b> A haint, a cure, a warning, a thing somebody saw.</p>
     <p><b>Corrections.</b> If we got a name, a date or a place wrong, we want to fix it.</p>
+    <p><b>Artwork.</b> If you've drawn one of our monsters, we'd like to see it.</p>
   </section>
+
   <section class="sec">
-    <h2>How to reach us</h2>
-    <div class="todo"><b>To add:</b> an email address or a form. This page can't send anything yet.</div>
+    <h2>Tell us</h2>
+    <form class="form" id="tell">
+      <label for="kind">What is it?
+        <select id="kind">
+          <option>A memory</option>
+          <option>A story my family tells</option>
+          <option>A correction</option>
+          <option>Artwork</option>
+          <option>Something else</option>
+        </select>
+      </label>
+      <label for="about">Which story is it about? <small>Leave it on "None in particular" if it's something new.</small>
+        <select id="about"><option>None in particular</option></select>
+      </label>
+      <label for="msg">Go ahead
+        <textarea id="msg" required></textarea>
+      </label>
+      <label for="who">Your name <small>Optional</small>
+        <input type="text" id="who" autocomplete="name">
+      </label>
+      <label for="town">Where you're from <small>Optional</small>
+        <input type="text" id="town">
+      </label>
+      <label class="check" for="share"><input type="checkbox" id="share"> <span>You may share this on the website or in the museum, with my name.</span></label>
+      <div id="sendrow"><button class="btn" type="submit">Write my email</button></div>
+      <p class="note" id="how">This opens your own email app with the message written out, ready for you to send.</p>
+    </form>
+    <div class="sent" id="sent" hidden>
+      <b>If your email app didn't open,</b> copy this and send it to <span id="addr"></span>:
+      <pre id="text"></pre>
+      <button class="btn ghost" type="button" id="copy">Copy the message</button>
+    </div>
   </section>
 </main>
+<script src="assets/stories.js"></script>
 <script src="assets/site.js"></script>
+<script>
+(function(){
+  /* THE ONE LINE TO CHANGE: the address these messages go to. While it is empty, the form shows a note instead of a Send button. */
+  var SEND_TO = "";
+
+  var $ = function(id){ return document.getElementById(id); };
+  window.STORIES.forEach(function(s){ var o = document.createElement("option"); o.textContent = s.title; $("about").append(o); });
+
+  if (!SEND_TO){
+    $("sendrow").innerHTML = '<div class="todo"><b>Not switched on yet.</b> This form needs an email address to send to.</div>';
+    $("how").hidden = true;
+  }
+  $("tell").addEventListener("submit", function(e){
+    e.preventDefault();
+    if (!SEND_TO) return;
+    var body = $("msg").value.trim() + "\n\n" +
+      "About: " + $("about").value + "\n" +
+      "From: " + ($("who").value.trim() || "no name given") + ($("town").value.trim() ? ", " + $("town").value.trim() : "") + "\n" +
+      "OK to share with my name: " + ($("share").checked ? "yes" : "no");
+    var subject = "Were you there? " + $("kind").value;
+    $("addr").textContent = SEND_TO;
+    $("text").textContent = "Subject: " + subject + "\n\n" + body;
+    $("sent").hidden = false;
+    location.href = "mailto:" + SEND_TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  });
+  $("copy").addEventListener("click", function(){
+    var b = this;
+    navigator.clipboard.writeText($("text").textContent).then(function(){ b.textContent = "Copied"; }, function(){ b.textContent = "Couldn't copy. Select the text above instead."; });
+  });
+})();
+</script>
 </body>
 </html>

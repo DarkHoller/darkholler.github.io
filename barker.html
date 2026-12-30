@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gray Barker</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about Gray Barker, the Braxton County writer and publisher who spread the Flatwoods Monster, Men in Black and Mothman stories and pulled a few flying saucer hoaxes of his own. The reader opens five filing-cabinet drawers of stories, plays a five-question Real or Barker game, and finds where to see his papers. Dark night palette with a red-orange accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   COLOUR near-black ground, bone ink; the TNT Area accent is red-eye orange; drawer labels are manila card
+   TYPE Libre Baskerville headlines and quotes, Figtree body; typewriter face on the drawer labels only
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#f2805f;--deep:#0b0a09;--card:#e6dcc0;--steel:#2a2927}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:48vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(20px,5vw,24px);line-height:1.42}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.cab{display:grid;gap:10px;margin:10px 0 6px;background:#191817;border:1px solid var(--line);border-radius:10px;padding:10px}
+.drawer{background:var(--steel);border:1px solid #3b3936;border-radius:6px}
+.drawer summary{list-style:none;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;gap:14px;padding:14px 16px;min-height:64px}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer summary:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.drawer .lab{justify-self:start;background:var(--card);color:#27231c;font-family:"Courier New",Courier,monospace;font-weight:700;font-size:15px;letter-spacing:.03em;padding:6px 12px;border-radius:2px;border:1px solid #b9ad8c}
+.drawer .pull{width:54px;height:12px;border-radius:6px;background:#6f6a62;border:1px solid #8a847a}
+.drawer[open] .pull{background:var(--acc);border-color:var(--acc)}
+.drawer .in{padding:4px 18px 16px;border-top:1px dashed #45423e}
+.drawer .in p{margin:12px 0 0}
+.drawer .in .big{margin:16px 0 4px}
+.game{display:grid;gap:14px;margin:8px 0 6px}
+.q{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.q>p{margin:0 0 10px;font-family:"Libre Baskerville",serif;font-size:18px;line-height:1.35}
+.q .ab{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.q button{font:inherit;color:var(--ink);background:transparent;border:1px solid #4d4740;border-radius:10px;padding:10px 14px;min-height:46px;cursor:pointer}
+.q button:hover{border-color:var(--acc)}
+.q button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.q button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--deep);font-weight:600}
+.q .ans{margin:12px 0 0;font-size:16px}
+.q .ans b{color:var(--acc)}
+.verdict{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:14px 0 6px;min-height:5em}
+.verdict small{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.verdict p{margin:0;font-family:"Libre Baskerville",serif;font-size:19px;line-height:1.4}
+.note{font-size:13px;color:var(--soft)}
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#game">Real or Barker?</a><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A dark office with a tall filing cabinet and a desk lamp. Outside the window, a small flying saucer hangs from a wire that is plain to see.">
+    <defs>
+      <linearGradient id="bwall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14110f"/><stop offset="1" stop-color="#1e1915"/></linearGradient>
+      <radialGradient id="blamp" cx="50%" cy="0%" r="100%"><stop offset="0" stop-color="#f3c98a" stop-opacity=".5"/><stop offset="1" stop-color="#f3c98a" stop-opacity="0"/></radialGradient>
+      <linearGradient id="bnight" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0d16"/><stop offset="1" stop-color="#1b2230"/></linearGradient>
+    </defs>
+    <rect width="800" height="400" fill="url(#bwall)"/>
+    <rect x="470" y="50" width="250" height="190" fill="url(#bnight)" stroke="#3a332b" stroke-width="8"/>
+    <path d="M595 50 V240 M470 145 H720" stroke="#3a332b" stroke-width="5"/>
+    <g fill="#e8e2d0" opacity=".7"><circle cx="500" cy="80" r="1.3"/><circle cx="690" cy="100" r="1.2"/><circle cx="560" cy="200" r="1"/><circle cx="660" cy="210" r="1.1"/></g>
+    <path d="M640 50 V112" stroke="#cfc8b8" stroke-width="1.5"/>
+    <g fill="#b9b2a2"><ellipse cx="640" cy="124" rx="34" ry="8"/><path d="M620 122 q20 -22 40 0z"/></g>
+    <ellipse cx="640" cy="128" rx="20" ry="3" fill="#f2805f" opacity=".8"/>
+    <g fill="#24221f" stroke="#3b3835" stroke-width="2">
+      <rect x="110" y="70" width="170" height="300"/>
+      <rect x="122" y="84" width="146" height="62"/><rect x="122" y="154" width="146" height="62"/><rect x="122" y="224" width="146" height="62"/><rect x="122" y="294" width="146" height="62"/>
+    </g>
+    <g fill="#e6dcc0"><rect x="168" y="96" width="54" height="16"/><rect x="168" y="166" width="54" height="16"/><rect x="168" y="236" width="54" height="16"/><rect x="168" y="306" width="54" height="16"/></g>
+    <g fill="#6f6a62"><rect x="175" y="122" width="40" height="7" rx="3"/><rect x="175" y="192" width="40" height="7" rx="3"/><rect x="175" y="262" width="40" height="7" rx="3"/><rect x="175" y="332" width="40" height="7" rx="3"/></g>
+    <rect x="330" y="300" width="400" height="14" fill="#2b241d"/><rect x="350" y="314" width="12" height="86" fill="#2b241d"/><rect x="700" y="314" width="12" height="86" fill="#2b241d"/>
+    <ellipse cx="420" cy="300" rx="130" ry="46" fill="url(#blamp)"/>
+    <g fill="#0d0b0a"><rect x="414" y="250" width="6" height="50"/><path d="M392 250 h50 l-12 -26 h-26z"/><rect x="398" y="296" width="38" height="6" rx="2"/></g>
+    <g fill="#e6dcc0" opacity=".9"><rect x="470" y="288" width="70" height="10" transform="rotate(-4 505 293)"/><rect x="560" y="286" width="60" height="12"/></g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the TNT Area · Riffle and Clarksburg, 1925 to 1984</p>
+  <h1>Gray Barker</h1>
+  <p class="hook">Open the other drawers.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>He was from Braxton County,</b> and he was booking movies for theaters when the Flatwoods Monster turned up near his hometown in 1952.</li>
+      <li><b>He spread the big ones.</b> The Flatwoods Monster, the Men in Black, Mothman and Vegetable Man all reached the world through his magazines and books.</li>
+      <li><b>He also faked a few.</b> His sister said he did it for the money. The librarian who keeps his papers thinks he wanted to believe.</li>
+    </ul>
+  </div>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="drawers">
+    <h2>The Filing Cabinet</h2>
+    <p>Barker left about thirty drawers of files behind. Here are five. Tap a drawer to pull it open.</p>
+    <div class="cab">
+      <details class="drawer" open>
+        <summary><span class="lab">THE LIVING ROOM</span><span class="pull" aria-hidden="true"></span></summary>
+        <div class="in">
+          <p>A year after Flatwoods, in 1953, Barker started his own flying saucer magazine. He called it <i>The Saucerian</i>, and he made it at home.</p>
+          <p>It grew into a little publishing house run out of his living room. His first print runs were about 15 copies. In time they reached 1,500. He owned one of the first home computer typesetting setups anywhere in the region.</p>
+          <p class="big">A good share of what the world knows about West Virginia's monsters was printed in one man's living room in Clarksburg.</p>
+        </div>
+      </details>
+      <details class="drawer">
+        <summary><span class="lab">THE LETTER</span><span class="pull" aria-hidden="true"></span></summary>
+        <div class="in">
+          <p>In 1957 a man in California named George Adamski was famous for saying he had met people from other planets. One day he got a letter on real State Department stationery, signed R. E. Straith. It said the Department was pleased with his work.</p>
+          <p>Adamski showed it to everybody. It was proof, he said, that the government knew he was telling the truth.</p>
+          <p>Barker and a friend, James Moseley, had typed it themselves. When the fuss got big enough to worry him, Barker got rid of the typewriter.</p>
+          <p class="big">Ten years later he wrote about that letter in one of his own books, and called it "one of the great unsolved mysteries of the UFO field."</p>
+        </div>
+      </details>
+      <details class="drawer">
+        <summary><span class="lab">DR. PRATT</span><span class="pull" aria-hidden="true"></span></summary>
+        <div class="in">
+          <p>In the late 1960s Barker printed the story of a scientist, Dr. Richard H. Pratt, who had learned too much about flying saucers and been silenced by three mysterious "blackmen."</p>
+          <p>There was no Dr. Pratt. He was made up by an 18-year-old named John Sherwood, who sent Barker his writing. Sherwood says Barker urged him on, then printed it as fact.</p>
+          <p>In 2002 Sherwood told the whole story himself, in a magazine for skeptics.</p>
+        </div>
+      </details>
+      <details class="drawer">
+        <summary><span class="lab">DID HE BELIEVE?</span><span class="pull" aria-hidden="true"></span></summary>
+        <div class="in">
+          <p>The sign gives you his sister's answer and the librarian's. Here are three more.</p>
+          <p>His friend James Moseley said Barker took the whole flying saucer business as a joke. The man who wrote his life story says he was never a true believer. He was a storyteller.</p>
+          <p>And Barker himself is said to have put it this way:</p>
+          <figure class="qc"><blockquote>"I believe everything and nothing."</blockquote><cite>Gray Barker</cite></figure>
+        </div>
+      </details>
+      <details class="drawer">
+        <summary><span class="lab">THE GRAVE</span><span class="pull" aria-hidden="true"></span></summary>
+        <div class="in">
+          <p>Barker died in 1984, at 59. He was buried in a small family cemetery back in the woods outside Sutton, in the county where he was born.</p>
+          <p>A few years ago two fans went looking: Andrew Smith, who runs the Flatwoods Monster Museum, and Michael Strayer, a children's book author who also co-hosts a podcast about cryptids, <i>Mothboys</i>. They found the grave, and they put up markers and a sign on the gate so the next person could find it too.</p>
+          <p class="big">The man who put Braxton County's monster on the map is buried in the same county, back in the trees.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section class="ch" id="game">
+    <h2>Real, or Barker?</h2>
+    <p>Five things from the flying saucer files. Each one either really happened, or Gray Barker had a hand in faking it. You decide.</p>
+    <div class="game" id="gm"></div>
+    <div class="verdict" aria-live="polite"><small>Your score</small><p id="verdict">Answer all five.</p></div>
+  </section>
+
+  <section class="ch">
+    <h2>So Why Is He on Our Wall?</h2>
+    <p>Because without him, there might not be much on the others.</p>
+    <p>He was in Flatwoods with a tape recorder about a week after the sighting, while it was all still fresh. He put names and dates on stories that would have been gone in a generation. He introduced people who had seen things to the people who wanted to write them down.</p>
+    <p>The woman who looks after his papers says he did one more useful thing. By faking a few, he showed everybody how easy it is to be fooled.</p>
+    <p class="big">Keep that in mind when you think back on the Woods.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The Gray Barker Room</h3><p>About thirty drawers of files, 300 books, stacks of magazines, his letters, his photographs, and the two little saucers from the Lost Creek film. His family gave it all to the library in 1991. He once worked there himself.</p><p class="m">Waldomore, at the Clarksburg-Harrison Public Library, Clarksburg · weekdays, 10 to 6 · about two hours north of Dark Holler · call ahead</p></div>
+    <div class="place"><h3>The Flatwoods Monster Museum</h3><p>They have a first issue of <i>The Saucerian</i> on display.</p><p class="m">Sutton, a little over an hour north of Dark Holler on US 19</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>WV Explorer, "Gray Barker in West Virginia" (October 8, 2025). The Saucerian's start, the collection, what the librarian says, the grave.</li>
+      <li>Chronogram, on Gabriel Mckee's biography The Saucerian. The living room, the print runs, the typesetting, "I believe everything and nothing."</li>
+      <li>Wikipedia, "Gray Barker," drawing on John C. Sherwood, "Gray Barker's Book of Bunk," Skeptical Inquirer (May/June 2002). The Straith letter, Dr. Pratt, James Moseley, his dates.</li>
+      <li>The Observer magazine, review of The Saucerian. Adamski's use of the letter; the typewriter.</li>
+      <li>The Air Force letter in the game: Lt. Gen. Hewitt T. Wheless, March 1, 1967.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the TNT Area</h2>
+  <div class="more"><a href="mib.html">Men in Black &amp; Indrid Cold</a><a href="mothman.html">Mothman and the Silver Bridge</a><a href="flatwoods.html">The Flatwoods Monster</a><a href="vegetable-man.html">Vegetable Man</a><a href="calls.html">The Calls</a><a href="cornstalk.html">The Curse of Cornstalk</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+/* Real, or Barker? Each item: the claim, the right answer ('r' real, 'b' Barker), and what to say after. */
+const qs=[
+ ["Film of a flying saucer over Lost Creek, West Virginia.","b","Barker. Two saucers made from a wooden plate, hung on a wire out a car window."],
+ ["Seven people who saw a monster on a hilltop in Flatwoods.","r","Real people. All Barker did was show up with a tape recorder."],
+ ["A State Department letter praising a man who said he'd met spacemen.","b","Barker, and his friend James Moseley. Then he threw out the typewriter."],
+ ["An Air Force general's warning about strangers posing as officers and hushing up witnesses.","r","Real. The letter went to every Air Force command on March 1, 1967."],
+ ["A scientist named Dr. Pratt, silenced by three 'blackmen.'","b","Barker. An 18-year-old made Dr. Pratt up, and Barker printed it as fact."]
+];
+const res=["Zero for five. Barker would have loved you.","One for five. He'd have sold you a subscription.","Two for five. He'd have sold you a subscription.","Three for five. Not bad. He fooled sharper people than us.","Four for five. You'd have made a good reporter.","Five for five. You'd have caught him. Hardly anybody did."];
+const got=qs.map(()=>null),box=document.getElementById('gm'),out=document.getElementById('verdict');
+const show=()=>{const left=got.filter(a=>a===null).length;out.textContent=left?(left===qs.length?'Answer all five.':left+' to go.'):res[got.filter(Boolean).length]};
+qs.forEach(([q,right,why],i)=>{const d=document.createElement('div');d.className='q';d.innerHTML=`<p>${i+1}. ${esc(q)}</p><div class="ab"></div><p class="ans" aria-live="polite"></p>`;
+  const ab=d.querySelector('.ab'),ans=d.querySelector('.ans');
+  [['r','Real'],['b','Barker']].forEach(([v,label])=>{const b=document.createElement('button');b.type='button';b.textContent=label;b.setAttribute('aria-pressed','false');
+    b.addEventListener('click',()=>{if(got[i]!==null)return;got[i]=(v===right);b.setAttribute('aria-pressed','true');ab.querySelectorAll('button').forEach(x=>x.disabled=true);
+      ans.innerHTML=`<b>${got[i]?'Right.':'Not this time.'}</b> ${esc(why)}`;show()});ab.append(b)});
+  box.append(d)});
+show();
+}
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bat Boy</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about Bat Boy, one of the state&#x27;s cryptids. It gives a short recap, the parts of the story the exhibit sign leaves out, the original description as witnesses gave it, frames for pictures of the creature, a three-line evidence file with a believe-it-or-not vote, and a source list. Dark night palette with a moss-green accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. One reminder line, then only what the wall left out.
+   COLOUR near-black ground, bone ink, moss green as the Woods accent
+   TYPE Libre Baskerville headlines, Figtree body (matches the museum signs)
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#101311;--panel:#1a1e1b;--line:#2b312d;--ink:#ece8df;--soft:#a8aea9;--acc:#a9d08e;--deep:#0a0c0b;--no:#e0917a;--mid:#d8c184}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:44vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(32px,7.6vw,48px);line-height:1.1;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.ch{padding:24px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(23px,5.3vw,29px);line-height:1.18;margin:0 0 14px;text-wrap:balance}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.grades{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.grades li{border-left:3px solid var(--acc);padding:2px 0 2px 14px}
+.grades b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:18px}
+.desc{margin:22px 0 6px}
+.desc h2{font-size:22px;margin:0 0 6px}
+.desc .from{font-size:14px;color:var(--soft);margin:0 0 14px}
+.desc dl{margin:0;display:grid;gap:10px}
+.desc dl div{border-left:3px solid var(--acc);padding:1px 0 1px 14px}
+.desc dt{font-size:14px;color:var(--acc)}
+.desc dd{margin:0;font-family:"Libre Baskerville",serif;font-size:18px;line-height:1.4}
+.sec h3.sub{font-family:Figtree,sans-serif;font-weight:600;font-size:15px;color:var(--acc);margin:18px 0 4px}
+.sec h3.sub+p{margin:0 0 10px;font-size:15px;color:var(--soft)}
+.gal{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin:6px 0 10px}
+.gal div{aspect-ratio:4/5;border:1px dashed #3a403b;border-radius:10px;background:#141816;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;font-size:14px;color:var(--soft)}
+.gal b{color:var(--ink);font-weight:600;display:block}
+.note{font-size:13px;color:var(--soft)}
+.file{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px;margin:8px 0}
+.file dl{margin:0 0 14px;display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:16px}
+.file dt{color:var(--soft)}
+.file dd{margin:0}
+.ask{font-family:"Libre Baskerville",serif;font-size:20px;margin:0 0 12px}
+.vote{display:flex;flex-wrap:wrap;gap:8px}
+.vote button{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid #454c46;border-radius:999px;padding:8px 16px;min-height:44px;cursor:pointer}
+.vote button:hover{border-color:var(--acc)}
+.vote button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.vote button[aria-pressed="true"].y{background:var(--acc);border-color:var(--acc);color:var(--deep);font-weight:600}
+.vote button[aria-pressed="true"].m{background:var(--mid);border-color:var(--mid);color:var(--deep);font-weight:600}
+.vote button[aria-pressed="true"].n{background:var(--no);border-color:var(--no);color:var(--deep);font-weight:600}
+.after{margin:12px 0 0;font-size:15px;color:var(--soft);min-height:1.5em}
+.sec{padding-block:26px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+a.place{display:block;text-decoration:none;color:var(--ink)}
+a.place:hover,a.place:focus-visible{border-color:var(--acc)}
+a.place .go{color:var(--acc);font-size:15px;margin:0}
+a.place .st{float:right;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--soft)}
+.score{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px;margin:22px 0 6px}
+.score h2{font-size:22px;margin:0 0 8px}
+.score p{margin:0;font-family:"Libre Baskerville",serif;font-size:19px;line-height:1.45}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0}
+.fact small{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.fact p{margin:0;font-family:"Libre Baskerville",serif;font-size:18px;line-height:1.45}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#stories">Meet the others</a><a href="stories.html">All stories</a></nav>
+</div></header>
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="The dark mouth of a cave in the woods at night. One pair of amber eyes looks out.">
+    <defs>
+      <linearGradient id="nsky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1012"/><stop offset="1" stop-color="#16211c"/></linearGradient>
+      <radialGradient id="moon" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#d9e2d2" stop-opacity=".5"/><stop offset="1" stop-color="#d9e2d2" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="800" height="380" fill="url(#nsky)"/>
+    <circle cx="640" cy="76" r="90" fill="url(#moon)"/><circle cx="640" cy="76" r="22" fill="#d9e2d2" opacity=".75"/>
+    <g fill="#0f1713"><path d="M0 380 V170 l40 -90 40 90 V380z"/><path d="M110 380 V200 l34 -80 34 80 V380z"/><path d="M300 380 V180 l44 -100 44 100 V380z"/><path d="M520 380 V210 l32 -76 32 76 V380z"/><path d="M700 380 V160 l46 -104 46 104 V380z"/></g>
+    <g fill="#070a08"><rect x="60" y="110" width="26" height="270"/><rect x="210" y="50" width="34" height="330"/><rect x="420" y="90" width="30" height="290"/><rect x="610" y="130" width="24" height="250"/><rect x="760" y="70" width="40" height="310"/><path d="M0 380 V324 q200 -40 400 -10 q200 30 400 -20 V380z"/></g>
+    <g><ellipse cx="360" cy="250" rx="5" ry="6" fill="#f0c27a"/><ellipse cx="378" cy="250" rx="5" ry="6" fill="#f0c27a"/></g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section><div class="wrap head">
+  <p class="where">From the Woods · two West Virginia caves, 1992</p>
+  <h1>Bat Boy</h1>
+  <p class="hook">He started as a picture. He ended up with a musical.</p>
+  <span class="tag">2-minute read</span>
+</div>
+<div class="wrap">
+  <div class="quick"><h2>The 30-second version</h2><ul><li><b>June 23, 1992.</b> A supermarket tabloid announces that scientists have found a bat child in a West Virginia cave.</li><li><b>Two feet tall, nineteen pounds,</b> with fangs and enormous ears.</li><li><b>He escapes,</b> and stays in the headlines for years.</li></ul></div>
+  <section class="desc"><h2>The original description</h2><p class="from">As the Weekly World News reported it, June 23, 1992.</p><dl><div><dt>Height</dt><dd>Two feet</dd></div><div><dt>Weight</dt><dd>Nineteen pounds</dd></div><div><dt>Eyes</dt><dd>Huge and amber</dd></div><div><dt>Mouth</dt><dd>Full of fangs</dd></div><div><dt>Ears</dt><dd>Like satellite dishes</dd></div></dl></section>
+</div>
+<main class="wrap">
+  <section class="ch"><h2>He started as a picture</h2>
+    <p>An artist at the <i>Weekly World News</i>, Dick Kulpa, made the face more or less by accident. A writer saw it and came up with the headline about a bat child found in a cave.</p></section>
+  <section class="ch"><h2>Only Elvis outsold him</h2>
+    <p>It was the second-best-selling issue the paper ever printed.</p>
+    <p class="big">The only one that beat it announced that Elvis was alive and hiding in Kalamazoo, Michigan.</p></section>
+  <section class="ch"><h2>The cave is real</h2>
+    <p>Later stories said he was found in Hellhole Cave, in Pendleton County. There is a Hellhole in Pendleton County. It is closed to visitors, and it is full of bats.</p></section>
+  <section class="ch"><h2>Then came the musical</h2>
+    <p>It opened on Halloween night, 1997. In it, the people of Hope Falls, West Virginia, name him Edgar.</p>
+    <p>He learns to talk from a set of British language tapes, so West Virginia's bat boy has an English accent.</p></section>
+</main>
+<section class="wrap sec"><h2>What did he look like?</h2><p>Bat Boy has one face, and it belongs to the newspaper that printed it. So this page shows the real front page or nothing.</p><div class="gal"><div><b>The 1992 front page</b>Only if the Weekly World News gives permission</div></div><p class="note">Placeholder.</p></section>
+<section class="wrap sec">
+  <h2>The evidence</h2>
+  <div class="file" data-k="bat"><dl><dt>Witnesses</dt><dd>None</dd><dt>Left behind</dt><dd>A best-selling newspaper</dd><dt>Weak spot</dt><dd>We know the man who drew him</dd></dl>
+    <p class="ask">Do you believe it?</p>
+    <div class="vote"></div>
+    <p class="after" aria-live="polite"></p>
+  </div>
+</section>
+<section class="wrap sec" id="visit"><h2>Go see it</h2><div class="cards"><div class="place"><h3>Lost World Caverns</h3><p>The cave where the tabloid said he hid from the FBI. You can take the tour.</p><p class="m">Lewisburg, Greenbrier County, about an hour east</p></div></div></section>
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary><ol><li>e-WV: The West Virginia Encyclopedia, &quot;Batboy.&quot;</li><li>Vice, interview with Dick Kulpa; Time, &quot;The Late Great Weekly World News&quot;; Simon &amp; Schuster author page for Weekly World News.</li><li>WNYC, On the Media, on Bat Boy: The Musical.</li></ol></details>
+</section>
+<section class="wrap sec" id="stories">
+  <h2>Meet the others</h2>
+  <div class="more"><a href="grafton.html">The Grafton Monster</a><a href="white-things.html">The White Things &amp; Sheepsquatch</a><a href="vegetable-man.html">Vegetable Man</a><a href="ogua.html">The Ogua</a><a href="bigfoot.html">Bigfoot in West Virginia</a><a href="flatwoods.html">The Flatwoods Monster</a><a href="mothman.html">Mothman</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+<script>
+{
+let votes={};try{votes=JSON.parse(localStorage.getItem('cryptid-votes')||'{}')||{}}catch(e){votes={}}
+const f=document.querySelector('.file'),k=f.dataset.k,box=f.querySelector('.vote'),after=f.querySelector('.after');
+const say=()=>{after.textContent=votes[k]==='y'?'One more believer. Your vote is saved for your score.':votes[k]==='m'?'Wise. These are big woods. Your vote is saved for your score.':votes[k]==='n'?'Fair enough. Your vote is saved for your score.':''};
+const mk=(v,label)=>{const b=document.createElement('button');b.type='button';b.className=v;b.textContent=label;b.setAttribute('aria-pressed',votes[k]===v);
+  b.addEventListener('click',()=>{votes[k]=v;try{localStorage.setItem('cryptid-votes',JSON.stringify(votes))}catch(e){}box.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));say()});return b};
+box.append(mk('y','I believe it'),mk('m','You never know'),mk('n','Not a chance'));say();
+const keys=['flatwoods','mothman','grafton','white','veg','ogua','bat','bigfoot'];const tally=document.createElement('p');tally.className='after';f.append(tally);
+const upd=()=>{const d=keys.filter(x=>votes[x]).length,y=keys.filter(x=>votes[x]==='y').length;tally.textContent=d?('Your score so far: you believe in '+y+' of the '+d+' you have voted on. There are '+keys.length+' in all.'):''};upd();box.addEventListener('click',upd);
+}
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

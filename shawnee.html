@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lake Shawnee</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about Lake Shawnee, the abandoned amusement park in Mercer County. It covers the Native village that stood there centuries earlier, the Clay family and the 1783 raid, the park in its good years, how the children died at the park, the man who bought the park back and the dig that followed, the television shows that have filmed there, and how to visit. Plainly told. Dark night palette with a moss-green accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   This page's one interactive: the admission log as a tap-to-count list (the web twin of the room's intake form).
+   COLOUR near-black ground, bone ink, moss green as the Woods accent
+   TYPE Libre Baskerville headlines, Figtree body. LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#101311;--panel:#1a1e1b;--line:#2b312d;--ink:#ece8df;--soft:#a8aea9;--acc:#a9d08e;--deep:#0a0c0b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px;align-items:center}
+.top nav a{color:var(--soft);text-decoration:none}
+.count{font-size:14px;color:var(--acc);font-weight:600}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.who{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:14px}
+.who li{border-left:3px solid var(--acc);padding:2px 0 2px 14px}
+.who b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:19px;line-height:1.3;margin-bottom:2px}
+.log h3{font-family:Figtree,sans-serif;font-weight:600;font-size:14px;color:var(--acc);margin:18px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid #454c46;border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;text-align:left}
+.chips button:hover{border-color:var(--acc)}
+.chips button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.chips button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--deep);font-weight:600}
+.verdict{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0 8px}
+.verdict small{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.verdict p{margin:0;font-family:"Libre Baskerville",serif;font-size:19px;line-height:1.45}
+.note{font-size:13px;color:var(--soft)}
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+
+.roll{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:8px}
+.roll li{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding-bottom:8px;font-family:"Libre Baskerville",serif;font-size:19px}
+.roll li:last-child{border-bottom:0}
+.roll span{font-family:Figtree,sans-serif;font-size:15px;color:var(--soft);text-align:right}
+.vs{display:grid;gap:12px;margin:0 0 14px}
+.vs>div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.vs small{display:block;font-size:13px;color:var(--soft);margin-bottom:2px}
+.vs small.r{color:var(--acc);margin-top:12px}
+.vs p{margin:0;font-size:16px}
+.vs p.s{font-family:"Libre Baskerville",serif;font-size:18px;line-height:1.4}
+.care{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.care p{margin:0}
+.tv{margin:0 0 14px;padding-left:20px}
+.tv li{margin-bottom:6px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="An abandoned Ferris wheel and a swing ride standing in tall grass at night, with trees behind them.">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1012"/><stop offset="1" stop-color="#1a2520"/></linearGradient></defs>
+    <rect width="800" height="380" fill="url(#sky)"/>
+    <g fill="#0d1210"><path d="M0 380 V200 l50 -80 50 80 V380z"/><path d="M640 380 V190 l60 -100 60 100 V380z"/><path d="M730 380 V230 l40 -60 30 50 V380z"/></g>
+    <g stroke="#2e3832" stroke-width="3" fill="none">
+      <circle cx="300" cy="170" r="110"/><circle cx="300" cy="170" r="14" fill="#2e3832"/>
+      <path d="M300 60 V280 M190 170 H410 M222 92 L378 248 M378 92 L222 248"/>
+      <path d="M300 170 L250 330 M300 170 L350 330"/>
+    </g>
+    <g fill="#2e3832"><rect x="290" y="50" width="20" height="14"/><rect x="290" y="276" width="20" height="14"/><rect x="180" y="163" width="20" height="14"/><rect x="400" y="163" width="20" height="14"/><rect x="212" y="84" width="20" height="14"/><rect x="368" y="84" width="20" height="14"/><rect x="212" y="242" width="20" height="14"/><rect x="368" y="242" width="20" height="14"/></g>
+    <g stroke="#2e3832" stroke-width="3" fill="none"><path d="M560 330 V190"/><path d="M500 190 H620"/><path d="M510 190 V270 M540 190 V285 M580 190 V285 M610 190 V270" stroke-width="1.5"/></g>
+    <g fill="#2e3832"><rect x="504" y="268" width="12" height="6"/><rect x="534" y="283" width="12" height="6"/><rect x="574" y="283" width="12" height="6"/><rect x="604" y="268" width="12" height="6"/></g>
+    <path d="M0 380 V330 Q200 310 400 326 Q600 340 800 320 V380z" fill="#0a0d0b"/>
+  </svg>
+  <span class="ill">Placeholder · your art or photo goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Woods · Mercer County</p>
+  <h1>Lake Shawnee</h1>
+  <p class="hook">That ground isn't done talking.</p>
+  <span class="tag">6-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Native people lived and buried their dead here</b> long before any settler came.</li>
+      <li><b>In 1783</b> three children of the Clay family, the first settlers, were killed in a Shawnee raid.</li>
+      <li><b>In 1926 somebody built an amusement park on the same ground.</b> Children died there too. It closed, and the rides are still standing in the grass.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#village">1 · The Village</a><a href="#clays">2 · The Clays</a><a href="#park">3 · The Park</a><a href="#record">4 · What Happened</a><a href="#white">5 · The Man Who Bought It Back</a><a href="#visit">6 · Visit</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="village">
+    <h2><span>Chapter 1</span>The Village Under the Park</h2>
+    <p>The name fools people. The graves the archaeologists found at Lake Shawnee have nothing to do with the Shawnee raid of 1783.</p>
+    <p>They are far older. The people buried there belonged to a farming culture that archaeologists call Fort Ancient, who lived along these rivers from about the year 1000 to the late 1600s. Two of their villages stood on this ground.</p>
+    <p>The digs turned up more than <b>25,000</b> things those families left behind: pieces of pottery, beads, necklaces, tools.</p>
+    <p class="big">Whoever they were, they had been in the ground for centuries before the Clays ever saw the place.</p>
+    <p>The archaeologists believe many more graves are still there.</p>
+  </section>
+
+  <section class="ch" id="clays">
+    <h2><span>Chapter 2</span>The Clays</h2>
+    <p>Mitchell and Phoebe Clay settled here in 1775, when the bottomland was called Clover Bottom. They had thirteen children.</p>
+    <p>The sign tells what happened in August 1783. These are the three who died.</p>
+    <ul class="roll">
+      <li>Bartley<span>shot while fencing the grain stacks</span></li>
+      <li>Tabitha<span>killed trying to protect her brother</span></li>
+      <li>Ezekiel<span>carried off to Ohio, and killed there</span></li>
+    </ul>
+    <p><b>What Phoebe did.</b> When the raiders had gone, she carried Bartley and Tabitha into the house and laid them on the bed. Then she gathered up her small children and walked six miles to the nearest neighbor.</p>
+    <p><b>What Mitchell did.</b> The story handed down is that he followed the raiders all the way to their town at Chillicothe, in Ohio, to bring Ezekiel home, and got there too late.</p>
+    <p>After that the accounts split. One says Clay and his neighbors hunted down and killed several of the raiders. Another says he made peace with a Shawnee chief so that he could bury his children.</p>
+    <p>The family left Clover Bottom for Giles County, Virginia. Mitchell Clay died in 1811.</p>
+  </section>
+
+  <section class="ch" id="park">
+    <h2><span>Chapter 3</span>The Good Years</h2>
+    <p>For forty summers this was where the coalfields came to play.</p>
+    <p>Conley T. Snidow bought the old Clay farm in 1926 and built a park for the mining families. It had a Ferris wheel, a swing ride, a swimming pool, a pond with canoes, a dance hall and a race track. You could rent a cabin for <b>ten dollars a weekend</b>.</p>
+    <p>On Fourth of July weekends in the 1940s, more than <b>10,000 people</b> came through the gate.</p>
+    <p>Snidow would not let anybody dig for relics on his land. In 1937 he put up a memorial to the three Clay children.</p>
+  </section>
+
+  <section class="ch" id="record">
+    <h2><span>Chapter 4</span>What Happened at the Park</h2>
+    <p>The sign in the Woods says children died here. This is how.</p>
+    <p><b>The girl on the swings.</b> She was riding the swing ride, going around, when a soda delivery truck backed into its path.</p>
+    <p><b>The boy in the pond.</b> He went swimming and didn't come up. His arm had caught in a drainpipe under the water. His mother found him when she came to pick him up.</p>
+    <p>People around Princeton will tell you there were more. Six is the number you hear most.</p>
+    <p class="big">In 1966 the park closed. Nobody came to take the rides away.</p>
+    <p>So think about what is in that ground. Three children died on a farm here. More died at the park built on top of it. And a village's dead lie underneath them all.</p>
+  </section>
+
+  <section class="ch" id="white">
+    <h2><span>Chapter 5</span>The Man Who Bought It Back</h2>
+    <p>Gaylord White worked at Lake Shawnee as a teenager in the 1950s. In 1985, with the park twenty years closed and grown over, he bought it.</p>
+    <p>He got it open again in the summer of 1987. It didn't last. The insurance cost more than the park could earn.</p>
+    <p>So he made other plans for the land. His crews started moving dirt, and the dirt was full of pottery and bone.</p>
+    <p class="big">The archaeologists were called in before the ground was torn up any further.</p>
+    <p>Teams from Marshall University and Concord College dug in 1988 and again in 1989. Their reports are kept at Marshall.</p>
+    <p>The White family still runs the place. They never did tear the rides down.</p>
+    <p><b>Then television found it.</b> Lake Shawnee has been filmed for:</p>
+    <ul class="tv">
+      <li><i>Scariest Places on Earth</i></li>
+      <li><i>Ghost Lab</i> (2010)</li>
+      <li><i>Most Terrifying Places in America</i> (2010)</li>
+      <li><i>The Dead Files</i> (2018)</li>
+      <li><i>The UnXplained</i> (2019)</li>
+      <li><i>Portals to Hell</i> (2021)</li>
+    </ul>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Lake Shawnee</h3><p>It is private property, so you can't just walk in. The family gives tours if you call ahead, and on October weekends the park opens at night as the Dark Carnival.</p><p class="m">Near Princeton, Mercer County · about an hour south of Dark Holler</p></div>
+    <div class="place"><h3>The Clay memorials</h3><p>A monument to the family stands at the Mercer County Courthouse in Princeton. People call it the "Agony in Stone." A roadside marker and cemetery park for the Clays are nearby, where US 19 meets Route 10.</p><p class="m">Princeton, and between Kegley and Lashmeet</p></div>
+  </div>
+  <div class="care"><p><b>If you go,</b> remember what's under your feet. It's a burial ground twice over.</p></div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Clio, "Lake Shawnee Amusement Park / Snidow Site" and "Clay Cemetery and Park." The villages, the digs, Snidow, the Fourth of July crowds, the deaths, Gaylord White.</li>
+      <li>Wikipedia, "Lake Shawnee Amusement Park." The two accounts of what Mitchell Clay did, the television shows.</li>
+      <li>"Massacre of Clay children remains an infamous episode," a Mercer County newspaper history reprinted at FamilySearch. Tabitha; Phoebe's six-mile walk.</li>
+      <li>Lake Shawnee's own site, wvlakeshawnee.com, and WVVA, October 2026, on tours and the Dark Carnival.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Woods</h2>
+  <div class="more"><a href="gorge.html">Hell with a River Through It</a><a href="sodder.html">The Sodder Children</a><a href="asylum.html">The Lunatic Asylum</a><a href="flatwoods.html">The Flatwoods Monster</a><a href="stories.html">Cryptids of West Virginia</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

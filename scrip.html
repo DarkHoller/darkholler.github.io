@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paid in Scrip</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about coal company scrip and the company store. Visitors tap to see what a dollar of scrip was worth in four different places, read about its nicknames, who made it, the laws against it, the company doctor and how historians argue over how bad it was, then cast a vote. Dark night palette with a brass accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   COLOUR near-black ground, bone ink; the Coal-Camp House accent is scrip brass
+   TYPE Libre Baskerville headlines and quotes, Figtree body
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#dba54a;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#worth">Spend a dollar</a><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Three round brass scrip tokens on a dark wooden counter. The largest is stamped one dollar, with a shape cut out of its middle.">
+    <defs>
+      <linearGradient id="cnt" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#17120e"/><stop offset="1" stop-color="#0b0908"/></linearGradient>
+      <radialGradient id="brass" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#f0c670"/><stop offset=".55" stop-color="#c08a36"/><stop offset="1" stop-color="#6e4a18"/></radialGradient>
+    </defs>
+    <rect width="800" height="380" fill="url(#cnt)"/>
+    <g stroke="#221a14" stroke-width="2"><path d="M0 96H800M0 196H800M0 296H800"/></g>
+    <ellipse cx="408" cy="300" rx="150" ry="16" fill="#000" opacity=".5"/>
+    <circle cx="400" cy="186" r="124" fill="url(#brass)"/>
+    <circle cx="400" cy="186" r="112" fill="none" stroke="#5a3c12" stroke-width="2"/>
+    <path d="M400 150 l12 26 h28 l-22 18 8 28 -26 -16 -26 16 8 -28 -22 -18 h28z" fill="#0b0908"/>
+    <path id="arcT" d="M306 186 a94 94 0 0 1 188 0" fill="none"/>
+    <path id="arcB" d="M300 196 a100 100 0 0 0 200 0" fill="none"/>
+    <text font-family="Figtree,sans-serif" font-weight="700" font-size="17" letter-spacing="2.5" fill="#4a300c"><textPath href="#arcT" startOffset="50%" text-anchor="middle">PAYABLE IN MERCHANDISE ONLY</textPath></text>
+    <text font-family="Figtree,sans-serif" font-weight="700" font-size="17" letter-spacing="3" fill="#4a300c"><textPath href="#arcB" startOffset="50%" text-anchor="middle">NOT TRANSFERABLE</textPath></text>
+    <text x="400" y="262" text-anchor="middle" font-family="Libre Baskerville,serif" font-size="30" fill="#4a300c">1.00</text>
+    <ellipse cx="146" cy="318" rx="70" ry="9" fill="#000" opacity=".5"/>
+    <circle cx="140" cy="262" r="56" fill="url(#brass)" opacity=".8"/><circle cx="140" cy="262" r="10" fill="#0b0908"/>
+    <text x="140" y="300" text-anchor="middle" font-family="Libre Baskerville,serif" font-size="18" fill="#4a300c">25</text>
+    <ellipse cx="668" cy="330" rx="56" ry="8" fill="#000" opacity=".5"/>
+    <circle cx="664" cy="286" r="44" fill="url(#brass)" opacity=".7"/><rect x="655" y="270" width="18" height="18" fill="#0b0908"/>
+    <text x="664" y="314" text-anchor="middle" font-family="Libre Baskerville,serif" font-size="15" fill="#4a300c">5</text>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Coal-Camp House · West Virginia, the 1880s to the 1950s</p>
+  <h1>Paid in Scrip</h1>
+  <p class="hook">Put it on your account.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Scrip was the coal company's own money,</b> made of paper or metal. A miner who ran short before payday could draw his wages early in scrip.</li>
+      <li><b>It was worth full value in one place:</b> the company store. The company wouldn't swap it back for dollars.</li>
+      <li><b>On payday the company took its share first:</b> the scrip, the rent, the coal, the doctor. Some paydays, nothing was left.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#worth">1 · Spend a Dollar</a><a href="#names">2 · Clackers</a><a href="#law">3 · The Law</a><a href="#doctor">4 · The Doctor</a><a href="#souls">5 · Their Souls?</a><a href="#end">6 · The End</a>
+  </nav>
+</div>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.game{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:0 0 16px}
+.game h3{font-size:19px;margin:0 0 12px}
+.opts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.opts button{font:600 16px/1.3 Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px 14px;min-height:48px;text-align:left;cursor:pointer}
+.opts button:hover,.opts button:focus-visible{border-color:var(--acc);outline:0}
+.opts button[aria-pressed="true"]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 16%,var(--bg))}
+.out{margin-top:14px;min-height:118px}
+.out .amt{font-family:"Libre Baskerville",serif;font-size:30px;color:var(--acc);margin:0 0 6px}
+.bar{height:12px;border-radius:6px;background:var(--bg);border:1px solid var(--line);overflow:hidden;margin:0 0 10px}
+.bar i{display:block;height:100%;width:0;background:var(--acc);transition:width .4s}
+.out p{margin:0;font-size:16px}
+</style>
+<main class="wrap">
+  <section class="ch" id="worth">
+    <h2><span>Chapter 1</span>What's a Dollar of Scrip Worth?</h2>
+    <p>That depends on where you're standing.</p>
+    <div class="game">
+      <h3>You've drawn one dollar in scrip. Where do you take it?</h3>
+      <div class="opts" id="opts">
+        <button type="button" aria-pressed="false" data-k="store">The company store</button>
+        <button type="button" aria-pressed="false" data-k="town">A store in the next town</button>
+        <button type="button" aria-pressed="false" data-k="trader">The man who buys scrip</button>
+        <button type="button" aria-pressed="false" data-k="window">Back to the pay window</button>
+      </div>
+      <div class="out" aria-live="polite">
+        <p class="amt" id="amt">Tap one to find out.</p>
+        <div class="bar" aria-hidden="true"><i id="bar"></i></div>
+        <p id="why">Try all four. The answer changes every time.</p>
+      </div>
+    </div>
+    <p>Miners called drawing an advance "cutting scrip." Some cut it every single day.</p>
+  </section>
+
+<style>
+.coin{display:grid;gap:10px;margin:0 0 14px;padding:0;list-style:none}
+.coin li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+.coin b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:18px;color:var(--acc);margin-bottom:2px}
+</style>
+  <section class="ch" id="names">
+    <h2><span>Chapter 2</span>Clackers, Flickers and Dugaloos</h2>
+    <p>Nobody in a coal camp called it scrip if they could help it. It was clackers, or flickers, or dugaloos.</p>
+    <p>The first scrip was paper. Paper wore out fast in a miner's pocket, and it was easy to fake. So the companies switched to metal.</p>
+    <p>Most West Virginia companies didn't make their own. They ordered it from two firms in Ohio, the Osborne Register Company in Cincinnati and the Ingle-Schierloh Company in Dayton. Those firms sold the special cash registers that kept track of it, too.</p>
+    <ul class="coin">
+      <li><b>What they said</b>A one-dollar piece made for a coal company at Reed, West Virginia, is stamped on its face: PAYABLE IN MERCHANDISE ONLY. NOT TRANSFERABLE.</li>
+      <li><b>The hole in the middle</b>Many pieces have a shape cut clean out of the center. Collectors use the shapes and the makers' marks to tell one issue from another.</li>
+      <li><b>The date on it</b>That Reed dollar is dated 1950. Scrip lasted a lot longer than most people think.</li>
+    </ul>
+  </section>
+
+  <section class="ch" id="law">
+    <h2><span>Chapter 3</span>The Law Said No. It Didn't Matter.</h2>
+    <p>People were angry about scrip almost from the start.</p>
+    <p>In 1890 a man named M. F. Moran wrote to the state's labor commissioner on behalf of the miners. He said they had a name for the company store: the Pluck-Me.</p>
+    <p>Payday, he wrote, often came 45 or 50 days apart, and some men waited three or four months. A family can't go that long without eating. So they bought on credit at the only store there was.</p>
+    <p>The next year West Virginia passed a law. Scrip had to be a promise to pay in real money. The companies went right on using it.</p>
+    <p>In 1918 the U.S. Supreme Court said scrip could be passed from hand to hand and cashed in.</p>
+    <p class="big">Then, in 1925, West Virginia passed a new scrip law. Coal company lobbyists wrote it.</p>
+    <p>It made scrip non-transferable. A miner could no longer legally sell his scrip or spend it at another store. That is why the dollar from Reed says what it says.</p>
+  </section>
+
+  <section class="ch" id="doctor">
+    <h2><span>Chapter 4</span>The Doctor Was Already Paid</h2>
+    <p>The pay stub on the wall has a line for the doctor. Every miner paid it, sick or well.</p>
+    <p>A coal camp was too small for a doctor to make a living on his own, so the company brought one in and took his pay out of the men's wages. In 1923 a single man paid 75 cents to $1.25 a month. A married man paid $1.50 to $2.</p>
+    <p>That covered the whole family for nearly everything. It did not cover surgery, and it did not cover having a baby. Those cost extra.</p>
+    <p>Some companies handed the doctor all of it. Others kept 10 to 20 percent for the trouble of collecting.</p>
+    <p>The doctor earned his share. He was on his own, with no hospital anywhere close, and he operated and delivered babies on kitchen tables. One coalfield doctor's records show him covering 20,000 miles in a year.</p>
+  </section>
+
+<style>
+.vs{width:100%;border-collapse:collapse;margin:0 0 6px;font-size:16px}
+.vs th,.vs td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.vs th{font-size:13px;color:var(--acc);font-weight:600}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+.vote{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:8px 0 16px}
+.vote h3{font-size:19px;margin:0 0 12px}
+.vote .say{margin:14px 0 0;min-height:52px;font-size:16px}
+.own{display:block;margin-top:14px;font-size:16px;color:var(--soft)}
+.own input{font:600 17px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;width:6.5em;min-height:44px}
+.own input:focus{outline:0;border-color:var(--acc)}
+</style>
+  <section class="ch" id="souls">
+    <h2><span>Chapter 5</span>So Did They Owe Their Souls?</h2>
+    <p>The song says so. The people who have counted don't agree with each other.</p>
+    <div class="two">
+      <div><small>1890 · the miners' side</small>
+        <p>Moran's letter gives prices. He says the Pluck-Me took 25 to 40 percent of a man's wages.</p>
+        <table class="vs"><tr><th></th><th>Other stores</th><th>Company store</th></tr>
+        <tr><td>Flour, a barrel</td><td>$5.50 to $6.50</td><td>$7.50 to $8.65</td></tr>
+        <tr><td>Bacon, a pound</td><td>8¢</td><td>12½¢</td></tr></table>
+        <p class="note">A dollar in 1890 bought about what $37 buys now. So that barrel of flour, 196 pounds of it, ran roughly $205 to $240 in today's money at other stores, and $280 to $320 at the company store. By his numbers the company charged about a third more for flour and half again more for bacon.</p>
+      </div>
+      <div><small>1909 · a federal immigration study</small><p>Investigators found that prices in West Virginia varied from store to store, and that in some out-of-the-way camps they were excessive.</p></div>
+      <div><small>1913 · a professor's count</small><p>It wasn't only groceries. A miner had to buy his own blasting powder, and he bought it from the company. One study found the company marked it up 62 percent on average.</p></div>
+      <div><small>1922 · the government's count</small><p>A federal coal commission compared food prices one December. Company stores in southern West Virginia ran about 4 percent higher than independent stores. Here in the New River field, prices were about 9 percent higher than in Charleston.</p></div>
+      <div><small>1932 · the Quakers' count</small><p>A relief worker sent into the coalfields during the Depression reported company store prices that were typically double those at chain stores nearby.</p></div>
+      <div><small>1986 · an economist's count</small><p>Price Fishback went through the old records. He found most miners were not in debt to the store and got cash on payday. Companies seldom let a scrip debt run past two weeks. When miners were hard to find, one operator cut his store prices "to the bone" to bring them in.</p></div>
+    </div>
+    <div class="game">
+      <h3>Try it on your own groceries. What do you spend in a week?</h3>
+      <div class="opts" id="bill">
+        <button type="button" aria-pressed="false" data-b="100">$100</button>
+        <button type="button" aria-pressed="true" data-b="200">$200</button>
+        <button type="button" aria-pressed="false" data-b="300">$300</button>
+      </div>
+      <div class="out" aria-live="polite">
+        <p id="billout"></p>
+      </div>
+      <label class="own" for="mybill">Or type your own: <span>$</span><input id="mybill" type="number" inputmode="numeric" min="1" max="5000" step="1" placeholder="200"> a week</label>
+    </div>
+    <p><b>So were the miners lying?</b> No. The 4 percent is the odd one out, and there are good reasons for that.</p>
+    <p>It was measured late. By 1922 there were cars and paved roads, and a company that overcharged could lose its customers to the next town. Even the economist who relies on that number says the gap was probably wider in the years before. Moran was writing in 1890, when a miner's only way out of camp was the company's railroad.</p>
+    <p>It is an average. In the districts where miners had a union, company stores were no dearer than anyone else's, and sometimes cheaper. An average can't show you the one camp at the end of the line with no other store for miles. Miners told Senate hearings about those camps in 1913 and again in 1921.</p>
+    <p>And it counts food only. It leaves out the powder, the tools and the rent.</p>
+    <p>So both things can be true. Some camps had fair stores. Others robbed people, and those are the ones the miners were talking about.</p>
+    <p>And even where the prices were fair, the deal wasn't. Scrip was a man's own wages, already earned, and he could spend it in exactly one store. Money you can't take anywhere else isn't quite money. A fair price doesn't fix that.</p>
+    <p>The song isn't really about prices anyway. In the early 1920s, as many as eight out of ten miners in this part of the country lived in a company town. A lease could be ended on about five days' notice. If the men went on strike, the company could cut off their credit at the store and put their families out of the house.</p>
+    <p class="big">A man didn't have to be in debt to the company to belong to it.</p>
+    <div class="vote">
+      <h3>What do you think? Did they owe their souls?</h3>
+      <div class="opts" id="vote">
+        <button type="button" aria-pressed="false" data-v="yes">Yes. It was a trap.</button>
+        <button type="button" aria-pressed="false" data-v="camp">It depended on the camp.</button>
+        <button type="button" aria-pressed="false" data-v="song">No. It's mostly a good song.</button>
+      </div>
+      <p class="say" id="say" aria-live="polite">Pick one. You can change your mind.</p>
+    </div>
+  </section>
+
+  <section class="ch" id="end">
+    <h2><span>Chapter 6</span>Where It All Went</h2>
+    <p>Nobody ever really outlawed scrip out of existence. The automobile did most of the work.</p>
+    <p>Once a miner had a car, he could drive to any store he liked. Mail-order catalogs came to the post office. Other stores started giving credit. Scrip faded through the 1950s as the mines laid men off and the camps emptied out. One Kentucky company kept using it until 1964.</p>
+    <p>The company stores are mostly gone now. The scrip isn't. It turns up at flea markets and in online auctions, and there is a national club of people who collect it. Rare pieces sell for hundreds of dollars.</p>
+    <p class="big">A clacker that once bought a pound of bacon can now buy a week of groceries.</p>
+  </section>
+</main>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Beckley Exhibition Coal Mine</h3><p>Ride into a real mine with a retired miner, then walk through a coal camp: a company house, a school, a church. The pay stub on our wall was seen on a tour here.</p><p class="m">Beckley · about half an hour south of Dark Holler · open in the warm months</p></div>
+    <div class="place"><h3>West Virginia Mine Wars Museum</h3><p>Real scrip and a miner's pay statement, in the town where the Matewan shootout happened.</p><p class="m">Matewan · a couple of hours southwest</p></div>
+    <div class="place"><h3>The Whipple Company Store</h3><p>The last of four identical company stores, a few minutes from here. It is closed, but you can see it from the road.</p><p class="m">Route 612, south of Oak Hill</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "Scrip." Paper and metal, the two Ohio makers, cutting scrip, discounts, the 1891 and 1925 laws, why it faded.</li>
+      <li>National Park Service, Big South Fork, "Scrip: A Coal Miner's Credit Card." Nicknames, what traders paid, the 1918 Supreme Court ruling, scrip in use until 1964.</li>
+      <li>Charleston Gazette, April 29, 2005, quoted in The E-Sylum. Nicknames.</li>
+      <li>Numista, Hatfield-Campbell Creek Coal Company one-dollar scrip, Reed, W. Va., 1950. The wording on the piece.</li>
+      <li>M. F. Moran to the State Commissioner of Labor, November 6, 1890, in the commissioner's first report. West Virginia Archives and History.</li>
+      <li>e-WV, "Coalfield Doctors," drawing on a 1923 U.S. Children's Bureau survey.</li>
+      <li>Price V. Fishback, "Did Coal Miners 'Owe Their Souls to the Company Store'?" Journal of Economic History, 1986.</li>
+      <li>EH.net Encyclopedia, "The Company Town." The 1922 Coal Commission prices, the 1913 powder markup (Lawrence Lynch, Political Science Quarterly), company-town share, leases.</li>
+      <li>Fishback's article also reports the 1909 U.S. Immigration Commission, the Senate hearings, Homer L. Morris's 1932 investigation for the American Friends Service Committee, and the limits of the 1922 survey.</li>
+      <li>ADP ReThink Q, "Coal company scrip." Credit cut off and evictions during strikes; collectors today. Daily Advocate, July 28, 2021, on what rare pieces sell for.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Coal-Camp House</h2>
+  <div class="more"><a href="brooklyn.html">What's in a Name?</a><a href="minewars.html">The Mine Wars and Blair Mountain</a><a href="trapperboys.html">Trapper Boys</a><a href="whipple.html">The Whipple Company Store</a><a href="hawksnest.html">Hawks Nest</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+(function(){
+  var W={
+    store:{amt:"100 cents",pct:100,why:"Full value. This is the one place it spends like a real dollar, at whatever prices the company has set."},
+    town:{amt:"70 to 90 cents",pct:80,why:"If the storekeeper took scrip at all, he usually knocked 10 to 30 percent off. He had to get rid of it somehow, too."},
+    trader:{amt:"75 cents, or less",pct:70,why:"Traders paid cash for scrip and kept a quarter or more for themselves. Men sold it anyway. Cash was the only thing that paid union dues, or a train ticket out."},
+    window:{amt:"Nothing, today",pct:0,why:"The company would not buy its own scrip back for cash. Whatever you didn't draw in scrip came to you in real money on payday, if anything was left."}
+  };
+  var opts=document.getElementById("opts"),amt=document.getElementById("amt"),bar=document.getElementById("bar"),why=document.getElementById("why");
+  opts.addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    [].forEach.call(opts.children,function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+    var r=W[b.dataset.k];amt.textContent=r.amt;bar.style.width=r.pct+"%";why.textContent=r.why;
+  });
+
+  var S={
+    yes:"Plenty of miners said the same. The store, the house, the doctor and the job all belonged to one outfit, and it could take them all away in a week.",
+    camp:"That's where most historians land. A fair store in a good year, a Pluck-Me in a bad one, and no way to know which you'd get until you got there.",
+    song:"The numbers are partly on your side: most miners weren't in debt. But ask yourself why a song about it went to number one in 1955."
+  };
+  var vote=document.getElementById("vote"),say=document.getElementById("say"),KEY="dh-scrip-vote";
+  function pick(v){
+    if(!S[v])return;
+    [].forEach.call(vote.children,function(x){x.setAttribute("aria-pressed",x.dataset.v===v?"true":"false")});
+    say.textContent=S[v];
+  }
+  vote.addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    pick(b.dataset.v);try{localStorage.setItem(KEY,b.dataset.v)}catch(_){}
+  });
+  try{pick(localStorage.getItem(KEY))}catch(_){}
+
+  var bill=document.getElementById("bill"),bo=document.getElementById("billout");
+  function d(n){return "$"+Math.round(n).toLocaleString("en-US")}
+  var mine=document.getElementById("mybill");
+  function mark(w){[].forEach.call(bill.children,function(x){x.setAttribute("aria-pressed",+x.dataset.b===w?"true":"false")})}
+  bill.addEventListener("click",function(e){
+    var b=e.target.closest("button");if(!b)return;
+    mine.value="";mark(+b.dataset.b);show(+b.dataset.b);
+  });
+  function typed(){
+    var w=parseFloat(mine.value);
+    if(!(w>0)){mark(200);show(200);return}
+    w=Math.min(w,5000);mark(w);show(w);
+  }
+  mine.addEventListener("input",typed);mine.addEventListener("change",typed);
+  show(200);
+  function show(w){
+    bo.innerHTML="<b>On "+d(w)+" a week.</b><br>"+"<b>If Moran was right</b> (a third to a half more), the same cart costs you "+d(w*1.35)+" to "+d(w*1.56)+". That is "+d(w*.35*52)+" to "+d(w*.56*52)+" extra over a year.<br><br><b>If the commission was right</b> (about 4 percent more), it costs you "+d(w*1.04)+". That is "+d(w*.04*52)+" extra over a year.";
+  }
+})();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Calls</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the strange phone calls reported around Point Pleasant during the Mothman sightings of 1966 and 1967, and the real shortwave numbers stations that read coded numbers to spies. The reader learns who got the calls, picks up a phone to get a sample broadcast, writes it on a one-time pad and decodes it, reads the court cases that proved the stations were real, weighs who was calling, and gets links to hear a live station. Dark night palette with a red-orange accent and a cream notepad.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   COLOUR near-black ground, bone ink; the TNT Area accent is red-eye orange; the code pad is cream paper with blue ink
+   TYPE Libre Baskerville headlines, Figtree body; a typewriter face for numbers and the pad
+   LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#f2805f;--deep:#0b0a09;--mono:"Courier New",Courier,monospace;--paper:#ece3c8;--print:#2a261f;--pen:#27408b;--red:#a5281b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.who{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.who li{border-left:3px solid var(--acc);padding:2px 0 2px 14px}
+.who b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:18px}
+.set{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:16px 0}
+.btn{font:inherit;font-weight:600;color:var(--deep);background:var(--acc);border:1px solid var(--acc);border-radius:999px;padding:10px 20px;min-height:46px;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--ink);border-color:#4d4740;font-weight:400}
+.btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.btn[disabled]{opacity:.4;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.tape{font-family:var(--mono);font-size:clamp(20px,5.6vw,26px);letter-spacing:.08em;line-height:1.7;margin:16px 0 4px;min-height:3.4em;color:#f3e9cf;overflow-wrap:anywhere}
+.tape .dim{color:#6d675e}
+.note{font-size:13px;color:var(--soft)}
+/* The one-time pad: a sheet of paper. Printed numbers are the pad; blue ink is what the visitor wrote down; red is the answer. */
+.pad{background:var(--paper);color:var(--print);border-radius:3px;padding:16px 14px 14px;margin:18px 0 14px;font-family:var(--mono);box-shadow:0 2px 0 #cfc5a6,0 4px 0 #b9af90}
+.pad .hd{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:700;letter-spacing:.05em;border-bottom:2px solid var(--print);padding-bottom:6px;margin-bottom:10px}
+.pad .legend{font-family:Figtree,sans-serif;font-size:13px;line-height:1.5;margin:0 0 10px}
+.pad .legend .w{color:var(--pen);font-weight:700}.pad .legend .l{color:var(--red);font-weight:700}
+.cells{display:grid;grid-template-columns:repeat(auto-fill,minmax(42px,1fr));gap:10px 6px}
+.cell{text-align:center;line-height:1.3}
+.cell i{display:block;font-style:italic;font-weight:700;font-size:18px;color:var(--pen);min-height:1.3em;border-bottom:1px dotted #9a9079}
+.cell u{display:block;text-decoration:none;font-size:16px;font-weight:700}
+.cell b{display:block;font-size:22px;color:var(--red);min-height:1.3em;border-top:2px solid var(--print);margin-top:2px}
+.how{font-family:Figtree,sans-serif;font-size:14px;margin:12px 0 0;min-height:1.5em}
+.said{font-family:"Libre Baskerville",serif;font-size:clamp(20px,5vw,24px);line-height:1.35;margin:14px 0 0;min-height:1.4em}
+.case{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:12px}
+.case li{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.case small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.case b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:19px;line-height:1.3;margin-bottom:6px}
+.steps{margin:0 0 14px;padding-left:22px}
+.steps li{margin-bottom:8px}
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#decode">Decode it</a><a href="#who">Who called?</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="An old rotary telephone on a table at night, its handset off the hook. A radio tower stands on a far hill, sending out rings of signal.">
+    <defs>
+      <linearGradient id="csky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0b10"/><stop offset="1" stop-color="#201a18"/></linearGradient>
+    </defs>
+    <rect width="800" height="380" fill="url(#csky)"/>
+    <g fill="#e8e2d0" opacity=".6"><circle cx="90" cy="50" r="1.3"/><circle cx="260" cy="90" r="1"/><circle cx="420" cy="40" r="1.2"/><circle cx="540" cy="110" r="1"/></g>
+    <path d="M0 250 Q220 190 430 230 Q640 270 800 210 V380 H0z" fill="#100e0d"/>
+    <g stroke="#3a352f" stroke-width="3" fill="none"><path d="M650 216 L664 70 L678 216"/><path d="M655 170 H673 M658 130 H670 M661 100 H667"/></g>
+    <circle cx="664" cy="66" r="4" fill="#f2805f"/>
+    <g fill="none" stroke="#f2805f" stroke-width="2" opacity=".55"><path d="M640 66 a24 24 0 0 1 48 0" /><path d="M622 66 a42 42 0 0 1 84 0" opacity=".7"/><path d="M604 66 a60 60 0 0 1 120 0" opacity=".45"/></g>
+    <rect x="0" y="318" width="800" height="62" fill="#1c1611"/>
+    <g fill="#0a0908">
+      <path d="M180 318 q0 -50 60 -56 h80 q60 6 60 56z"/>
+      <rect x="214" y="246" width="132" height="18" rx="6"/>
+      <path d="M430 300 q10 -22 40 -18 l60 10 q24 8 16 26z"/>
+    </g>
+    <circle cx="280" cy="292" r="22" fill="#1e1a17" stroke="#3a352f" stroke-width="3"/>
+    <circle cx="280" cy="292" r="7" fill="#0a0908"/>
+    <path d="M360 300 q30 40 80 12" stroke="#0a0908" stroke-width="5" fill="none"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the TNT Area · Point Pleasant, 1966 to 1967</p>
+  <h1>The Calls</h1>
+  <p class="hook">Stay on the line.</p>
+  <span class="tag">5-minute read, plus one secret message</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>During the Mothman year,</b> the people who saw him, and the people the men in suits visited, said their phones went strange: static, beeps, and sometimes a voice reading numbers.</li>
+      <li><b>Voices reading numbers were real.</b> All through the Cold War, shortwave radio "numbers stations" broadcast them, with no music and no explanation.</li>
+      <li><b>They are widely believed to be orders for spies,</b> and some are still on the air tonight.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#hear">1 · Pick Up</a><a href="#decode">2 · Decode It</a><a href="#proof">3 · The Proof</a><a href="#who">4 · Who Called?</a><a href="#listen">5 · Hear a Real One</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="hear">
+    <h2><span>Chapter 1</span>Pick Up</h2>
+    <p>The sign says voices reading numbers really were on the air in 1966. Here is what one was like. A numbers station broadcast has a shape: a tune or a phrase to open, then the numbers in groups of five, then a flat "end," and nothing.</p>
+    <p>Here is one we made. It isn't a real spy message. But it is a real code, and it does say something.</p>
+    <div class="set">
+      <div class="row"><button class="btn" id="pick" type="button">Pick up the phone</button><button class="btn ghost" id="hang" type="button" hidden>Hang up</button></div>
+      <p class="tape" id="tape" aria-live="polite"><span class="dim">· · · · ·</span></p>
+      <p class="note">With your sound on you may hear it beep, one tone for each number. Some phones and apps keep pages like this one quiet.</p>
+    </div>
+  </section>
+
+  <section class="ch" id="decode">
+    <h2><span>Chapter 2</span>Decode It</h2>
+    <p>A spy in the field has one thing you don't: a little pad of random numbers. The people who sent the message hold the only other copy. It's called a one-time pad, because each page is used once and then burned.</p>
+    <p>Here's yours. The numbers printed on it were there before the phone ever rang.</p>
+    <div class="pad" id="padbox">
+      <div class="hd"><span id="padname">YOUR PAD · PAGE 7</span><span>BURN AFTER USE</span></div>
+      <p class="legend"><span class="w">Blue ink:</span> what you heard, written in above each printed number. <b>Printed:</b> the pad. <span class="l">Red:</span> the answer.</p>
+      <div class="cells" id="cells"></div>
+      <p class="how" id="how"></p>
+    </div>
+    <div class="row">
+      <button class="btn" id="go" type="button">Step 1 · Write down what you heard</button>
+      <button class="btn ghost" id="again" type="button" hidden>Start over</button>
+    </div>
+    <p class="said" id="said" aria-live="polite"></p>
+    <p style="margin-top:18px">Each answer is a letter: 1 is A, 2 is B, on up to 26 for Z.</p>
+    <p><b>Then see what happens with the wrong pad.</b> Say somebody else was listening, with a different page of numbers. Once you've decoded the message, the button above lets you swap pads.</p>
+    <p class="note">Same numbers off the phone. Different printed numbers underneath.</p>
+    <p class="big">Without the right pad, those numbers could say anything at all. So nobody listening in can ever prove what they say.</p>
+    <p>It's why a spy needs nothing but an ordinary radio, which is no crime to own. And it's why it doesn't matter that the whole world can hear.</p>
+  </section>
+
+  <section class="ch" id="proof">
+    <h2><span>Chapter 3</span>The Proof</h2>
+    <p>For most of the Cold War no government would say what the stations were. Then the court cases started.</p>
+    <ul class="case">
+      <li><small>Miami, 1995 to 2001</small><b>The FBI copied the pad.</b>Agents slipped into a Cuban spy's apartment and copied the program he used to decode a station called Atención. When his spy ring went on trial, prosecutors used it to decode the broadcasts and show them to the jury.</li>
+      <li><small>Washington, 2001</small><b>The analyst.</b>Ana Montes worked for American military intelligence and spied for Cuba. Prosecutors said her orders came by coded shortwave radio.</li>
+      <li><small>The suburbs, 2010</small><b>The neighbors.</b>When the FBI rounded up a ring of Russian agents living as ordinary American couples, it found they got their messages the same way.</li>
+    </ul>
+    <p>The best-known station opened with two bars of an old English folk song, over and over, before the numbers. Listeners named it the Lincolnshire Poacher. It is believed to have been British, and it ran from the 1970s until 2008.</p>
+    <p>They haven't stopped. In 2026, listeners found a brand-new station reading numbers in Persian, and tracked its signal to a military base in Germany.</p>
+  </section>
+
+  <section class="ch" id="who">
+    <h2><span>Chapter 4</span>So Who Was Calling Point Pleasant?</h2>
+    <p>Numbers stations are radio. They don't ring your telephone. And nobody in Point Pleasant taped one of the calls, so there is nothing to check them against. Here are the answers people have given.</p>
+    <ul class="case">
+      <li><small>The ordinary answer</small><b>Crossed wires.</b>In 1966 a lot of country telephones were party lines, with several houses on one wire. Lines crossed. And a strong radio signal can leak into telephone wiring, which is why people sometimes hear a station faintly under a call.</li>
+      <li><small>The answer from across this room</small><b>Gray Barker.</b>He knew Keel, and he loved a prank. In 1967 Keel wrote to him and asked straight out whether "any of your cronies are planting occasional hoax calls." A British folklore scholar says there is some evidence that Barker made some of the calls himself.</li>
+      <li><small>John Keel's answer</small><b>Something that wasn't human.</b>He took the voices seriously enough to dedicate one of his books to one of them.</li>
+    </ul>
+    <p class="big">Nobody has ever settled it.</p>
+  </section>
+
+  <section class="ch" id="listen">
+    <h2><span>Chapter 5</span>Hear a Real One</h2>
+    <p>You can do this on your phone, tonight, for free.</p>
+    <ol class="steps">
+      <li><b>Find out who's on next.</b> A group of volunteers called Priyom keeps a running schedule of numbers stations, with the time and the frequency. <a href="https://priyom.org/">priyom.org</a></li>
+      <li><b>Borrow a radio.</b> The University of Twente in the Netherlands runs a shortwave receiver anyone can tune over the internet. <a href="http://websdr.ewi.utwente.nl:8901/">websdr.ewi.utwente.nl:8901</a></li>
+      <li><b>Type in the frequency</b> from the schedule a minute or two early, and wait.</li>
+    </ol>
+    <p>After dark is best. Shortwave travels farther at night.</p>
+  </section>
+</main>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Wikipedia, "Numbers station." The format, shortwave, one-time pads, the court cases, the Lincolnshire Poacher, the 2026 station.</li>
+      <li>David Clarke, "The Mothman of West Virginia: A Case Study in Legendary Storytelling," and "A New Demonology: John Keel and The Mothman Prophecies" (Sheffield Hallam University). Keel's calls, the voices, the book's dedication, Gray Barker's pranks.</li>
+      <li>John C. Sherwood, "Gray Barker's Book of Bunk: Mothman, Saucers, and MIB," Skeptical Inquirer (May/June 2002). Keel's letter to Barker.</li>
+      <li>Culture Frontier, "Tales of the Mothman." Witnesses and the number-reciting calls.</li>
+      <li>Priyom.org, on its schedule and on listening through the University of Twente receiver.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the TNT Area</h2>
+  <div class="more"><a href="mothman.html">Mothman and the Silver Bridge</a><a href="mib.html">Men in Black &amp; Indrid Cold</a><a href="barker.html">Gray Barker</a><a href="cornstalk.html">The Curse of Cornstalk</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script>
+{
+/* One message, two pads. The broadcast is (letter + pad) for each letter, kept to two digits.
+   The second pad is worked out so the same broadcast decodes to a different message of the same length. */
+const A=s=>[...s.replace(/ /g,'')].map(c=>c.charCodeAt(0)-64);
+const real="STAY ON THE LINE",fake="YOU SAW NOTHING";
+const p1=[37,82,15,64,9,51,28,73,46,90,12,58,33];
+const heard=A(real).map((n,i)=>(n+p1[i])%100);
+const p2=heard.map((h,i)=>(h-A(fake)[i]+100)%100);
+const two=n=>String(n).padStart(2,'0');
+const shape=(letters,src)=>{let i=0;return src.split(' ').map(w=>letters.slice(i,i+=w.length).join('')).join(' ')};
+
+/* The broadcast: six groups of five digits (the last four digits are filler zeros). Beeps are made in the browser, one tone per digit. */
+const digits=heard.map(two).join('')+'0000';
+const groups=digits.match(/.{5}/g);
+const tape=document.getElementById('tape'),pick=document.getElementById('pick'),hang=document.getElementById('hang');
+let timer=null,step=0,ctx=null;
+const beepGroup=g=>{if(!ctx)return;try{[...g].forEach((d,i)=>{const t=ctx.currentTime+i*.26,o=ctx.createOscillator(),v=ctx.createGain();o.type='sine';o.frequency.value=420+Number(d)*55;v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(.12,t+.02);v.gain.setValueAtTime(.12,t+.16);v.gain.linearRampToValueAtTime(0,t+.2);o.connect(v).connect(ctx.destination);o.start(t);o.stop(t+.22)})}catch(e){}};
+const stop=()=>{clearInterval(timer);timer=null;try{if(ctx)ctx.close()}catch(e){}ctx=null;pick.hidden=false;hang.hidden=true};
+const line=n=>groups.map((g,i)=>i<n?g:'<span class="dim">·····</span>').join(' ');
+pick.addEventListener('click',()=>{stop();step=0;pick.hidden=true;hang.hidden=false;
+  try{const C=window.AudioContext||window.webkitAudioContext;if(C){ctx=new C();if(ctx.resume)ctx.resume()}}catch(e){ctx=null}
+  tape.innerHTML='<span class="dim">Attention. Attention.</span>';
+  timer=setInterval(()=>{step++;
+    if(step<=groups.length){tape.innerHTML=line(step);beepGroup(groups[step-1])}
+    else{tape.innerHTML=line(groups.length)+' <span class="dim">END</span>';stop();pick.textContent='Play it again'}
+  },1900)});
+hang.addEventListener('click',()=>{stop();tape.innerHTML='<span class="dim">· · · · ·</span>'});
+
+/* The pad. Printed numbers show from the start; step 1 writes in what was heard; step 2 subtracts; step 3 swaps the pad. */
+const cells=document.getElementById('cells'),said=document.getElementById('said'),how=document.getElementById('how'),padname=document.getElementById('padname');
+const go=document.getElementById('go'),again=document.getElementById('again');
+let pad=p1,src=real,stage=0;
+const printPad=()=>{[...cells.children].forEach((c,i)=>{c.querySelector('u').textContent='−'+two(pad[i]);c.querySelector('b').textContent=''})};
+cells.innerHTML=heard.map(()=>'<div class="cell"><i></i><u></u><b></b></div>').join('');printPad();
+/* One button walks through the steps and is never left greyed out: write down, take away, then swap pads back and forth. */
+const label=()=>{go.textContent=stage===0?'Step 1 · Write down what you heard':stage===1?'Step 2 · Take away the pad':pad===p1?"Step 3 · Swap in a stranger's pad":'Put your own pad back';again.hidden=stage===0};
+const setPad=strange=>{pad=strange?p2:p1;src=strange?fake:real;padname.textContent=strange?"A STRANGER'S PAD · PAGE 7":'YOUR PAD · PAGE 7';printPad()};
+const solve=after=>{const out=[];[...cells.children].forEach((c,i)=>{const n=(heard[i]-pad[i]+100)%100,L=String.fromCharCode(64+n);c.querySelector('b').textContent=L;out.push(L)});
+  const n0=(heard[0]-pad[0]+100)%100;how.textContent='First one: '+two(heard[0])+' take away '+two(pad[0])+' is '+n0+', and letter number '+n0+' is '+out[0]+'.'+(heard[0]<pad[0]?' (When the top number is smaller, add 100 to it first.)':'');
+  said.textContent=shape(out,src)+'. '+after};
+go.addEventListener('click',()=>{
+  if(stage===0){[...cells.children].forEach((c,i)=>c.querySelector('i').textContent=two(heard[i]));how.textContent='Those are the numbers from the phone, two at a time.';stage=1}
+  else if(stage===1){solve('That was for you.');stage=2}
+  else{const strange=pad===p1;setPad(strange);solve(strange?'Same numbers. Different pad.':'That was for you.')}
+  label()});
+again.addEventListener('click',()=>{stage=0;setPad(false);[...cells.children].forEach(c=>c.querySelector('i').textContent='');how.textContent='';said.textContent='';label()});
+}
+</script>
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

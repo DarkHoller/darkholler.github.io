@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Pepperoni Roll</title>
+<meta name="claude:search" content="A phone-first story page for the West Virginia Pepperoni Roll Museum, read after scanning a card in the room. It tells what the wall signs leave out: the baker who quit the mine, the year Washington nearly shut the bakeries down, the roll going to war, ball games and gas stations, and why it still is not the official state food. A three-question quiz tells visitors what kind of pepperoni roll person they are. Warm cream page with bread gold and pepperoni red.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* West Virginia Pepperoni Roll Museum story pages. Same bones as the Dark Holler pages, opposite mood.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   VOICE: warm church-lady headings, plain no-nonsense text. Nothing spooky.
+   COLOUR cream ground, bread gold, pepperoni red (from the museum logo). Single light theme on purpose.
+   TYPE Libre Baskerville headlines, Figtree body. LAYOUT one reading column, 680px. */
+:root{color-scheme:light;--bg:#fbf5e9;--panel:#fffaf0;--line:#e6d9bf;--ink:#2b2019;--soft:#6f6052;--acc:#b3311f;--gold:#e9b45a;--deep:#f3e4c4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px;gap:12px}
+.logo{font-family:"Libre Baskerville",serif;font-size:16px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none;white-space:nowrap}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:42vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#fff;background:#2b2019b3;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);font-weight:600;margin:0 0 10px}
+h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#4a3a2e;margin:0 0 14px}
+</style>
+<header class="top"><div class="wrap">
+  <a class="logo" href="pepperoni-roll.html">WV Pepperoni Roll Museum</a>
+  <nav><a href="#kind">Which kind are you?</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 340" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Three golden pepperoni rolls on a red and white checked cloth.">
+    <defs><pattern id="ging" width="80" height="80" patternUnits="userSpaceOnUse"><rect width="80" height="80" fill="#fbf1e2"/><rect width="40" height="80" fill="#b3311f" opacity=".28"/><rect width="80" height="40" fill="#b3311f" opacity=".28"/></pattern></defs>
+    <rect width="800" height="340" fill="url(#ging)"/>
+    <g stroke="#2b2019" stroke-width="5" stroke-linejoin="round">
+      <g transform="rotate(-8 250 190)"><rect x="130" y="140" width="240" height="96" rx="46" fill="#e9b45a"/><ellipse cx="352" cy="188" rx="20" ry="40" fill="#f6dc9c"/><circle cx="352" cy="188" r="13" fill="#b3311f"/></g>
+      <g transform="rotate(6 520 150)"><rect x="410" y="96" width="230" height="92" rx="44" fill="#eec06c"/><ellipse cx="622" cy="142" rx="19" ry="38" fill="#f6dc9c"/><circle cx="622" cy="142" r="12" fill="#b3311f"/></g>
+      <g transform="rotate(-3 520 250)"><rect x="420" y="206" width="236" height="94" rx="45" fill="#e4a94c"/><ellipse cx="638" cy="253" rx="19" ry="39" fill="#f6dc9c"/><circle cx="638" cy="253" r="12" fill="#b3311f"/></g>
+    </g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the West Virginia Pepperoni Roll Museum</p>
+  <h1>The Pepperoni Roll</h1>
+  <p class="hook">There's more where that came from, honey.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Miners' wives baked the pepperoni right inside the bread,</b> so a man with coal on his hands could eat lunch with one of them.</li>
+      <li><b>Three bakeries say they sold it first.</b> All three were probably beaten by somebody's kitchen.</li>
+      <li><b>Everybody calls it West Virginia's state food.</b> Officially, it isn't.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#baker">1 · The Baker</a><a href="#usda">2 · 1987</a><a href="#war">3 · Off to War</a><a href="#games">4 · Ball Games</a><a href="#official">5 · Not Official</a><a href="#kind">6 · Which Kind?</a>
+  </nav>
+</div>
+
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;font-weight:600;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;font-weight:600;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<main class="wrap">
+  <section class="ch" id="baker">
+    <h2><span>Chapter 1</span>The Man Who Quit the Mine</h2>
+    <p>Giuseppe Argiro, the Fairmont baker on our wall, was a coal miner first. He saved until he could leave the mine for good, and then he opened his bakery.</p>
+    <p>He didn't get the roll right on the first try. His family said he kept changing the dough, the pepperoni and how much of each went in, until he was satisfied.</p>
+    <p>The recipe went to his son Frank, who everybody called Cheech. The family ran the bakery until 1996, when it was sold. The new owners kept his recipe.</p>
+    <p class="big">A miner invented a miner's lunch. Then he got out of the mine.</p>
+  </section>
+
+  <section class="ch" id="usda">
+    <h2><span>Chapter 2</span>The Year Washington Nearly Took It Away</h2>
+    <p>In 1987 the federal government came close to putting West Virginia's pepperoni roll bakeries out of business. It started when one bakery shipped some rolls across the state line into Maryland.</p>
+    <p>That got the attention of the U.S. Department of Agriculture, which inspects meat. The pepperoni had already been inspected before it went into the dough. The department decided the finished roll needed inspecting too.</p>
+    <div class="two">
+      <div><small>What Washington wanted</small><p>Every bakery that made pepperoni rolls would be treated as a meat plant, with an inspector in the building every day. The bakers said they could never afford it.</p></div>
+      <div><small>What Washington suggested</small><p>Cut each roll in half and call it a "pepperoni sandwich." A cut sandwich didn't fall under the rule.</p></div>
+      <div><small>What the bakers said</small><p>No. Nobody was going to buy half a pepperoni roll.</p></div>
+    </div>
+    <p>The bakers called Senator Jay Rockefeller. He went to see the Secretary of Agriculture, Richard Lyng. After that meeting, the secretary gave pepperoni roll bakeries an exemption of their own.</p>
+    <p class="big">It may be the only time a United States senator went to a Cabinet secretary over a lunch.</p>
+  </section>
+
+  <section class="ch" id="war">
+    <h2><span>Chapter 3</span>It Went Off to War</h2>
+    <p>The United States military feeds its troops a version of the pepperoni roll. It first showed up in the early 2000s, in the sealed field meals soldiers carry.</p>
+    <p>A few years later the Army moved it into a smaller ration made for soldiers on patrol, who may be out for three days and have to eat while they walk. Nothing in that pack needs heating or a fork.</p>
+    <p>That is the same job the roll was baked for in the first place: a meal for somebody doing hard work a long way from a kitchen, with no way to wash up.</p>
+    <p class="note">The military's rolls are made in North Carolina, not West Virginia. We'll let that go.</p>
+  </section>
+
+  <section class="ch" id="games">
+    <h2><span>Chapter 4</span>Ball Games, Bake Sales and Gas Stations</h2>
+    <p>In north-central West Virginia, the pepperoni roll left the dinner bucket a long time ago. Here is where it went.</p>
+    <div class="two">
+      <div><small>School</small><p>Cafeterias served them at lunch. Booster clubs and church groups baked them by the hundred to pay for uniforms and band trips. The woman who wrote the book on the pepperoni roll says that when she got to college and met people from other states, she had to ask what on earth they had sold for fundraisers.</p></div>
+      <div><small>Friday night</small><p>High school football did a lot to spread them. The concession stand sold them right next to the hot dogs and popcorn.</p></div>
+      <div><small>The gas station</small><p>Bakeries wrap them and send them out to convenience stores all over the state. For a lot of West Virginians, a pepperoni roll by the cash register is what coming home looks like.</p></div>
+      <div><small>The ballpark</small><p>At West Virginia Black Bears baseball games near Morgantown, people in pepperoni roll costumes race across the field. One of them, Double-Stuffed Dave, ran for four seasons without winning once. He retired in 2019. The fans voted on a name for his replacement and picked Paisley.</p></div>
+    </div>
+    <p>They traveled, too. West Virginians who went north for factory work took the roll along, and it caught on with auto workers around Detroit.</p>
+  </section>
+
+  <section class="ch" id="official">
+    <h2><span>Chapter 5</span>Why It Still Isn't Official</h2>
+    <p>The sign on our wall says lawmakers have tried three times to make the pepperoni roll the official state food. Here is how each try went.</p>
+    <div class="two">
+      <div><small>2013</small><p>A resolution was introduced in the House of Delegates and set aside.</p></div>
+      <div><small>2021</small><p>This one passed the House. Then it went to the state Senate and never came up for a vote.</p></div>
+      <div><small>2023</small><p>Forty-one delegates signed on. It was sent to a committee and stayed there.</p></div>
+    </div>
+    <p>One reason it keeps stalling: some lawmakers see it as a north-central West Virginia food, and not one that belongs to the whole state equally. We'd point out that it's selling just fine in Oak Hill.</p>
+    <p><b>And the pepperoni is about to change.</b> In 2025 West Virginia passed a law against certain food additives. One of them is a preservative found in most store-bought pepperoni. Bakeries have until the start of 2028 to switch. A couple of the old bakeries were already making theirs without it.</p>
+    <p class="note">Last checked December 2026.</p>
+  </section>
+
+<style>
+.game{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;margin:0 0 16px}
+.game h3{font-size:19px;margin:0 0 4px}
+.q{margin:16px 0 0}
+.q p{font-weight:600;margin:0 0 8px}
+.opts{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(130px,1fr))}
+.opts button{font:600 15px/1.25 Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px 10px;min-height:52px;cursor:pointer}
+.opts button:hover,.opts button:focus-visible{border-color:var(--acc);outline:0}
+.opts button[aria-pressed="true"]{border-color:var(--acc);background:var(--acc);color:#fff}
+.verdict{margin:18px 0 0;padding:4px 0 4px 18px;border-left:4px solid var(--gold);min-height:120px}
+.verdict b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:21px;line-height:1.25;margin-bottom:6px}
+.verdict span{display:block;font-size:16px;margin-bottom:6px}
+.reset{margin-top:12px;font:600 15px Figtree,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 14px;min-height:44px;cursor:pointer}
+</style>
+  <section class="ch" id="kind">
+    <h2><span>Chapter 6</span>Now, Which Kind Are You?</h2>
+    <p>The jars in the room only ask one question. Here it is again, with the other two.</p>
+    <div class="game">
+      <h3>Three questions. Answer honestly.</h3>
+      <div class="q" data-q="p"><p>How do you want your pepperoni?</p>
+        <div class="opts"><button type="button" aria-pressed="false" data-v="sticks">In sticks</button><button type="button" aria-pressed="false" data-v="slices">In slices</button><button type="button" aria-pressed="false" data-v="ground">Ground up</button></div></div>
+      <div class="q" data-q="c"><p>Cheese?</p>
+        <div class="opts"><button type="button" aria-pressed="false" data-v="no">No, ma'am</button><button type="button" aria-pressed="false" data-v="yes">Yes, please</button></div></div>
+      <div class="q" data-q="h"><p>Hot or cold?</p>
+        <div class="opts"><button type="button" aria-pressed="false" data-v="cold">Straight out of the bag</button><button type="button" aria-pressed="false" data-v="hot">Warmed up</button></div></div>
+      <div class="verdict" id="verdict" aria-live="polite"><b>Go on, pick one.</b><span>You can change your mind as often as you like. Everybody does.</span></div>
+      <button type="button" class="reset" id="again" hidden>Start over</button>
+    </div>
+  </section>
+</main>
+
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+</style>
+<section class="wrap sec" id="visit">
+  <h2>Go taste it</h2>
+  <div class="cards">
+    <div class="place"><h3>Right here</h3><p>We sell fresh pepperoni rolls in this building. Start there. You've earned one.</p><p class="m">705 Main Street, Oak Hill</p></div>
+    <div class="place"><h3>Country Club Bakery</h3><p>Giuseppe Argiro's bakery, from Chapter 1. Still open, and still using his recipe.</p><p class="m">Fairmont · about two hours north of Oak Hill</p></div>
+    <div class="place"><h3>The West Virginia Pepperoni Roll Trail</h3><p>Bakeries and shops around the state. Sign up and the free passport comes to your phone. Try a few and decide who's right.</p><p><a href="https://marioncvb.com/wv-pepperoni-roll-trail/">Get the Pepperoni Roll Trail passport</a></p><p class="m">Run by the Marion County visitors bureau and its partners</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Colleen Anderson, "The Pepperoni Roll: State Food of West Virginia," <i>Goldenseal</i>, Spring 2006. Giuseppe Argiro, his years in the mines, and his experimenting.</li>
+      <li>e-WV: The West Virginia Encyclopedia, "Pepperoni Rolls." Frank "Cheech" Argiro.</li>
+      <li><i>Paste</i>, "History of the Pepperoni Roll." The 1996 sale of the bakery.</li>
+      <li>CooksInfo, "Pepperoni Rolls." 45 cents a dozen and a nickel apiece.</li>
+      <li>Wikipedia, "Pepperoni roll." The 1987 dispute, the "pepperoni sandwich" suggestion, Senator Rockefeller and Secretary Lyng; military rations; the 2013 and 2021 resolutions; Michigan.</li>
+      <li>West Virginia Explorer, "Pepperoni rolls in West Virginia." Schools, fundraisers, football, convenience stores, and why the state food resolutions stalled.</li>
+      <li>MetroNews interview with Candace Nelson, author of <i>The West Virginia Pepperoni Roll</i> (WVU Press, 2017). Fundraisers.</li>
+      <li>West Virginia Black Bears news releases, 2019 and 2020. Double-Stuffed Dave and Paisley.</li>
+      <li>West Virginia Legislature, House Concurrent Resolution 19 (2023).</li>
+      <li>WBOY, March 27, 2025. The additives law and the 2028 deadline for bakeries.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the museum</h2>
+  <div class="more"><a href="she-didnt-just-bake.html">She Didn't Just Bake</a></div>
+  <footer><b>West Virginia Pepperoni Roll Museum</b><br>705 Main Street, Oak Hill, West Virginia<br>Come back hungry.</footer>
+</section>
+
+<script>
+(function(){
+  var A={p:null,c:null,h:null};
+  var qs=document.querySelectorAll(".q"),verdict=document.getElementById("verdict"),again=document.getElementById("again");
+  var P={
+    sticks:["You're a stick person.","Old-fashioned, and not about to apologize for it."],
+    slices:["You're a slice person.","You like things shared out fair and even."],
+    ground:["You're a ground person.","There aren't many of you, and every one of you is sure."]
+  };
+  function set(head,lines){
+    verdict.innerHTML="";
+    var b=document.createElement("b");b.textContent=head;verdict.appendChild(b);
+    lines.forEach(function(t){var s=document.createElement("span");s.textContent=t;verdict.appendChild(s)});
+  }
+  function draw(){
+    [].forEach.call(qs,function(q){
+      var k=q.dataset.q;
+      [].forEach.call(q.querySelectorAll("button"),function(b){b.setAttribute("aria-pressed",A[k]===b.dataset.v?"true":"false")});
+    });
+    var n=(A.p?1:0)+(A.c?1:0)+(A.h?1:0);
+    again.hidden=n===0;
+    if(n===0){set("Go on, pick one.",["You can change your mind as often as you like. Everybody does."]);return}
+    if(n<3){set(n===1?"That's one. Two to go.":"One more.",["Take your time. Nobody's rushing you."]);return}
+    var lines=[P[A.p][1]];
+    if(A.c==="yes"&&A.h==="hot")lines.push("Cheese, and warmed up. You're about halfway to a pizza, and happy there.");
+    else if(A.c==="yes")lines.push("And cheese. The purists will have something to say. Let them.");
+    else lines.push("No cheese, either. The purists are proud of you.");
+    if(A.h==="cold")lines.push("Straight out of the bag, like it rode to work in a bucket.");
+    else if(A.c!=="yes")lines.push("Warmed up. Sensible.");
+    lines.push("Somebody on the Pepperoni Roll Trail bakes one just your way. The link is below.");
+    set(P[A.p][0],lines);
+  }
+  document.querySelector(".game").addEventListener("click",function(e){
+    var b=e.target.closest(".opts button");if(!b)return;
+    A[b.closest(".q").dataset.q]=b.dataset.v;draw();
+  });
+  again.addEventListener("click",function(){A={p:null,c:null,h:null};draw()});
+  var h=window.claude&&window.claude.hot;
+  if(h&&h.snapshot)h.snapshot(function(){return{a:A}});
+  function start(d){if(d&&d.a){A.p=d.a.p||null;A.c=d.a.c||null;A.h=d.a.h||null}draw()}
+  if(h&&h.ready)h.ready(start);else start(h&&h.data||{});
+})();
+</script>
+</body>
+</html>

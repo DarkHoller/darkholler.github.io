@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hell with a River Through It</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the ghost towns of the New River Gorge: Thurmond and its rival hotel across the river, the coal baron Joseph Beury, Nuttallburg and Henry Ford's conveyor, Kaymoor and Sewell. It tells what the exhibit sign leaves out and ends with a guide to which towns can be visited, each marked with how hard it is to reach. Dark night palette with a moss-green accent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story pages: a night page read after scanning a QR card.
+   RULE: the sign makes the claim, this page tells the stories behind it. Only the 30-second version repeats the wall.
+   This page's one interactive: the admission log as a tap-to-count list (the web twin of the room's intake form).
+   COLOUR near-black ground, bone ink, moss green as the Woods accent
+   TYPE Libre Baskerville headlines, Figtree body. LAYOUT one reading column, 680px. Single dark theme on purpose. */
+:root{color-scheme:dark;--bg:#101311;--panel:#1a1e1b;--line:#2b312d;--ink:#ece8df;--soft:#a8aea9;--acc:#a9d08e;--deep:#0a0c0b}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px;align-items:center}
+.top nav a{color:var(--soft);text-decoration:none}
+.count{font-size:14px;color:var(--acc);font-weight:600}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(34px,8vw,50px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.who{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:14px}
+.who li{border-left:3px solid var(--acc);padding:2px 0 2px 14px}
+.who b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:19px;line-height:1.3;margin-bottom:2px}
+.log h3{font-family:Figtree,sans-serif;font-weight:600;font-size:14px;color:var(--acc);margin:18px 0 8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{font:inherit;font-size:15px;color:var(--ink);background:transparent;border:1px solid #454c46;border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer;text-align:left}
+.chips button:hover{border-color:var(--acc)}
+.chips button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.chips button[aria-pressed="true"]{background:var(--acc);border-color:var(--acc);color:var(--deep);font-weight:600}
+.verdict{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:20px 0 8px}
+.verdict small{display:block;font-size:13px;color:var(--acc);margin-bottom:6px}
+.verdict p{margin:0;font-family:"Libre Baskerville",serif;font-size:19px;line-height:1.45}
+.note{font-size:13px;color:var(--soft)}
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-family:"Libre Baskerville",serif;font-size:clamp(20px,5vw,24px);line-height:1.42}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,150px),1fr));gap:10px;margin:0 0 14px}
+.nums div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:14px}
+.nums b{display:block;font-family:"Libre Baskerville",serif;font-weight:400;font-size:26px;color:var(--acc);line-height:1.1;margin-bottom:4px}
+.nums span{font-size:14px;color:var(--soft)}
+.place[hidden]{display:none}
+.place .eff{display:inline-block;font-size:13px;color:var(--acc);border:1px solid var(--line);border-radius:999px;padding:2px 10px;margin:0 0 8px}
+</style>
+</head>
+<body>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Go see them</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A deep river gorge at night. A railroad track runs along the river past a row of dark, empty buildings, and trees crowd in from both sides.">
+    <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0b1012"/><stop offset="1" stop-color="#1a2520"/></linearGradient>
+    <linearGradient id="riv" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22302c"/><stop offset="1" stop-color="#141c1a"/></linearGradient></defs>
+    <rect width="800" height="380" fill="url(#sky)"/>
+    <path d="M0 0 L0 250 Q120 150 260 190 L300 60 Q180 0 0 0z" fill="#0d1210"/>
+    <path d="M800 0 L800 230 Q680 140 560 180 L500 40 Q640 0 800 0z" fill="#0d1210"/>
+    <path d="M0 330 Q250 280 800 300 V380 H0z" fill="url(#riv)"/>
+    <path d="M0 300 Q300 250 800 268 V290 Q300 272 0 322z" fill="#0a0d0b"/>
+    <path d="M0 306 Q300 258 800 276" stroke="#3a433d" stroke-width="2" fill="none"/><path d="M0 314 Q300 266 800 284" stroke="#3a433d" stroke-width="2" fill="none"/>
+    <g fill="#080a09"><rect x="300" y="196" width="60" height="70"/><rect x="364" y="182" width="72" height="84"/><rect x="440" y="204" width="54" height="62"/><rect x="498" y="190" width="64" height="78"/></g>
+    <g fill="#141a16"><rect x="312" y="210" width="8" height="12"/><rect x="336" y="210" width="8" height="12"/><rect x="378" y="198" width="8" height="12"/><rect x="402" y="198" width="8" height="12"/><rect x="378" y="224" width="8" height="12"/><rect x="452" y="218" width="8" height="12"/><rect x="512" y="204" width="8" height="12"/><rect x="536" y="204" width="8" height="12"/></g>
+    <rect x="402" y="224" width="8" height="12" fill="#e8c888" opacity=".75"/>
+  </svg>
+  <span class="ill">Placeholder · your art or photo goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Woods · the New River Gorge, twenty minutes from here</p>
+  <h1>Hell with a River Through It</h1>
+  <p class="hook">The gorge kept more than these.</p>
+  <span class="tag">6-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>The railroad came through the New River Gorge in 1873.</b> About fifty coal towns grew up along it.</li>
+      <li><b>Thurmond was the wildest.</b> People said the only difference between it and hell was the river.</li>
+      <li><b>The coal ran out and the people left.</b> The trees took the towns back. You can still walk into some of them.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#thurmond">1 · Thurmond</a><a href="#dunglen">2 · The Hotel</a><a href="#beury">3 · The Colonel</a><a href="#nuttall">4 · Ford's Town</a><a href="#visit">5 · Go See Them</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="thurmond">
+    <h2><span>Chapter 1</span>How Big Thurmond Really Was</h2>
+    <p>The sign in the Woods tells about the dead man who got fined. Here is what kind of town could afford to be that bold.</p>
+    <p>In 1873 a man named William Dabney Thurmond bought 73 acres beside the new railroad. Within forty years his patch of riverbank was the busiest spot on the whole Chesapeake &amp; Ohio line.</p>
+    <div class="nums">
+      <div><b>15</b><span>passenger trains a day</span></div>
+      <div><b>75,000</b><span>passengers a year</span></div>
+      <div><b>No. 1</b><span>in money earned, of every station on the railroad</span></div>
+      <div><b>462</b><span>people at its biggest, in 1930</span></div>
+    </div>
+    <p>By 1910 Thurmond was moving more freight than Cincinnati and Richmond put together. Its banks were said to be the richest in West Virginia, because the coal barons kept their money there.</p>
+    <p><b>Then it all let go at once.</b> The Depression closed the bank. Two big fires took the best buildings. People bought cars and the state built roads. In the 1950s the railroad switched from steam engines to diesel, and the engine shops had nothing to do.</p>
+    <figure class="qc"><blockquote>"Good roads and a bad name."</blockquote><cite>What killed Thurmond, according to historian Kyle McCormick</cite></figure>
+    <p>It never quite died. Thurmond is still a legal town. Its mayor and council still meet. The train still stops, if you flag it down.</p>
+  </section>
+
+  <section class="ch" id="dunglen">
+    <h2><span>Chapter 2</span>The Hotel Across the River</h2>
+    <p>The sign says the drinking and gambling set up right across the river. Here's how that worked.</p>
+    <p>Across the bridge wasn't Thurmond. On paper it was part of <b>Glen Jean</b>, a town miles away. Glen Jean's town limits had been stretched all the way down to the riverbank, on purpose, so the saloons there could keep their liquor licenses.</p>
+    <p>The grandest thing on that side was the <b>Dunglen Hotel</b>, built in 1901 by a coal baron's family. It was 310 feet long. The saloon had dark marble counters and red velvet curtains, and the cigar smoke hung in the air.</p>
+    <p>A room cost $2.50 a night in 1911. A miner had to load about <b>six tons of coal</b> to earn that.</p>
+    <p>Respectable guests didn't have to see the rough part. A raised wooden walkway ran from the train straight to the hotel, over the creek and past the saloons. Its concrete footings are still there. You can spot them when the leaves are down.</p>
+    <p class="big">The Dunglen burned on a July night in 1930.</p>
+    <p>The woman who ran the rival hotel, across the river in Thurmond, was charged with arson. Two men swore she had paid them to set it. A Fayette County jury let her go.</p>
+    <p>Thirty years later, one of the first whitewater rafting companies on the New River set up on the same spot.</p>
+  </section>
+
+  <section class="ch" id="beury">
+    <h2><span>Chapter 3</span>The Colonel and His Swimming Pool</h2>
+    <p>The first coal ever shipped out of the gorge left a town called Quinnimont in the fall of 1873. The man who shipped it was <b>Joseph Beury</b>.</p>
+    <p>Everybody called him Colonel. He had been a captain.</p>
+    <p>He got rich, opened more mines, and built himself a house near Thurmond in a town that carried his name. The miners lived in company houses. The Colonel's place had <b>twenty-three rooms, a greenhouse, stables and a swimming pool</b>.</p>
+    <p>He died there in 1903. In the 1920s the other coal barons put up a granite monument to him at Quinnimont, twenty-five feet tall. It's still standing in a field by the tracks.</p>
+  </section>
+
+  <section class="ch" id="nuttall">
+    <h2><span>Chapter 4</span>Henry Ford's Town</h2>
+    <p>The sign says Henry Ford once ran the mines at Nuttallburg. Here's why a car maker wanted a coal town.</p>
+    <p>Ford wanted to own every step of building a car, from the ore in the ground to the showroom. His steel mills burned coal, so in the 1920s he leased the Nuttallburg mines.</p>
+    <p><b>He built the conveyor that's still there.</b> It runs 1,385 feet down the mountainside from the mine to the railroad. It could move 125 tons of coal an hour, and it ran on gravity. When it was finished in 1926, it was the longest coal conveyor in the world.</p>
+    <p class="big">Then Ford found the one thing he couldn't buy: the railroad.</p>
+    <p>He had no way to control what it cost to haul his coal out. He gave up and sold in 1928. The mines limped along under other owners and closed for good in 1958.</p>
+    <p><b>Two towns in one.</b> Like most coal camps, Nuttallburg was split. Black and white families lived in separate neighborhoods, went to separate churches, and sent their children to separate schools. The school for Black children stopped at eighth grade and ran five or six months a year.</p>
+    <p>The Nuttall family held on to the land until 1998, then handed it to the National Park Service.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see them</h2>
+  <p>These are real places you can walk into. Each one is marked with how hard it is to reach.</p>
+  <div class="cards" id="places" style="margin-top:14px">
+    <div class="place" data-e="drive"><span class="eff">Drive right up</span><h3>Thurmond</h3><p>Park by the old depot and walk the row of empty storefronts beside the tracks. The depot is a park visitor center in the warm months. The movie <i>Matewan</i> was filmed here.</p><p class="m">About twenty minutes from Dark Holler, through Glen Jean. The last few miles are narrow.</p></div>
+    <div class="place" data-e="drive"><span class="eff">Drive right up</span><h3>The Dunglen site</h3><p>A riverside picnic area now, just before the bridge into Thurmond. Look for the walkway's concrete footings in fall and winter.</p><p class="m">On the way to Thurmond</p></div>
+    <div class="place" data-e="drive"><span class="eff">Drive right up</span><h3>Quinnimont</h3><p>The Colonel's monument, in a field beside a rail yard that's still working.</p><p class="m">Farther up the river, near Prince</p></div>
+    <div class="place" data-e="walk"><span class="eff">Easy walk</span><h3>Nuttallburg</h3><p>The best-kept coal town in the gorge. An easy trail, a little over half a mile, takes you to the tipple and Ford's conveyor.</p><p class="m">Down Keeneys Creek Road from Winona. The road is steep, narrow and partly gravel. No trailers or big vehicles.</p></div>
+    <div class="place" data-e="hike"><span class="eff">Real hike</span><h3>Kaymoor</h3><p>The mine opened in 1899 and shut in 1962. From the old mine bench it's 821 wooden steps down to what's left of the town, and 821 back up.</p><p class="m">From the Kaymoor Top trailhead, near Fayetteville</p></div>
+    <div class="place" data-e="hike"><span class="eff">Real hike</span><h3>Sewell</h3><p>The first coke ovens in the gorge were built here in 1874, fifty of them. The ruins are still down by the river.</p><p class="m">Reached on foot from Babcock State Park</p></div>
+  </div>
+  <p class="note" style="margin-top:14px">Stay off the railroad tracks. The trains are real and they are still running. Check trail and road conditions with the park before you go.</p>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>National Park Service, New River Gorge: "Thurmond," "The Dunglen Hotel," "Joseph Beury," "Beury Monument," "Quinnimont," "Nuttallburg," "African American Life in a Coal Camp: Nuttallburg," "Kaymoor."</li>
+      <li>e-WV: The West Virginia Encyclopedia, "Thurmond," by Ken Sullivan. Population, the McCormick line, Matewan.</li>
+      <li>Pittsburgh Post-Gazette, "History-rich Nuttallburg tells story of coal mining in New River Gorge" (2013). The fifty towns; the conveyor.</li>
+      <li>Clio, "Ghost Towns of the New River Gorge" tour. Beury's real rank.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Woods</h2>
+  <div class="more"><a href="sodder.html">The Sodder Children</a><a href="asylum.html">The Lunatic Asylum</a><a href="flatwoods.html">The Flatwoods Monster</a><a href="stories.html">Cryptids of West Virginia</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more behind the curtain.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>
