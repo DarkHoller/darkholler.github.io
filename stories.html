@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dark Holler stories</title>
+<meta name="claude:search" content="The story library of the Dark Holler museum website. It lists every story as a card and lets a reader narrow the list to monsters, ghosts and haints, folk tales, folk magic and cures, coal, or true stories. Dark night palette with a colour stripe for each museum room.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<div class="wrap head">
+  <p class="eyebrow">The library</p>
+  <h1>Stories</h1>
+  <p class="lede">Every story from the museum, and the ones that didn't fit on a wall.</p>
+</div>
+<main class="wrap">
+  <div class="filters" id="filters" role="group" aria-label="Kind of story"></div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <div class="cards" id="list"></div>
+</main>
+<script src="assets/stories.js"></script>
+<script src="assets/site.js"></script>
+<script>
+(function(){
+  var list = document.getElementById("list"), bar = document.getElementById("filters"), count = document.getElementById("count");
+  var kinds = [{id:"all", name:"Everything"}].concat(window.KINDS);
+  function current(){ var h = location.hash.slice(1); return kinds.some(function(k){return k.id===h}) ? h : "all"; }
+  function draw(){
+    var k = current();
+    bar.querySelectorAll("button").forEach(function(b){ b.setAttribute("aria-pressed", b.dataset.k === k); });
+    var shown = window.STORIES.filter(function(s){ return k === "all" || s.kinds.indexOf(k) > -1; });
+    list.replaceChildren.apply(list, shown.map(function(s){ return window.storyCard(s, ""); }));
+    count.textContent = shown.length + (shown.length === 1 ? " story" : " stories");
+  }
+  kinds.forEach(function(k){
+    var b = document.createElement("button"); b.type = "button"; b.dataset.k = k.id; b.textContent = k.name;
+    b.addEventListener("click", function(){ location.hash = k.id === "all" ? "" : k.id; draw(); });
+    bar.append(b);
+  });
+  addEventListener("hashchange", draw);
+  draw();
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+/* Every story on the site, in one list. The library, the room lists and the front page all read from here.
+
+   TO ADD A STORY: copy one line, change the words, and save.
+     file    the page's file name. Scan pages sit at the top level (ghost.html). Tales go in the tales folder (tales/my-tale.html).
+     room    homestead, woods, tnt, camp, cemetery, mine, or "" for a tale with no room
+     kinds   any of: monsters, ghosts, tales, magic, coal, true
+     live    true once the page's file is in the site. Until then the link opens the private preview.
+     preview the private preview link (only its owner can open it)
+*/
+window.ROOMS = [
+  {id:"homestead", name:"The Old Homestead"},
+  {id:"woods",     name:"The Woods"},
+  {id:"tnt",       name:"The TNT Area"},
+  {id:"camp",      name:"The Coal-Camp House"},
+  {id:"cemetery",  name:"The Cemetery & Still"},
+  {id:"mine",      name:"The Coal Mine"}
+];
+window.KINDS = [
+  {id:"monsters", name:"Monsters"},
+  {id:"ghosts",   name:"Ghosts & haints"},
+  {id:"tales",    name:"Folk tales"},
+  {id:"magic",    name:"Folk magic & cures"},
+  {id:"coal",     name:"Coal"},
+  {id:"true",     name:"True stories"}
+];
+(function(){
+var P = "https://claude.ai/artifact/";
+window.STORIES = [
+  // The Old Homestead
+  {file:"ghost.html",    title:"The Greenbrier Ghost", hook:"A murder, a mother, and a ghost who named the killer.", room:"homestead", kinds:["ghosts","true"], pick:true, live:false, preview:P+"V4QnJvFCBJKxFoo2UJvbnF"},
+  {file:"granny.html",   title:"Granny Women & Witch Lore", hook:"Four grannies by name, what they were paid, and who got called a witch.", room:"homestead", kinds:["magic"], live:false, preview:P+"WTPgnh3J3eYHTQQAiDhNUj"},
+  {file:"jack.html",     title:"Jack Tales & Tailypo", hook:"Tailypo, told in four parts. And who Jack was.", room:"homestead", kinds:["tales"], live:false, preview:P+"KUATazMZvNgfLiS9pQJ5SK"},
+  {file:"omens.html",    title:"Death Omens", hook:"Fifty warnings. Count the ones that have happened to you.", room:"homestead", kinds:["magic"], live:false, preview:P+"8W7m4ouvMKfKJemf5nRqE1"},
+  // The Woods
+  {file:"flatwoods.html",     title:"The Flatwoods Monster", hook:"They walked up that hill. They ran back down.", room:"woods", kinds:["monsters"], live:false, preview:P+"J6B8mdf5ftDAy3YdRDbecu"},
+  {file:"grafton.html",       title:"The Grafton Monster", hook:"The town tried to forget it. It didn't take.", room:"woods", kinds:["monsters"], live:true, preview:P+"Vzr39HUx7TWWJcqP9qLkTB"},
+  {file:"white-things.html",  title:"The White Things & Sheepsquatch", hook:"Something white has been seen in these woods for a hundred years.", room:"woods", kinds:["monsters"], live:false, preview:P+"P2wQEfFjvidqX7iqRurT5J"},
+  {file:"vegetable-man.html", title:"Vegetable Man", hook:"It said it meant no harm. Then it took his blood.", room:"woods", kinds:["monsters"], live:false, preview:P+"WKKSnxbSSks5wuNkerSJJd"},
+  {file:"ogua.html",          title:"The Ogua", hook:"The river monster that is older than West Virginia.", room:"woods", kinds:["monsters"], live:false, preview:P+"7GTd6zN1ff2WigCoD7G4vr"},
+  {file:"bat-boy.html",       title:"Bat Boy", hook:"Two feet tall, nineteen pounds, and on the front page.", room:"woods", kinds:["monsters"], live:false, preview:P+"Fs6o8s2zx4KNDoK7VtigT9"},
+  {file:"bigfoot.html",       title:"Bigfoot in West Virginia", hook:"What most West Virginia reports agree on.", room:"woods", kinds:["monsters"], live:false, preview:P+"43JWuw6RV25Jj3UvW4KxiU"},
+  {file:"asylum.html",        title:"The Lunatic Asylum", hook:"The log book runs to 125 reasons. See how many are yours.", room:"woods", kinds:["true","ghosts"], live:false, preview:P+"Gs7fjewheAJEdtmuq8Ejvf"},
+  {file:"sodder.html",        title:"The Sodder Children", hook:"The Sodders never stopped looking.", room:"woods", kinds:["true"], live:false, preview:P+"Y4u4uHt2YJoVPkqd7gjFEN"},
+  {file:"gorge.html",         title:"Hell with a River Through It", hook:"The gorge kept more than these.", room:"woods", kinds:["true","coal"], live:false, preview:P+"7swwDpR4TKfn5vwPA8Jhy5"},
+  {file:"shawnee.html",       title:"Lake Shawnee", hook:"That ground isn't done talking.", room:"woods", kinds:["true","ghosts"], live:false, preview:P+"AnDnMRtj5z7pViu9HR2qjr"},
+  // The TNT Area
+  {file:"mothman.html",   title:"Mothman and the Silver Bridge", hook:"He's still got more to tell you.", room:"tnt", kinds:["monsters","true"], pick:true, live:false, preview:P+"NmEUSSDiTqDr5h4Jz2Ly3U"},
+  {file:"mib.html",       title:"Men in Black & Indrid Cold", hook:"This card will not self-destruct. Probably.", room:"tnt", kinds:["monsters"], live:false, preview:P+"2NdzW9DHXmuBSSEMUfqykb"},
+  {file:"barker.html",    title:"Gray Barker", hook:"Open the other drawers.", room:"tnt", kinds:["true"], live:false, preview:P+"SgtbMALkUhVgRmyAuiP8tC"},
+  {file:"calls.html",     title:"The Calls", hook:"Stay on the line.", room:"tnt", kinds:["true"], live:false, preview:P+"M9JcijugnsZDV6SsVLFjPT"},
+  {file:"cornstalk.html", title:"The Curse of Cornstalk", hook:"The history behind the curse.", room:"tnt", kinds:["true"], live:false, preview:P+"Dy6QhM7uqydw8sxDoeLfcF"},
+  // The Coal-Camp House
+  {file:"scrip.html",       title:"Paid in Scrip", hook:"Put it on your account.", room:"camp", kinds:["coal","true"], live:false, preview:P+"8Ta6MnvuaWJQrCPqWRbmbX"},
+  {file:"brooklyn.html",    title:"What's in a Name?", hook:"Next stop, the rest of the story.", room:"camp", kinds:["coal","true"], live:false, preview:P+"FSchK1TLJoEyZMnGeGgNhM"},
+  {file:"minewars.html",    title:"The Mine Wars and Blair Mountain", hook:"The fight isn't over.", room:"camp", kinds:["coal","true"], live:false, preview:P+"NYNRiBv67rTJ3LN6fkBhQS"},
+  {file:"trapperboys.html", title:"Trapper Boys", hook:"He left his initials on the door.", room:"camp", kinds:["coal","true"], live:false, preview:P+"4KrKECooqku47mb6XjrrUN"},
+  {file:"whipple.html",     title:"The Whipple Company Store", hook:"There's more in the basement.", room:"camp", kinds:["coal","true"], live:false, preview:P+"Lsqb9GgdjmyPe4ryJc1QfS"},
+  {file:"hawksnest.html",   title:"Hawks Nest", hook:"The dust hasn't settled.", room:"camp", kinds:["coal","true"], live:false, preview:P+"S4LBv6He5qRTyTKqpQfHUF"},
+  // The Cemetery & Still
+  {file:"moonshine.html", title:"Moonshine", hook:"There's another jug where that came from.", room:"cemetery", kinds:["true"], live:false, preview:P+"EBQvR6Ma54Hmf8SKXwBWzA"},
+  {file:"headless.html",  title:"The Headless Man", hook:"Don't look behind you.", room:"cemetery", kinds:["ghosts","tales"], live:false, preview:P+"BCuthAFbEJokpdZSUNAqxg"},
+  {file:"cemetery.html",  title:"The Family Cemetery", hook:"They've got more to say.", room:"cemetery", kinds:["magic","true"], live:false, preview:P+"SQweUA2FmaLZq8mxt3ZNKF"},
+  // The Coal Mine
+  {file:"layland.html",       title:"Waiting at the Mouth of the Mine", hook:"They left more notes.", room:"mine", kinds:["coal","true"], pick:true, live:false, preview:P+"WAVHwmqaYKPYBDrMSWirC2"},
+  {file:"tommyknockers.html", title:"Something Else Is Down Here", hook:"The ones who knock, and the ones who stayed.", room:"mine", kinds:["ghosts","coal"], live:false, preview:P+"LZPk91ATSLRux67Tygg4XN"},
+  {file:"monongah.html",      title:"The Hill of Coal", hook:"The rest of Catterina's story.", room:"mine", kinds:["coal","true"], live:false, preview:P+"7DAeDJ1Z2crq9pF3RV6GJQ"},
+  {file:"fire.html",          title:"The Fire Under the Town", hook:"It's still burning.", room:"mine", kinds:["coal","true"], live:false, preview:P+"2kDE78T96vTgT8RzrEY5cB"}
+
+  // Tales with no scan card go below this line, newest first. Example:
+  // {file:"tales/my-tale.html", title:"The Name of the Tale", hook:"One line that makes you want to read it.", room:"", kinds:["tales"], live:true},
+];
+})();
+
+/* Builds one story card. base is "" at the top level and "../" inside the tales folder. */
+window.storyCard = function(s, base){
+  var room = window.ROOMS.filter(function(r){return r.id===s.room})[0];
+  var a = document.createElement("a");
+  a.className = "card";
+  a.href = s.live ? (base||"") + s.file : s.preview;
+  if (s.room) a.style.setProperty("--rc", "var(--" + s.room + ")");
+  var rm = document.createElement("span"); rm.className = "rm"; rm.textContent = room ? room.name : "A tale"; a.append(rm);
+  var h = document.createElement("h3"); h.textContent = s.title; a.append(h);
+  var p = document.createElement("p"); p.textContent = s.hook; a.append(p);
+  if (!s.live){ var c = document.createElement("span"); c.className = "chip"; c.textContent = "Preview · not moved in yet"; a.append(c); }
+  return a;
+};
