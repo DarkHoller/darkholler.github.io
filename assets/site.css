@@ -170,3 +170,28 @@ body.prm footer a{color:#e9dcc0;font-weight:400}
 .prm-box p:last-child{margin:0}
 /* the pill at the top of the Pepperoni Roll page: roomier inside, more space below */
 body.prm .head .eyebrow{padding:10px 24px;margin-bottom:22px;line-height:1.5}
+
+/* front page: Pepperoni Roll band, cream from edge to edge, no outline or shadow */
+.prm-band{margin:36px calc(50% - 50vw) 0;padding:34px max(18px,calc(50vw - 362px));background:#fbf0d2}
+.prm-band .prm-box{border:0;box-shadow:none;border-radius:0;padding:0;background:transparent}
+.prm-band .prm-box h2{color:#b52c22;font-size:32px;text-shadow:2px 2px 0 #ecb04a;margin:0 0 8px}
+.prm-band+footer,main:has(.prm-band:last-child)+footer{margin-top:0}
+/* photo gallery */
+.gallery{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+.gallery .photo,.gallery .shot{margin:0;aspect-ratio:4/3}
+.gallery .photo:first-child,.gallery .shot:first-child{grid-column:1/-1;aspect-ratio:2/1}
+@media (min-width:620px){.gallery{grid-template-columns:repeat(3,1fr)}.gallery .photo:first-child,.gallery .shot:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
+.gallery .photo:last-child,.gallery .shot:last-child{grid-column:1/-1;aspect-ratio:2/1}
+@media (min-width:620px){.gallery .photo:last-child,.gallery .shot:last-child{grid-column:auto;aspect-ratio:4/3}}
+body:has(.prm-band) footer{margin-top:0}
+
+/* the Plan a visit button at the end of the menu */
+.menu a.cta{background:var(--bone);color:var(--deep);font-weight:600;border-radius:999px;padding:8px 16px;margin-left:6px}
+.menu a.cta:hover{color:var(--deep)}
+.menu a.cta[aria-current="page"]{background:var(--bone);color:var(--deep);outline:2px solid var(--ink);outline-offset:2px}
+body.prm .menu a.cta{background:#b52c22;color:#fff}
+/* tighter menu: less space between its lines, shorter Plan a visit button */
+.top .wrap{gap:0 18px}
+.menu{gap:0 4px;align-items:center}
+.menu a{padding:4px 8px}
+.menu a.cta{padding:3px 14px}

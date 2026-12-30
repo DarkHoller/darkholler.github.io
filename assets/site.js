@@ -2,13 +2,13 @@
    A page inside a folder (like tales/) loads this file with data-base="../" so the links still work. */
 (function(){
   var MENU = [
-    ["visit.html",          "Visit"],
     ["inside.html",         "Inside"],
+    ["pepperoni-roll.html", "Pepperoni Roll Museum"],
     ["go.html",             "Drive tour"],
     ["listen.html",         "Podcast"],
-    ["pepperoni-roll.html", "Pepperoni Roll Museum"],
     ["stories.html",        "Stories"],
-    ["about.html",          "About"]
+    ["about.html",          "About Us"],
+    ["visit.html",          "Plan a visit", "cta"]
   ];
   var me = document.currentScript;
   var base = (me && me.dataset.base) || "";
@@ -22,6 +22,7 @@
   MENU.forEach(function(m){
     var a = document.createElement("a"); a.href = base + m[0]; a.textContent = m[1];
     if (here === m[0] && !base) a.setAttribute("aria-current", "page");
+    if (m[2]) a.className = m[2];
     nav.append(a);
   });
   w.append(logo, nav); top.append(w);
