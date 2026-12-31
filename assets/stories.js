@@ -29,7 +29,7 @@ var P = "https://claude.ai/artifact/";
 window.STORIES = [
   // No room: the building and the town
   {file:"hank.html",     title:"The Last Ride", hook:"He made it as far as Oak Hill.", room:"", label:"Oak Hill", kinds:["true"], live:true},
-  {file:"skyline.html",  title:"Hank's Last Stop", hook:"Everybody agrees the ride ended in Oak Hill. Not everybody agrees on where.", room:"", label:"Hilltop", kinds:["true"], live:true},
+  {file:"skyline.html",  title:"Hank's Last Stop", hook:"The Cadillac pulled in here before dawn.", room:"", label:"Hilltop", kinds:["true"], live:true},
   {file:"mount-hope.html",   title:"The Town That Burned in a Morning", hook:"By noon there were chimneys and not much else.", room:"", label:"Mount Hope", kinds:["true"], live:true},
   {file:"fayetteville.html", title:"Two Houses on Maple Avenue", hook:"Everybody says they're haunted. We're still collecting the stories.", room:"", label:"Fayetteville", kinds:["ghosts","true"], live:true},
   {file:"bridge.html",       title:"The Bridge", hook:"One day a year, people jump off it on purpose.", room:"", label:"New River Gorge", kinds:["true"], live:true},
