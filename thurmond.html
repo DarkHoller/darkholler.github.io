@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thurmond</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about Thurmond, a railroad boomtown in the New River Gorge: Captain W. D. Thurmond, the strict Baptist who owned it and banned liquor, the saloons and the Dunglen Hotel that set up across the river, the legend of the fourteen-year poker game and what the National Park Service found, the fires that ended it, and the five people who live there now.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#e0a43a;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A two-story railroad depot and a row of tall brick storefronts standing right beside the tracks at dusk, with a wooded mountain behind.">
+    <rect width="800" height="380" fill="#11131a"/>
+    <path d="M0 210 Q200 90 400 150 Q600 80 800 190 V380 H0z" fill="#161c17"/>
+    <g fill="#3b2b22"><rect x="430" y="130" width="90" height="170"/><rect x="528" y="110" width="100" height="190"/><rect x="636" y="140" width="90" height="160"/></g>
+    <g fill="#e0a43a" opacity=".8"><rect x="448" y="160" width="14" height="22"/><rect x="560" y="140" width="14" height="22"/><rect x="596" y="196" width="14" height="22"/><rect x="664" y="176" width="14" height="22"/></g>
+    <rect x="110" y="196" width="230" height="104" fill="#5a4a3a"/><path d="M96 196 L225 150 L354 196z" fill="#2c2520"/>
+    <g fill="#11131a"><rect x="136" y="222" width="22" height="34"/><rect x="186" y="222" width="22" height="34"/><rect x="262" y="222" width="22" height="34"/></g>
+    <rect x="0" y="300" width="800" height="80" fill="#0a0a0c"/>
+    <path d="M0 322 H800 M0 340 H800" stroke="#6b665c" stroke-width="4"/>
+    <g stroke="#2f2c27" stroke-width="5"><path d="M40 316 V346"/><path d="M130 316 V346"/><path d="M220 316 V346"/><path d="M310 316 V346"/><path d="M400 316 V346"/><path d="M490 316 V346"/><path d="M580 316 V346"/><path d="M670 316 V346"/><path d="M760 316 V346"/></g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">Thirty-five minutes from Dark Holler · the New River Gorge, past Glen Jean</p>
+  <h1>Thurmond</h1>
+  <p class="hook">The Captain banned sin. Sin moved across the river.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Thurmond was a railroad boomtown with no main street.</b> The tracks were the street.</li>
+      <li><b>The man who owned it banned liquor.</b> So the saloons and a grand hotel opened just across the river.</li>
+      <li><b>People say a poker game ran there for fourteen years.</b> The park has looked hard and cannot find anyone who saw it.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#captain">1 · The Captain</a><a href="#tracks">2 · No Main Street</a><a href="#river">3 · Across the River</a><a href="#poker">4 · The Poker Game</a><a href="#end">5 · The End</a><a href="#now">6 · Five People</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="captain">
+    <h2><span>Chapter 1</span>The Captain</h2>
+    <p>William Dabney Thurmond came from Virginia and settled near here in the 1840s. In the Civil War he led his own Confederate company, called Thurmond's Rangers. Union soldiers burned his house in 1863.</p>
+    <p>He came back in the early 1870s and went to work as a surveyor. Money was tight, so the man he worked for paid him in land: 73 acres of steep riverbank on the New River.</p>
+    <p>It looked like poor pay. Then the railroad came through in 1873, right across his 73 acres.</p>
+    <p>The Captain was a strict Baptist. He owned nearly every lot in town for as long as he lived, and he would not have drinking or carrying on in it. When Thurmond became a legal town in 1901, selling liquor there was against the law.</p>
+  </section>
+  <section class="ch" id="tracks">
+    <h2><span>Chapter 2</span>A Town With No Main Street</h2>
+    <p>There was no room for a street. The town was squeezed between the mountain and the river, so the railroad tracks did the job. The storefronts opened right onto them.</p>
+    <p>Until 1921 there was no road in at all. Everything and everybody came by train.</p>
+    <p class="big">Fifteen passenger trains a day. Never more than 500 people.</p>
+    <p>Coal from more than two dozen mines came through here. By 1910 Thurmond took in more money than any other station on the whole railroad, and handled more freight than Cincinnati and Richmond put together. Seventy-five thousand passengers came through in a year.</p>
+    <p>The town itself stayed tiny. It had 315 people in 1910 and 462 at its biggest, in 1930.</p>
+    <figure class="ph"><div class="box wide">Photo to come:<br>the storefronts beside the tracks</div><figcaption>Thurmond's business row, built right up against the railroad.</figcaption></figure>
+  </section>
+  <section class="ch" id="river">
+    <h2><span>Chapter 3</span>Across the River</h2>
+    <p>The Captain's rules stopped at the water. On the far bank a coal baron named Thomas McKell saw his chance.</p>
+    <p>McKell owned the town of Glen Jean, miles away. He had Glen Jean's town limits stretched all the way down to the river, so that his side stayed legally wet. Then he built the Dunglen Hotel there: a hundred rooms, with porches on three sides. People called it Little Monte Carlo. The rough strip around it was called Ballyhack.</p>
+    <p>So every night a town that sold no liquor emptied across a bridge into one that sold little else. That is where the saying came from, that the only difference between Thurmond and hell was the river running through it.</p>
+    <p>The story goes that a dead man was pulled out of the river with a pistol, a watch and $80 on him. The town fined him for carrying a weapon, and his own money and watch paid the fine.</p>
+    <p>There is more about the hotel, and how it burned, on our page about <a href="gorge.html">the gorge towns</a>.</p>
+  </section>
+  <section class="ch" id="poker">
+    <h2><span>Chapter 4</span>The Fourteen-Year Poker Game</h2>
+    <p>This is the story everybody knows about Thurmond. A single poker game is supposed to have run at the Dunglen for fourteen years without stopping, with players coming and going and the cards never going cold. You will read that it is in <i>Ripley's Believe It or Not</i> and the Guinness book.</p>
+    <p>The National Park Service went looking for where that came from.</p>
+    <p class="big">Nobody wrote it down until 1959.</p>
+    <p>That was twenty-nine years after the hotel burned. In that first telling the game lasted fifteen years, not fourteen. Everything written about the Dunglen before then talks about gambling, and plenty of it, but never about one long game.</p>
+    <p>The Ripley's part shows up later still, in a book from 1992. When the park asked Guinness, Guinness said it had never held such a record.</p>
+    <p>The gambling was real. A woman who visited around 1920 remembered rooms with red velvet curtains and gambling machines. A man who knew the place put it this way:</p>
+    <figure class="qc"><blockquote>where all the gamblin' went on</blockquote><cite>Elmer Johnson, remembering the Dunglen in 1984</cite></figure>
+    <p>He said that went on for about fourteen years. That may be the whole secret. Fourteen years of card games, one after another, turned into one card game fourteen years long.</p>
+    <p>The park still asks anybody who knows better to come forward.</p>
+  </section>
+  <section class="ch" id="end">
+    <h2><span>Chapter 5</span>Good Roads and a Bad Name</h2>
+    <p>The Captain died in 1910. West Virginia went dry in 1914, four years after him, and that finished Ballyhack.</p>
+    <p>A fire in 1922 took part of the town, and nobody rebuilt it. On a July night in 1930 somebody set fire to the Dunglen, and it burned to the ground. Within a few years both banks were gone.</p>
+    <p>By then people had cars and the state had built roads, and nobody needed a train to get to town. In the 1950s the railroad gave up steam engines for diesels, which did not need Thurmond's coal, water or repair shops.</p>
+    <p>A historian named Kyle McCormick summed it up: Thurmond died of good roads and a bad name.</p>
+  </section>
+  <section class="ch" id="now">
+    <h2><span>Chapter 6</span>Five People</h2>
+    <p>Thurmond never quite died. It is still a legal town with a mayor and a council. The 2020 census counted five people. In the 2005 town election, six of the seven people living there ran for office.</p>
+    <p>The National Park Service owns most of it now. The depot was restored in 1995 as a visitor center, open in the warm months. The row of brick storefronts by the tracks is still standing, and the movie <i>Matewan</i> was filmed along it.</p>
+    <p>It may not all be standing for long. In 2026 the Park Service announced plans to take down about a dozen of the town's old buildings, and the town went to court to stop it. The storefront row was not on the list. That fight was not settled when we wrote this.</p>
+    <figure class="ph"><div class="box">Photo to come:<br>the Thurmond depot</div><figcaption>The depot at Thurmond.</figcaption></figure>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Thurmond</h3><p>Park near the depot and walk the storefront row. It is free and always open. The depot visitor center is seasonal, so check with the park first.</p><p class="m">Through Glen Jean on Route 25 · about 35 minutes from Dark Holler. The last few miles are narrow.</p></div>
+    <div class="place"><h3>The Dunglen site</h3><p>A riverside picnic area now, just before the bridge into town. In fall and winter, look for the concrete footings of the walkway that ran from the train to the hotel.</p><p class="m">On the way in</p></div>
+    <div class="place"><h3>Stay off the tracks</h3><p>This is still a working main line. The trains are real.</p><p class="m">New River Gorge National Park and Preserve</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>National Park Service, New River Gorge, "Thurmond." The 73 acres and 1873, the freight and passenger figures, the two banks, cars and diesels, the depot restored in 1995, the mayor and council.</li>
+      <li>National Park Service, "Gambling at the Dunglen Hotel." The first telling in 1959 (as a fifteen-year game), the 1992 Ripley's claim, Guinness's answer, the red velvet curtains, Elmer Johnson's words.</li>
+      <li>West Virginia Historical Society Quarterly, article on Thurmond (West Virginia Archives and History). The Captain's life, the surveying wages paid in land, the 1901 liquor ban, McKell stretching Glen Jean's limits, Ballyhack, "Little Monte Carlo," the 1922 fire, the banks leaving.</li>
+      <li>e-WV: The West Virginia Encyclopedia, "Thurmond," by Ken Sullivan. The strict Baptist, his death in 1910, the population figures, Kyle McCormick's line, <i>Matewan</i>, the 2026 demolition plans and lawsuit.</li>
+      <li>Society of Architectural Historians, SAH Archipedia, "Thurmond." No road until 1921. West Virginia Public Broadcasting, for the fire on July 22, 1930.</li>
+      <li>Wikipedia, "Thurmond, West Virginia." Five residents in 2020; the 2005 election. Wikipedia gives 1900 for the town's incorporation; two other accounts give 1901, and we followed those.</li>
+      <li>The dead man who was fined is told on our sign in the Woods as "the story goes." We have not found a first-hand account of it.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the gorge</h2>
+  <div class="more"><a href="gorge.html">Hell with a River Through It</a><a href="kaymoor.html">Kaymoor</a><a href="nuttallburg.html">Henry Ford's Coal Town</a><a href="minewars.html">The Mine Wars and Blair Mountain</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>
