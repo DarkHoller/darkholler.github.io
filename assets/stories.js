@@ -51,6 +51,8 @@ window.STORIES = [
   {file:"asylum.html",        title:"The Lunatic Asylum", hook:"The log book runs to 125 reasons. See how many are yours.", room:"woods", kinds:["true","ghosts"], live:true, preview:P+"Gs7fjewheAJEdtmuq8Ejvf"},
   {file:"sodder.html",        title:"The Sodder Children", hook:"The Sodders never stopped looking.", room:"woods", kinds:["true"], live:true, preview:P+"Y4u4uHt2YJoVPkqd7gjFEN"},
   {file:"gorge.html",         title:"Hell with a River Through It", hook:"The gorge kept more than these.", room:"woods", kinds:["true","coal"], live:true, preview:P+"7swwDpR4TKfn5vwPA8Jhy5"},
+  {file:"kaymoor.html",       title:"Kaymoor", hook:"821 steps down. The same 821 back up.", room:"woods", kinds:["coal","true"], live:true},
+  {file:"nuttallburg.html",   title:"Henry Ford's Coal Town", hook:"Henry Ford could buy a coal town. He couldn't buy the railroad.", room:"woods", kinds:["coal","true"], live:true},
   {file:"shawnee.html",       title:"Lake Shawnee", hook:"That ground isn't done talking.", room:"woods", kinds:["true","ghosts"], live:true, preview:P+"AnDnMRtj5z7pViu9HR2qjr"},
   // The TNT Area
   {file:"mothman.html",   title:"Mothman and the Silver Bridge", hook:"He's still got more to tell you.", room:"tnt", kinds:["monsters","true"], pick:true, live:true, preview:P+"NmEUSSDiTqDr5h4Jz2Ly3U"},

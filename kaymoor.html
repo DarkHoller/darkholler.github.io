@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaymoor</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about Kaymoor, an abandoned coal mine and company town on three levels of the New River Gorge near Fayetteville: the Low Moor Iron Company, the haulage that carried people up and down the cliff, daily life at Kaymoor Bottom, the 1958 fire, and the 821 wooden steps hikers take today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#f2805f;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A long wooden staircase running down a steep wooded hillside to a river at the bottom of a gorge.">
+    <rect width="800" height="380" fill="#0f1210"/>
+    <path d="M0 0 H520 L800 330 V380 H0z" fill="#161c16"/>
+    <path d="M520 0 L800 330 V0z" fill="#10131a"/>
+    <path d="M560 380 Q680 340 800 352 V380z" fill="#1b2a33"/>
+    <g stroke="#6b5234" stroke-width="5" fill="none"><path d="M120 40 L680 352"/><path d="M120 22 L680 334"/></g>
+    <g stroke="#6b5234" stroke-width="3"><path d="M160 44 V62"/><path d="M230 83 V101"/><path d="M300 122 V140"/><path d="M370 161 V179"/><path d="M440 200 V218"/><path d="M510 239 V257"/><path d="M580 278 V296"/><path d="M650 317 V335"/></g>
+    <rect x="60" y="6" width="70" height="46" fill="#231d16"/><rect x="82" y="24" width="24" height="28" fill="#050505"/>
+    <circle cx="94" cy="34" r="3" fill="#f2805f"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">Twenty minutes from Dark Holler · the New River Gorge, near Fayetteville</p>
+  <h1>Kaymoor</h1>
+  <p class="hook">821 steps down. The same 821 back up.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Kaymoor was a coal mine cut into a cliff,</b> with one town on the rim above it and another by the river below.</li>
+      <li><b>A rail car on a cable carried people up and down the mountain.</b> The town at the bottom had no road.</li>
+      <li><b>Today you hike in.</b> From the mine it is 821 wooden steps down to what is left.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#iron">1 · Coal for Iron</a><a href="#levels">2 · Three Levels</a><a href="#life">3 · Living There</a><a href="#end">4 · The End</a><a href="#today">5 · The Steps</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="iron">
+    <h2><span>Chapter 1</span>Coal for an Iron Furnace</h2>
+    <p>Kaymoor started because a company in Virginia needed fuel. The Low Moor Iron Company made iron, and iron furnaces burn coke, which is coal baked hard in an oven.</p>
+    <p>The company had owned this land since 1873. In 1899 it cut a mine into the cliff, 560 feet above the river. The first coal went out in 1900.</p>
+    <p>The mine was named for its first superintendent, James Kay. For years it was written as two words: Kay Moor.</p>
+    <figure class="ph"><div class="box wide">Photo to come:<br>the Kaymoor mine entrance</div><figcaption>The mine entrance at Kaymoor, closed with steel bars.</figcaption></figure>
+  </section>
+  <section class="ch" id="levels">
+    <h2><span>Chapter 2</span>A Town on Three Levels</h2>
+    <p>Kaymoor was built up and down a mountain. Kaymoor Top sat on the rim of the gorge, with houses and a store. The mine was on a shelf partway down the cliff. Kaymoor Bottom was beside the river and the railroad, with more houses, a store, the schools and the churches.</p>
+    <p>What tied them together was the haulage: a rail car pulled by a cable up a track 2,200 feet long. A car held about eighteen people.</p>
+    <p class="big">The town at the bottom had no road.</p>
+    <p>If you lived at Kaymoor Bottom, you got in and out by train, by the haulage, or by a long staircase up the mountain. The haulage ran for the miners during the day. Everybody else got three trips on a weekday: ten o'clock, two o'clock and six.</p>
+  </section>
+  <section class="ch" id="life">
+    <h2><span>Chapter 3</span>Living There</h2>
+    <p>The first fifty houses went up in 1901, and every one had electric light. Each had four rooms. There were no streets at the bottom, only footpaths from one house to the next.</p>
+    <p>Coal for your stove was free. The company kept a bin, and you could take all you wanted, as long as you carried it home yourself.</p>
+    <p>The store at the bottom did not sell milk or butter in the 1920s. A woman named Bessie Cottrell remembered riding the haulage to the top of the mountain to buy hers from a neighbor.</p>
+    <p>There was a ball field, a tennis court and a picture show with 220 seats. A ticket cost a quarter. The films were silent, and a Black pianist named Mr. Ratliff played along.</p>
+    <p>For the Fourth of July the store took orders ahead for ice cream, soda pop and watermelon. People remembered that all their lives.</p>
+  </section>
+  <section class="ch" id="end">
+    <h2><span>Chapter 4</span>How It Ended</h2>
+    <p>In 1925 the iron company sold Kaymoor to a big coal company that already ran the mines at Minden and Layland. The coke ovens went cold in 1933.</p>
+    <p>By the 1950s the good coal was nearly gone. The company began moving families out of Kaymoor Bottom in 1955. With no road, nobody could stay once the mine quit. Houses were sold, taken apart and hauled off to be put up somewhere else.</p>
+    <p>In 1958 a fire took most of the houses that were left.</p>
+    <p>The big company gave up the mine in the early 1960s. A small outfit took out the last of the coal, and by 1965 Kaymoor was finished.</p>
+    <p>There was a second, smaller mine, Kaymoor Two. It closed in 1926. Fifty years later, when the <a href="bridge.html">New River Gorge Bridge</a> was built, that old mine was pumped full of concrete to hold up one leg of the bridge.</p>
+  </section>
+  <section class="ch" id="today">
+    <h2><span>Chapter 5</span>The Steps</h2>
+    <p>The park owns Kaymoor now. There is no easy way in. You hike.</p>
+    <p>At the mine level you will find the entrance, barred shut, and an old mine car. From there a wooden staircase drops down the mountain to the coal plant, the coke ovens and the place where the town stood.</p>
+    <p>It is 821 steps. Count them going down, because you will feel every one coming back.</p>
+    <figure class="ph"><div class="box">Photo to come:<br>the Kaymoor steps</div><figcaption>The wooden steps down to Kaymoor Bottom.</figcaption></figure>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The short, steep way</h3><p>The Kaymoor Miners Trail drops half a mile from the rim to the mine. It is very steep, with rock stairs and switchbacks. Wear good shoes and carry water. The 821 steps start at the mine.</p><p class="m">Kaymoor Top trailhead, off Gatewood Road near Fayetteville · about 20 minutes from Dark Holler</p></div>
+    <div class="place"><h3>The longer, gentler way</h3><p>The Kaymoor Trail runs about two miles along the side of the gorge to the same mine.</p><p class="m">Wolf Creek trailhead, on Fayette Station Road</p></div>
+    <div class="place"><h3>Please</h3><p>Leave everything where it lies. It is a protected historic site.</p><p class="m">New River Gorge National Park and Preserve</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>National Park Service, New River Gorge, "Kaymoor." The Low Moor Iron Company, the 1873 land, 1899 and 1900, the 1925 sale, Kaymoor Two and the bridge.</li>
+      <li>National Park Service, "Kaymoor: Living in Kaymoor." The three levels, the haulage and its timetable, the houses, the free coal, Bessie Cottrell, the theater and Mr. Ratliff, the Fourth of July.</li>
+      <li>National Park Service, "Kaymoor: After the Coal Town" and "Coke Production at Kaymoor." Moving families out from 1955, the 1958 fire, the last coke in 1933, the final closing in 1965.</li>
+      <li>National Park Service, "Visiting Kaymoor." The two trails and the 821 steps.</li>
+      <li>e-WV: The West Virginia Encyclopedia, "Kaymoor." James Kay, and the mine 560 feet above the river. e-WV gives 1962 as the closing; the park's account runs to 1965, and we followed the park.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the gorge</h2>
+  <div class="more"><a href="nuttallburg.html">Henry Ford's Coal Town</a><a href="gorge.html">Hell with a River Through It</a><a href="bridge.html">The Bridge</a><a href="layland.html">Waiting at the Mouth of the Mine</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>
