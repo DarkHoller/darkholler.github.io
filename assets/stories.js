@@ -3,6 +3,7 @@
    TO ADD A STORY: copy one line, change the words, and save.
      file    the page's file name. Scan pages sit at the top level (ghost.html). Tales go in the tales folder (tales/my-tale.html).
      room    homestead, woods, tnt, camp, cemetery, mine, or "" for a tale with no room
+     label   only when room is "": the small heading on the card. Left out, the card says "A tale".
      kinds   any of: monsters, ghosts, tales, magic, coal, true
      live    true once the page's file is in the site. Until then the link opens the private preview.
      preview the private preview link (only its owner can open it)
@@ -26,6 +27,8 @@ window.KINDS = [
 (function(){
 var P = "https://claude.ai/artifact/";
 window.STORIES = [
+  // No room: the building and the town
+  {file:"hank.html",     title:"The Last Ride", hook:"He made it as far as Oak Hill.", room:"", label:"Oak Hill", kinds:["true"], live:true},
   // The Old Homestead
   {file:"ghost.html",    title:"The Greenbrier Ghost", hook:"A murder, a mother, and a ghost who named the killer.", room:"homestead", kinds:["ghosts","true"], pick:true, live:true, preview:P+"V4QnJvFCBJKxFoo2UJvbnF"},
   {file:"granny.html",   title:"Granny Women & Witch Lore", hook:"Four grannies by name, what they were paid, and who got called a witch.", room:"homestead", kinds:["magic"], live:true, preview:P+"WTPgnh3J3eYHTQQAiDhNUj"},
@@ -61,6 +64,7 @@ window.STORIES = [
   {file:"headless.html",  title:"The Headless Man", hook:"Don't look behind you.", room:"cemetery", kinds:["ghosts","tales"], live:true, preview:P+"BCuthAFbEJokpdZSUNAqxg"},
   {file:"cemetery.html",  title:"The Family Cemetery", hook:"They've got more to say.", room:"cemetery", kinds:["magic","true"], live:true, preview:P+"SQweUA2FmaLZq8mxt3ZNKF"},
   // The Coal Mine
+  {file:"612.html",           title:"The Hole on 612", hook:"The mine closed in 1957. In 2024 it opened back up.", room:"mine", kinds:["coal","true"], live:true},
   {file:"layland.html",       title:"Waiting at the Mouth of the Mine", hook:"They left more notes.", room:"mine", kinds:["coal","true"], pick:true, live:true, preview:P+"WAVHwmqaYKPYBDrMSWirC2"},
   {file:"tommyknockers.html", title:"Something Else Is Down Here", hook:"The ones who knock, and the ones who stayed.", room:"mine", kinds:["ghosts","coal"], live:true, preview:P+"LZPk91ATSLRux67Tygg4XN"},
   {file:"monongah.html",      title:"The Hill of Coal", hook:"The rest of Catterina's story.", room:"mine", kinds:["coal","true"], live:true, preview:P+"7DAeDJ1Z2crq9pF3RV6GJQ"},
@@ -78,7 +82,7 @@ window.storyCard = function(s, base){
   a.className = "card";
   a.href = s.live ? (base||"") + s.file : s.preview;
   if (s.room) a.style.setProperty("--rc", "var(--" + s.room + ")");
-  var rm = document.createElement("span"); rm.className = "rm"; rm.textContent = room ? room.name : "A tale"; a.append(rm);
+  var rm = document.createElement("span"); rm.className = "rm"; rm.textContent = room ? room.name : (s.label || "A tale"); a.append(rm);
   var h = document.createElement("h3"); h.textContent = s.title; a.append(h);
   var p = document.createElement("p"); p.textContent = s.hook; a.append(p);
   if (!s.live){ var c = document.createElement("span"); c.className = "chip"; c.textContent = "Preview · not moved in yet"; a.append(c); }

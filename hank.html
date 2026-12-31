@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Last Ride</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the death of Hank Williams, found dead in the back seat of his Cadillac in Oak Hill on New Year&#x27;s Day 1953: the drive north from Alabama, the 17-year-old driver, the inquest held in town, the argument over where he died, and the plaque on Main Street.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 30 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#e0a43a;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A two-lane road at night running to the horizon, with the two red tail lights of one car far ahead.">
+    <rect width="800" height="380" fill="#0b0b10"/>
+    <path d="M0 210 Q200 170 400 190 Q600 170 800 210 V380 H0z" fill="#131210"/>
+    <path d="M330 380 L392 196 H408 L470 380z" fill="#1c1b19"/>
+    <path d="M400 370 V330 M400 310 V282 M400 266 V246 M400 234 V220" stroke="#6b665c" stroke-width="3"/>
+    <circle cx="394" cy="204" r="2.6" fill="#c8402c"/><circle cx="406" cy="204" r="2.6" fill="#c8402c"/>
+    <g fill="#e8e3d6"><circle cx="120" cy="60" r="1.4"/><circle cx="260" cy="110" r="1"/><circle cx="560" cy="70" r="1.3"/><circle cx="690" cy="120" r="1"/><circle cx="430" cy="40" r="1.1"/></g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Snack Bar · Oak Hill, New Year's Day 1953</p>
+  <h1>The Last Ride</h1>
+  <p class="hook">He made it as far as Oak Hill.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>On New Year's morning, 1953,</b> Hank Williams, the biggest star in country music, was found dead in the back seat of his own Cadillac here in Oak Hill. He was 29.</li>
+      <li><b>A 17-year-old college student</b> was driving him through the night to a show in Ohio.</li>
+      <li><b>Where on the road he died</b> has been argued about ever since. Where the ride ended has not.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#road">1 · The Road North</a><a href="#driver">2 · The Driver</a><a href="#oakhill">3 · Oak Hill</a><a href="#where">4 · Where He Died</a><a href="#plaque">5 · The Plaque</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="road">
+    <h2><span>Chapter 1</span>The Road North</h2>
+    <p>This chapter is about how Hank Williams came to be on a West Virginia road in the middle of the night.</p>
+    <p>He left Montgomery, Alabama, on December 30, 1952, in the back seat of his own Cadillac convertible. He had two shows booked: New Year's Eve at the Municipal Auditorium in Charleston, West Virginia, and New Year's Day in Canton, Ohio.</p>
+    <p>Snow and ice stopped the car in Knoxville. Hank tried to fly on to Charleston, but the plane turned back, and the Charleston show was called off.</p>
+    <p>That left Canton. Late on New Year's Eve they set out by car, driving north through the dark.</p>
+  </section>
+  <section class="ch" id="driver">
+    <h2><span>Chapter 2</span>The Driver</h2>
+    <p>This chapter is about the only other person in the car.</p>
+    <p>His name was Charles Carr. He was 17, a college student home in Montgomery for the holidays, and a friend of the family. Hank asked him to drive.</p>
+    <p>Carr was the only witness to the last hours of Hank Williams's life, and people asked him about that night for the next sixty years. He liked to say he was no expert on how Hank lived. He was only an expert on how he died.</p>
+    <p>The car was a 1952 Cadillac convertible, usually described as baby blue.</p>
+  </section>
+  <section class="ch" id="oakhill">
+    <h2><span>Chapter 3</span>Oak Hill, Before Dawn</h2>
+    <p>This chapter is about what happened when the car reached this town.</p>
+    <p>In the dark hours before dawn on January 1, 1953, Carr realized something was wrong. The state encyclopedia says he had pulled into a gas station in Oak Hill when he found out. Hank was taken to the hospital here.</p>
+    <p class="big">He was already dead.</p>
+    <p>A coroner's inquest was held right here in Oak Hill. It listed three causes: a failing heart, swelling of the brain, and acute alcoholism.</p>
+    <p>His body went home to Montgomery, where thousands of people came to the funeral.</p>
+  </section>
+  <section class="ch" id="where">
+    <h2><span>Chapter 4</span>Where Did He Die?</h2>
+    <p>This chapter is about the question nobody has settled.</p>
+    <p>Hank had been stretched out in the back seat for hours. Nobody can say for certain which mile of road he was on when he died, or which town he was passing.</p>
+    <p>Even the cause of death is still argued over. The stories and rumors about that night have become part of West Virginia's folklore.</p>
+    <p>What is not in doubt is where the ride ended. It ended here.</p>
+  </section>
+  <section class="ch" id="plaque">
+    <h2><span>Chapter 5</span>The Plaque</h2>
+    <p>This chapter is about how Oak Hill marks it.</p>
+    <p>On Main Street there is a plaque put up by his fans. It says that on January 1, 1953, in Oak Hill, Hank Williams “made his last stop on his last tour.”</p>
+    <p>It is about a minute from where you are standing.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The Hank Williams memorial</h3><p>The fans' plaque marking the last stop on his last tour.</p><p class="m">Main Street, Oak Hill · about a minute from Dark Holler</p></div>
+    <div class="place"><h3>Hank's Last Stop</h3><p>The Skyline Drive-In, where the Cadillac is said to have pulled in that morning. It is still a bar and restaurant.</p><p class="m">Just outside Oak Hill · about 5 minutes from Dark Holler</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "Hank Williams," by John Lilly. The Charleston booking, the ice, Charles Carr, the gas station, the inquest findings, the funeral, the plaque and its wording.</li>
+      <li><i>Atlanta Journal-Constitution</i>, "Hank Williams' last ride: Driver recalls lonesome end" (2013). Carr's own account of the drive.</li>
+      <li>Associated Press via Pollstar, "Ala. Man Who Drove Hank Williams on Last Trip Dies" (2013); CMT, "Driver Recalls Hank Williams' Last Ride" (2003). Knoxville, the flight that turned back.</li>
+      <li><i>Greenville Advocate</i>, "Hank's Mysterious Last Ride" (2024). The December 30 departure; Carr home from college.</li>
+      <li>PBS <i>American Masters</i> timeline. The Charleston show cancelled, the Canton show still on.</li>
+      <li>Historical Marker Database, "Hank Williams: The Last Ride," Main Street, Oak Hill.</li>
+      <li>Wikipedia, "Death of Hank Williams." The inquest in Oak Hill; the continuing dispute.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More true stories</h2>
+  <div class="more"><a href="ghost.html">The Greenbrier Ghost</a><a href="sodder.html">The Sodder Children</a><a href="whipple.html">The Whipple Company Store</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>
