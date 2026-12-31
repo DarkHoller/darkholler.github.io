@@ -84,7 +84,7 @@ window.STORIES = [
   {file:"monongah.html",      title:"The Hill of Coal", hook:"The rest of Catterina's story.", room:"mine", kinds:["coal","true"], live:true, preview:P+"7DAeDJ1Z2crq9pF3RV6GJQ"},
   {file:"fire.html",          title:"The Fire Under the Town", hook:"It's still burning.", room:"mine", kinds:["coal","true"], live:true, preview:P+"2kDE78T96vTgT8RzrEY5cB"},
   {file:"sago.html",          title:"Not Ancient History", hook:"Two mines. Forty-one men. Both in our lifetime.", room:"mine", kinds:["coal","true"], live:true},
-  {file:"black-lung.html",    title:"The Slow Disaster", hook:"Explosions make the news. This kills more.", room:"mine", kinds:["coal","true"], live:true},
+  {file:"black-lung.html",    title:"Black Lung", hook:"Explosions make the news. This kills more.", room:"mine", kinds:["coal","true"], live:true},
 
   // Tales with no scan card go below this line, newest first. Example:
   // {file:"tales/my-tale.html", title:"The Name of the Tale", hook:"One line that makes you want to read it.", room:"", kinds:["tales"], live:true},
