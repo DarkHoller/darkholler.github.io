@@ -36,6 +36,7 @@ window.STORIES = [
   {file:"mystery-hole.html", title:"The Mystery Hole", hook:"Gravity's been acting strange here since 1973.", room:"", label:"Ansted", kinds:["true"], live:true},
   {file:"beckley-mine.html", title:"Into the Mine at Beckley", hook:"The men who take you in used to work down there.", room:"", label:"Beckley", kinds:["coal","true"], live:true},
   {file:"pence-springs.html", title:"The Hotel That Became a Prison", hook:"In 1947 the guests stopped checking out.", room:"", label:"Pence Springs", kinds:["ghosts","true"], live:true},
+  {file:"moundsville.html",   title:"The Penitentiary at Moundsville", hook:"A court called the cells cruel. It took nine more years to empty them.", room:"", label:"Moundsville", kinds:["ghosts","true"], live:true},
   // The Old Homestead
   {file:"ghost.html",    title:"The Greenbrier Ghost", hook:"A murder, a mother, and a ghost who named the killer.", room:"homestead", kinds:["ghosts","true"], pick:true, live:true, preview:P+"V4QnJvFCBJKxFoo2UJvbnF"},
   {file:"granny.html",   title:"Granny Women & Witch Lore", hook:"Four grannies by name, what they were paid, and who got called a witch.", room:"homestead", kinds:["magic"], live:true, preview:P+"WTPgnh3J3eYHTQQAiDhNUj"},

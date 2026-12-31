@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Penitentiary at Moundsville</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the West Virginia Penitentiary at Moundsville: the stone prison built like a castle after the Civil War, its five-by-seven-foot cells, the ninety-four men executed there, the New Year&#x27;s Day riot of 1986, the court ruling that closed it in 1995, and the ghost stories and tours today.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#8fc0ea;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A long stone prison built like a castle, with round towers, notched battlements and narrow windows, under a night sky.">
+    <rect width="800" height="380" fill="#0e1016"/>
+    <rect x="0" y="190" width="800" height="130" fill="#4a4a4f"/>
+    <g fill="#4a4a4f"><rect x="330" y="110" width="140" height="210"/><rect x="60" y="150" width="60" height="170"/><rect x="680" y="150" width="60" height="170"/></g>
+    <g fill="#0e1016"><rect x="0" y="178" width="20" height="14"/><rect x="40" y="178" width="20" height="14"/><rect x="140" y="178" width="20" height="14"/><rect x="180" y="178" width="20" height="14"/><rect x="220" y="178" width="20" height="14"/><rect x="260" y="178" width="20" height="14"/><rect x="300" y="178" width="20" height="14"/><rect x="480" y="178" width="20" height="14"/><rect x="520" y="178" width="20" height="14"/><rect x="560" y="178" width="20" height="14"/><rect x="600" y="178" width="20" height="14"/><rect x="640" y="178" width="20" height="14"/><rect x="760" y="178" width="20" height="14"/><rect x="350" y="100" width="20" height="14"/><rect x="390" y="100" width="20" height="14"/><rect x="430" y="100" width="20" height="14"/></g>
+    <g fill="#0e1016"><rect x="160" y="220" width="8" height="40"/><rect x="220" y="220" width="8" height="40"/><rect x="280" y="220" width="8" height="40"/><rect x="520" y="220" width="8" height="40"/><rect x="580" y="220" width="8" height="40"/><rect x="640" y="220" width="8" height="40"/><path d="M380 320 V250 Q400 228 420 250 V320z"/></g>
+    <rect x="396" y="150" width="8" height="40" fill="#8fc0ea"/>
+    <rect x="0" y="320" width="800" height="60" fill="#08090c"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">Three and a half hours from Dark Holler · Moundsville, in the Northern Panhandle</p>
+  <h1>The Penitentiary at Moundsville</h1>
+  <p class="hook">A court called the cells cruel. It took nine more years to empty them.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>West Virginia built its first state prison to look like a castle.</b> The walls are 24 feet high.</li>
+      <li><b>Each cell was five feet by seven.</b> Ninety-four men were put to death here.</li>
+      <li><b>After a riot in 1986, a court ruled the cells were cruel.</b> The prison closed in 1995. Now you can take a tour, or hunt ghosts in it all night.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#castle">1 · A Castle</a><a href="#cells">2 · Five by Seven</a><a href="#death">3 · The Death House</a><a href="#riot">4 · 1986</a><a href="#ghosts">5 · The Shadow Man</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="castle">
+    <h2><span>Chapter 1</span>A Castle for a New State</h2>
+    <p>When West Virginia became a state in 1863, it did not have a prison. Men who broke the law were kept in county jails.</p>
+    <p>In 1866 the legislature put up $50,000 to build one at Moundsville, on the Ohio River. Prisoners were being held there by the next year. The great stone buildings took ten years, and were finished in 1876.</p>
+    <p>It was built to frighten. The style is called Gothic: towers, notched battlements like a castle, tall narrow windows. The front wall runs for three city blocks. It is 24 feet high and six feet thick at the bottom.</p>
+    <p>Straight across the street is something far older: the Grave Creek Mound, a burial mound the town is named for.</p>
+    <figure class="ph"><div class="box wide">Photo to come:<br>the front wall of the penitentiary</div><figcaption>The West Virginia Penitentiary on Jefferson Avenue, Moundsville.</figcaption></figure>
+  </section>
+  <section class="ch" id="cells">
+    <h2><span>Chapter 2</span>Five Feet by Seven</h2>
+    <p>There were 840 cells for men and 32 for women, stacked in tiers.</p>
+    <p class="big">Each cell was five feet wide and seven feet long.</p>
+    <p>Lie down on a twin bed. That is most of the floor.</p>
+    <p>The men worked. In the early years they made brooms, whips and clothing. Later it was soap, paint and tobacco, and after that the state's license plates and road signs.</p>
+    <p>It was always too full. In 1947 the women were sent away to a prison of their own, in an old hotel at <a href="pence-springs.html">Pence Springs</a>. A new section, thirty years in the building, doubled the size of the place in 1959. At its fullest it held more than two thousand men.</p>
+  </section>
+  <section class="ch" id="death">
+    <h2><span>Chapter 3</span>The Gallows and the Chair</h2>
+    <p>From 1899 to 1959, West Virginia carried out its death sentences here. Ninety-four men were executed. Eighty-five were hanged.</p>
+    <p>In 1951 the state changed to the electric chair. The chair was built by a prisoner, a man named Paul Glenn. The inmates called it Old Sparky. Nine men died in it.</p>
+    <p>The last was Elmer Bruner, on April 3, 1959. West Virginia did away with the death penalty in 1965, and has not had one since.</p>
+    <p>The chair is still there. It is on the tour.</p>
+  </section>
+  <section class="ch" id="riot">
+    <h2><span>Chapter 4</span>New Year's Day, 1986</h2>
+    <p>By the 1970s the prison was old, crowded and dangerous. There was a deadly riot in 1973. In November 1979, fifteen prisoners broke out through the front, and a state trooper was shot and killed. A judge took control of the prison away from the state.</p>
+    <p>On New Year's Day 1986, about twenty inmates stormed the dining hall and took members of the staff hostage. They held the prison for two days. The governor, Arch Moore, came and met with them. The hostages were let go without serious injury. Three inmates were killed by other inmates.</p>
+    <p>That same year the state Supreme Court ruled that locking men in those five-by-seven cells, in those conditions, was cruel and unusual punishment.</p>
+    <p>It still took nine years to build somewhere else to put them. The penitentiary closed on March 27, 1995. The prisoners were moved to a new prison at Mount Olive, here in Fayette County.</p>
+  </section>
+  <section class="ch" id="ghosts">
+    <h2><span>Chapter 5</span>The Shadow Man</h2>
+    <p>Any list of the most haunted places in America has this prison on it.</p>
+    <p>The best-known ghost is called the Shadow Man: a tall, dark shape seen standing in the corridors. Visitors, guides and ghost hunters have all reported him, and some say they have his picture.</p>
+    <p>The other famous spot is a basement room the prisoners called the Sugar Shack. It was the indoor recreation room, where men were sent in bad weather, and where the fights and the gambling happened. One guide who started the job a skeptic said he felt something press on his shoulder as he walked through it.</p>
+    <p>The prison is not empty in the daytime either. Police and prison officers from all over come here to train, and once a year they stage a mock prison riot inside the walls.</p>
+    <figure class="ph"><div class="box">Photo to come:<br>a cell block inside the penitentiary</div><figcaption>A cell block at Moundsville.</figcaption></figure>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Take the tour</h3><p>The guided day tour lasts 90 minutes and takes all ages. You can step into a cell and see the electric chair. There are also evening tours and all-night ghost hunts for adults. Check the days and prices before you go.</p><p class="m">818 Jefferson Avenue, Moundsville · 304-845-6200 · about 3½ hours from Dark Holler</p></div>
+    <div class="place"><h3>Across the street</h3><p>The Grave Creek Mound, a burial mound built long before there was a West Virginia.</p><p class="m">Moundsville</p></div>
+    <div class="place"><h3>Closer to home</h3><p>The women's prison that took Moundsville's overflow was an old hotel at <a href="pence-springs.html">Pence Springs</a>, about an hour from Dark Holler.</p><p class="m">Summers County</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "Moundsville Penitentiary," by Stan Bumgardner. No prison in 1863, the $50,000, the Gothic style, three city blocks, 840 and 32 cells, the prisoners' work, the women moved in 1947, the 1959 section, the riots and the judge, Mount Olive, tours and the mock riot.</li>
+      <li>Wikipedia, "West Virginia Penitentiary." Finished in 1876, the wall's height and thickness, the 94 executions (85 hanged, 9 electrocuted), Paul Glenn and Old Sparky, Elmer Bruner, the 1979 escape, the 1986 riot, the court ruling, March 27, 1995.</li>
+      <li>Society of Architectural Historians, SAH Archipedia, "West Virginia State Penitentiary." More than 2,000 inmates at its fullest. This source counts 104 executions; most others say 94, and we followed those.</li>
+      <li>TribLive, "History and mystery merge at former West Virginia Penitentiary in Moundsville" (2023), and the Pittsburgh Post-Gazette (2015), for the Shadow Man, the Sugar Shack and the guide's story. West Virginia Penitentiary Tours, for the tours, address and phone.</li>
+      <li>Accounts of the 1986 riot give different numbers of hostages, from seven to sixteen. We have not given a number.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More haunted places</h2>
+  <div class="more"><a href="pence-springs.html">The Hotel That Became a Prison</a><a href="asylum.html">The Lunatic Asylum</a><a href="shawnee.html">Lake Shawnee</a><a href="glen-ferris.html">The Colonel of Glen Ferris</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>
