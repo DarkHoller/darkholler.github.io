@@ -83,7 +83,7 @@ window.STORIES = [
   {file:"tommyknockers.html", title:"Something Else Is Down Here", hook:"The ones who knock, and the ones who stayed.", room:"mine", kinds:["ghosts","coal"], live:true, preview:P+"LZPk91ATSLRux67Tygg4XN"},
   {file:"monongah.html",      title:"The Hill of Coal", hook:"The rest of Catterina's story.", room:"mine", kinds:["coal","true"], live:true, preview:P+"7DAeDJ1Z2crq9pF3RV6GJQ"},
   {file:"fire.html",          title:"The Fire Under the Town", hook:"It's still burning.", room:"mine", kinds:["coal","true"], live:true, preview:P+"2kDE78T96vTgT8RzrEY5cB"},
-  {file:"sago.html",          title:"Not Ancient History", hook:"Two mines. Forty-one men. Both in our lifetime.", room:"mine", kinds:["coal","true"], live:true},
+  {file:"sago.html",          title:"Sago and Upper Big Branch", hook:"Two mines. Forty-one men. Both in our lifetime.", room:"mine", kinds:["coal","true"], live:true},
   {file:"black-lung.html",    title:"Black Lung", hook:"Explosions make the news. This kills more.", room:"mine", kinds:["coal","true"], live:true},
 
   // Tales with no scan card go below this line, newest first. Example:
