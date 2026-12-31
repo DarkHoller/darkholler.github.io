@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Colonel of Glen Ferris</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the Glen Ferris Inn at Kanawha Falls, one of the oldest inns in West Virginia, and its ghost, the Colonel: the house Aaron Stockton bought in 1817, its months as a Union Army depot in 1861, the sightings of a bearded man seen from the waist up, and the question of who he is.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#bda6e6;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A long white inn with tall columns at night beside a river. A pale figure stands in one doorway.">
+    <rect width="800" height="380" fill="#0e0d14"/>
+    <path d="M0 290 H800 V380 H0z" fill="#12202a"/>
+    <path d="M0 300 q100 -10 200 0 t200 0 t200 0 t200 0" stroke="#27404f" stroke-width="3" fill="none"/>
+    <rect x="200" y="120" width="400" height="170" fill="#1d1b25"/>
+    <path d="M185 122 H615 L590 92 H210z" fill="#15141c"/>
+    <g fill="#2c2a37"><rect x="230" y="122" width="12" height="168"/><rect x="320" y="122" width="12" height="168"/><rect x="410" y="122" width="12" height="168"/><rect x="500" y="122" width="12" height="168"/><rect x="570" y="122" width="12" height="168"/></g>
+    <g fill="#0b0a10"><rect x="262" y="150" width="34" height="46"/><rect x="352" y="150" width="34" height="46"/><rect x="442" y="150" width="34" height="46"/><rect x="528" y="150" width="30" height="46"/><rect x="262" y="226" width="34" height="46"/><rect x="442" y="226" width="34" height="46"/></g>
+    <rect x="352" y="222" width="34" height="68" fill="#0b0a10"/>
+    <path d="M360 262 v-20 a9 9 0 0 1 18 0 v20z" fill="#bda6e6" opacity=".55"/><circle cx="369" cy="232" r="6" fill="#bda6e6" opacity=".55"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">Forty minutes from Dark Holler · Glen Ferris, at Kanawha Falls</p>
+  <h1>The Colonel of Glen Ferris</h1>
+  <p class="hook">He has a long beard, and they only ever see the top half of him.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>The Glen Ferris Inn</b> has stood at the falls of the Kanawha River for about two hundred years. It is one of the oldest inns in West Virginia.</li>
+      <li><b>Its ghost is called the Colonel:</b> a man with a long beard in a Confederate officer's coat, seen only from the waist up.</li>
+      <li><b>Nobody knows who he was.</b> One researcher thinks he may be the man who owned the place.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#house">1 · The House</a><a href="#war">2 · The War</a><a href="#after">3 · After the Stagecoach</a><a href="#colonel">4 · The Colonel</a><a href="#who">5 · Who Is He?</a><a href="#others">6 · The Others</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="house">
+    <h2><span>Chapter 1</span>The House at the Falls</h2>
+    <p>The story in the family was that two Irishmen built the house in 1815. A man named Aaron Stockton bought it two years later. His grandfather had signed the Declaration of Independence.</p>
+    <p>It sat in the right spot. The falls were as far up the Kanawha as a boat could go, and the turnpike between Virginia and the Ohio River ran past the front door. Stockton ran farms, timber, a sawmill, flatboats and an early coal mine from the house. In 1839 he paid $20 for a license to sell liquor to travelers, and Stockton's Tavern was in business.</p>
+    <p>It has taken in guests, off and on, ever since.</p>
+    <figure class="ph"><div class="box wide">Photo to come:<br>the Glen Ferris Inn</div><figcaption>The inn from US 60, with Kanawha Falls behind it.</figcaption></figure>
+  </section>
+  <section class="ch" id="war">
+    <h2><span>Chapter 2</span>The War Came to the Porch</h2>
+    <p>In the summer of 1861 the Union Army took the building over. From July through December it was a quartermaster's depot, a supply house, with a Union camp across the river. There was some cannon fire. The house was barely scratched.</p>
+    <p>People will tell you it was also a hospital, and that soldiers died in its rooms. That may be so. Big buildings near a camp were often used that way. But no record of it has turned up.</p>
+  </section>
+  <section class="ch" id="after">
+    <h2><span>Chapter 3</span>After the Stagecoach</h2>
+    <p>Aaron Stockton died in 1869. His daughter and her husband ran the place as the Hawkins Hotel. Then, in 1874, the railroad came through on the other side of the river, and the travelers went with it.</p>
+    <p>In 1910 the family rebuilt it with a third floor and the tall white columns it has now. In 1920 a branch of Union Carbide bought it and named it the Glen Ferris Inn. It is said to have put up men who worked at the company's metal plant and on the <a href="hawksnest.html">Hawks Nest tunnel</a>.</p>
+    <p>It has changed hands several times since, and it is still an inn.</p>
+  </section>
+  <section class="ch" id="colonel">
+    <h2><span>Chapter 4</span>The Colonel</h2>
+    <p>The ghost has a long beard and wears a Confederate officer's uniform. People who see him see him from the waist up. There is nothing below.</p>
+    <p>He is mostly met in the hallway that leads to the old kitchen. There are footsteps early in the morning. He is said to be sulky, but not unkind. A cook once thanked him out loud after the heavy door of the walk-in cooler swung shut behind her. A former owner watched the water in the birdbath churn on a day with no wind.</p>
+    <p class="big">In 2018, a couple staying in Room 102 said they met him.</p>
+    <p>The wife woke and saw a man sitting in the chair beside the bed. He had a long white beard and a hat. He stood up, walked to the door, and was gone.</p>
+  </section>
+  <section class="ch" id="who">
+    <h2><span>Chapter 5</span>So Who Is He?</h2>
+    <p>The usual answer is that he was a Confederate officer who died in the house when it was a hospital. But the house was in Union hands, and nobody has found the hospital.</p>
+    <p>Theresa Racer, a ghost researcher who has dug through the inn's records, has another idea. She suspects "Colonel" began as a tavern keeper's nickname. Aaron Stockton kept this tavern for thirty years. He sided with the South. And in his old age, the papers said, he was a stout man with a long white beard.</p>
+    <p>She doesn't claim to have settled it. Neither do we.</p>
+  </section>
+  <section class="ch" id="others">
+    <h2><span>Chapter 6</span>He Is Not Alone</h2>
+    <p>Two women who worked at the inn said that, at different times, each heard a little girl's voice in an empty room. One was dusting the buffet when a child said hello.</p>
+    <p>And there is a game board in the lobby. It is said that you can sometimes hear the pieces moving when nobody is sitting there.</p>
+    <p>In January 2022 a team from Huntington, Spectral Research and Investigation, announced a night's investigation at the inn. We have not seen what they found.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The Glen Ferris Inn</h3><p>Still an inn, with a dining room that looks out on the falls. Ask about Room 102.</p><p class="m">US 60 at Glen Ferris · about 40 minutes from Dark Holler</p></div>
+    <div class="place"><h3>Kanawha Falls</h3><p>Right behind the inn. The river drops over a wide ledge of rock.</p><p class="m">Glen Ferris</p></div>
+    <div class="place"><h3>On the same road</h3><p>The Mystery Hole and Hawks Nest State Park are a few minutes east on US 60.</p><p class="m">US 60, the Midland Trail</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "Glen Ferris Inn," by Rebecca Halstead Kimmons. The two Irishmen and 1815, Aaron Stockton and 1817, the signer, the 1839 license, his businesses, the quartermaster depot of July to December 1861, the railroad in 1874, the 1910 remodeling, Union Carbide in 1920, later owners.</li>
+      <li>Theresa Racer, <i>Theresa's Haunted History of the Tri-State</i>, "Glen Ferris Inn" (2011, updated January 2022). The Colonel as described in the book <i>A Guide to Haunted West Virginia</i>; the cook, the birdbath, Room 102; the voices; the camp across the river; Stockton's beard and sympathies and her idea about his nickname; the 2022 investigation. She marks which parts are legend.</li>
+      <li>Clio, "Glen Ferris Inn"; National Register of Historic Places nomination (listed 1991).</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More ghosts and haints</h2>
+  <div class="more"><a href="fayetteville.html">Two Houses on Maple Avenue</a><a href="ghost.html">The Greenbrier Ghost</a><a href="mystery-hole.html">The Mystery Hole</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

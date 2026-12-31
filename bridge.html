@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Bridge</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the New River Gorge Bridge near Fayetteville: how it was built across the gorge between 1974 and 1977, its size, the one worker who died, the first man to parachute off it in 1979, and Bridge Day, the one day a year when jumping off it is legal.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#e0a43a;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A long steel arch bridge high across a dark gorge at dusk, with one tiny parachute dropping below it.">
+    <rect width="800" height="380" fill="#10131a"/>
+    <path d="M0 150 L150 120 L250 380 H0z" fill="#0a0c10"/><path d="M800 150 L650 120 L550 380 H800z" fill="#0a0c10"/>
+    <path d="M150 380 Q400 300 650 380z" fill="#1b2a33"/>
+    <rect x="0" y="118" width="800" height="9" fill="#7a4a2a"/>
+    <path d="M170 250 Q400 60 630 250" fill="none" stroke="#7a4a2a" stroke-width="9"/>
+    <g stroke="#7a4a2a" stroke-width="3"><path d="M230 127 V196"/><path d="M290 127 V160"/><path d="M350 127 V138"/><path d="M450 127 V138"/><path d="M510 127 V160"/><path d="M570 127 V196"/></g>
+    <path d="M430 196 q14 -16 28 0z" fill="#e0a43a"/><path d="M432 196 L444 214 L456 196" fill="none" stroke="#e0a43a" stroke-width="1.2"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">Fifteen minutes from Dark Holler · the New River Gorge, opened 1977</p>
+  <h1>The Bridge</h1>
+  <p class="hook">One day a year, people jump off it on purpose.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>The bridge is 876 feet above the New River.</b> When it opened in 1977 it was the longest steel arch in the world.</li>
+      <li><b>In 1979 a man parachuted off it.</b> The next year the county made a festival of it.</li>
+      <li><b>Bridge Day is the third Saturday of October.</b> It is the only day jumping is legal here, and people have died doing it.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#build">1 · Building It</a><a href="#numbers">2 · The Numbers</a><a href="#one">3 · One Man</a><a href="#first">4 · The First Jump</a><a href="#day">5 · Bridge Day</a><a href="#cost">6 · The Cost</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="build">
+    <h2><span>Chapter 1</span>Building It</h2>
+    <p>The state awarded the job in June 1973. It was the most expensive single project its highway department had ever taken on: $37 million.</p>
+    <p>Towers 330 feet tall went up on each rim, with cables strung between them strong enough to carry 50 tons of steel out over the river. A helicopter flew the first line across.</p>
+    <p>The arch was built out from both sides at once, hanging in the air, until the two halves met in the middle. They topped it out in May 1976. The road opened on October 22, 1977.</p>
+    <figure class="ph"><div class="box wide">Photo to come:<br>the bridge from the overlook</div><figcaption>The New River Gorge Bridge.</figcaption></figure>
+  </section>
+  <section class="ch" id="numbers">
+    <h2><span>Chapter 2</span>The Numbers</h2>
+    <p>It is 3,030 feet long. The arch alone spans 1,700 feet. The road is 876 feet above the water, which is 325 feet taller than the Washington Monument.</p>
+    <p>It weighs more than 88 million pounds. From 1977 until 2003 it was the longest steel arch in the world. A bridge in Shanghai took the title.</p>
+    <p class="big">The rust is on purpose.</p>
+    <p>The bridge is made of a steel that weathers to a brown crust and then stops. The crust protects it. Nobody has to paint it, which the state figured would save about a million dollars every time.</p>
+  </section>
+  <section class="ch" id="one">
+    <h2><span>Chapter 3</span>The Insurance Company Expected Six</h2>
+    <p>Before work started, an insurance policy on the job figured six men would die building it.</p>
+    <p>One did. A piece of steel fell and killed a worker.</p>
+  </section>
+  <section class="ch" id="first">
+    <h2><span>Chapter 4</span>The First Jump</h2>
+    <p>The first person known to parachute off the bridge was Burton Ervin, a coal-mine foreman from Cowen and an Army veteran. He did it in August 1979, less than two years after the bridge opened. One account says he went at 10:20 at night, with more than 200 people watching.</p>
+    <p>He has been called the father of Bridge Day.</p>
+  </section>
+  <section class="ch" id="day">
+    <h2><span>Chapter 5</span>Bridge Day</h2>
+    <p>The first official Bridge Day was in 1980. Two parachutists jumped out of an airplane and landed on the bridge. Three more joined them, and then all five jumped off it into the gorge. About 40,000 people came to watch.</p>
+    <p>It has been held on the third Saturday of October ever since. The road closes to cars and people walk the span. Hundreds of jumpers go off the side, one after another, all day. Crowd counts run from 100,000 to a quarter of a million, depending on who is counting.</p>
+    <p>Rappellers have come down ropes from the underside since 1981. For a while there were bungee jumpers too. In 1992 one of them fell 823 feet on a cord and stopped about 40 feet above the river. That same year somebody dropped a truck off the bridge on a bungee for a commercial. Bungee was banned in 1994, because reeling people back up took too long.</p>
+    <p>Bridge Day has been called off three times: in 2001, after September 11, and in 2020 and 2021, for the pandemic.</p>
+  </section>
+  <section class="ch" id="cost">
+    <h2><span>Chapter 6</span>It Is Not Safe</h2>
+    <p>Three jumpers have died at Bridge Day.</p>
+    <p>In 1983, a man from Alabama made a good jump and landed in the river. The current caught his gear and he drowned. The only rescue boat was busy with other jumpers.</p>
+    <p>In 1987, a man's main parachute failed and he could not open his reserve in time.</p>
+    <p>In 2006, Brian Schubert did not get his parachute open in time. Forty years earlier he had been one of the first men ever to parachute off El Capitan in Yosemite.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Canyon Rim Visitor Center</h3><p>The National Park Service's visitor center on the north side of the bridge, with an overlook of the arch.</p><p class="m">US 19, just north of the bridge · about 15 minutes from Dark Holler</p></div>
+    <div class="place"><h3>Under the bridge</h3><p>One company, Bridge Walk, takes visitors across on the maintenance catwalk beneath the road. The tour takes about three hours.</p><p class="m">Book ahead</p></div>
+    <div class="place"><h3>Bridge Day</h3><p>The third Saturday of October. Come early and expect to walk.</p><p class="m">Once a year</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>West Virginia Department of Transportation, "New River Gorge Bridge." The contract, the cost, the designer and builder, the towers and cableways, the dates, every measurement, the steel, the insurance projection and the one death, the crowd and jumper counts.</li>
+      <li>National Park Service, New River Gorge, "New River Gorge Bridge" and "Bridge Day." The 1980 jump from the airplane onto the bridge; the third Saturday of October; Bridge Walk.</li>
+      <li>Wikipedia, "Bridge Day" and "New River Gorge Bridge." Burton Ervin (the two articles give different days in August 1979), the 1980 crowd, rappelling, the bungee years, the three deaths, the cancellations.</li>
+      <li>Atlas Obscura, "New River Gorge Bridge."</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the gorge</h2>
+  <div class="more"><a href="gorge.html">Ghost Towns of the Gorge</a><a href="hawksnest.html">Hawks Nest</a><a href="fayetteville.html">Two Houses on Maple Avenue</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

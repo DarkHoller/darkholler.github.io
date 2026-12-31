@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Mystery Hole</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the Mystery Hole, a roadside attraction on US 60 near Ansted and Hawks Nest where gravity is said to misbehave: the hut with the gorilla and the Volkswagen, Donald Wilson who opened it in 1973, what visitors are told they will see, and how it closed and came back.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#a9d08e;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A round-roofed metal hut covered in stars and question marks beside a road, with the back half of a small car sticking out of its side.">
+    <rect width="800" height="380" fill="#0d120e"/>
+    <path d="M0 300 H800 V380 H0z" fill="#090b09"/>
+    <path d="M220 300 V190 Q400 60 580 190 V300z" fill="#1f2a22"/>
+    <g fill="#a9d08e" opacity=".8" font-family="Georgia,serif" font-size="44"><text x="300" y="220">?</text><text x="470" y="250">?</text><text x="390" y="180">?</text></g>
+    <g fill="#e0a43a"><path d="M270 240 l6 16 h-18z"/><path d="M520 200 l6 16 h-18z"/><circle cx="360" cy="262" r="6"/></g>
+    <rect x="385" y="236" width="40" height="64" fill="#090b09"/>
+    <path d="M580 300 v-26 q30 -34 70 -6 q20 6 20 32z" fill="#3b5563"/><circle cx="640" cy="300" r="13" fill="#090b09"/><circle cx="664" cy="282" r="4" fill="#c8402c"/>
+    <path d="M400 96 V40 H470 V70 H400" fill="none" stroke="#a9d08e" stroke-width="4"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">Thirty minutes from Dark Holler · US 60 near Ansted, since 1973</p>
+  <h1>The Mystery Hole</h1>
+  <p class="hook">Gravity's been acting strange here since 1973.</p>
+  <span class="tag">3-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>It is a metal hut on a bend in US 60,</b> with a gorilla on the roof and a Volkswagen crashed into the side.</li>
+      <li><b>Underneath it,</b> they say, gravity doesn't work the way it should. A ball rolls uphill.</li>
+      <li><b>A retired Union Carbide man opened it in 1973.</b> It closed when he died, and it came back.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#outside">1 · You Can't Miss It</a><a href="#wilson">2 · Donald Wilson</a><a href="#inside">3 · What's Down There</a><a href="#back">4 · Closed, and Back</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="outside">
+    <h2><span>Chapter 1</span>You Can't Miss It</h2>
+    <p>You come around a bend on the Midland Trail, just west of Hawks Nest, and there it is: a round-roofed metal hut painted with stars, teardrops, question marks and swirls. American flags fly off the top. A big black gorilla sits over the door.</p>
+    <p>An old Volkswagen Beetle is stuck nose-first in the side of the building, as if it missed the curve. It has daisies painted on it.</p>
+    <figure class="ph"><div class="box wide">Photo to come:<br>the Mystery Hole from the road</div><figcaption>The Mystery Hole, US 60 near Ansted.</figcaption></figure>
+  </section>
+  <section class="ch" id="wilson">
+    <h2><span>Chapter 2</span>The Man Who Found It</h2>
+    <p>Donald Wilson had been in the Navy and had retired from Union Carbide. He said he discovered the hole's strange powers in 1972. He opened it to the public the next year.</p>
+    <p>He met people at the door himself and gave the tour himself. It cost a dollar if you had a dollar. If you didn't, he let you in anyway.</p>
+    <p>Wilson was a churchgoing man, and he worked his faith into the patter. He liked to make people laugh and then make them wonder. He often quoted a line from Proverbs:</p>
+    <figure class="qc"><blockquote>A merry heart doeth good like a medicine.</blockquote><cite>Proverbs 17:22, King James Version</cite></figure>
+  </section>
+  <section class="ch" id="inside">
+    <h2><span>Chapter 3</span>What's Down There</h2>
+    <p>We are not going to tell you. Neither will they.</p>
+    <p>You pay in the gift shop, walk around the corner, and go down a stairway under the building. The signs promise that gravity has gone haywire and your balance will be upset. They say you will see a ball roll uphill, and a person sitting in a chair that is balanced on a strip of wood on the wall.</p>
+    <p>No cameras and no phones are allowed inside. People with weak hearts, dizziness or high blood pressure are told to stay out. Shoes are recommended.</p>
+    <p class="big">One owner said he had turned down millions of dollars to give away the secret.</p>
+  </section>
+  <section class="ch" id="back">
+    <h2><span>Chapter 4</span>Closed, and Back</h2>
+    <p>Donald Wilson died in February 1998, and the Mystery Hole went dark. Some accounts say he had already shut the door two years before. Either way it sat empty, and vandals and the weather got at it.</p>
+    <p>In 1999 a couple from Michigan, Will and Sandy Morrison, bought it. They put it back the way it looked in the 1970s, working from old photographs and from what the neighbors remembered.</p>
+    <p>It has had a great deal of press over the years. A singer from West Virginia, Ann Magnuson, wrote a song about it, and the artist David Riffle painted it.</p>
+    <p>In 2016 it was put up for sale. It is still there, and still open in the warm months.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The Mystery Hole</h3><p>Open May through October, on different days depending on the month. Call ahead before you drive out.</p><p class="m">US 60 west of Ansted, near mile marker 44 · about 30 minutes from Dark Holler</p></div>
+    <div class="place"><h3>Hawks Nest State Park</h3><p>Just east on the same road: the overlook, and the story of the tunnel underneath it.</p><p class="m">US 60, Ansted</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "The Mystery Hole," by Rick Wilson. Donald Wilson, 1973, the dollar admission, his faith and the Proverbs verse, his death on February 21, 1998, the Morrisons in 1999, the song and the painting, the season.</li>
+      <li>Roadside America, "Mystery Hole." The outside of the building, the stairway, what the signs promise, the rules, the 1972 discovery and 1996 closing, the restoration from old photographs, the owner turning down offers.</li>
+      <li>Clio, "The Mystery Hole"; Atlas Obscura, "Mystery Hole."</li>
+      <li><i>Washingtonian</i>, "West Virginia's Mystery Hole Is for Sale" (2016).</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More strange things</h2>
+  <div class="more"><a href="hawksnest.html">Hawks Nest</a><a href="glen-ferris.html">The Colonel of Glen Ferris</a><a href="bat-boy.html">Bat Boy</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>
