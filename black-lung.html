@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Slow Disaster</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about black lung disease: what coal dust does to a miner&#x27;s lungs, the 1969 strike in which every coal miner in West Virginia walked off the job to get the disease recognized, the federal law that followed, how hard it is to win a claim, and why the disease has come back in younger miners.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#9fb4c7;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A crowd of miners in hard hats seen from behind, walking toward a domed capitol building under a gray sky.">
+    <rect width="800" height="380" fill="#12151a"/>
+    <rect width="800" height="240" fill="#1b212a"/>
+    <g fill="#2b3440"><rect x="300" y="150" width="200" height="90"/><rect x="250" y="180" width="300" height="60"/><path d="M350 150 Q400 70 450 150z"/><rect x="394" y="62" width="12" height="30"/></g>
+    <g fill="#0a0c0f">
+      <circle cx="80" cy="300" r="26"/><rect x="50" y="318" width="60" height="62"/><path d="M50 296 h60 v-8 q-30 -26 -60 0z"/>
+      <circle cx="200" cy="290" r="24"/><rect x="172" y="308" width="56" height="72"/><path d="M172 286 h56 v-8 q-28 -24 -56 0z"/>
+      <circle cx="320" cy="304" r="27"/><rect x="289" y="322" width="62" height="58"/><path d="M289 300 h62 v-8 q-31 -26 -62 0z"/>
+      <circle cx="450" cy="292" r="25"/><rect x="421" y="310" width="58" height="70"/><path d="M421 288 h58 v-8 q-29 -24 -58 0z"/>
+      <circle cx="580" cy="302" r="26"/><rect x="550" y="320" width="60" height="60"/><path d="M550 298 h60 v-8 q-30 -26 -60 0z"/>
+      <circle cx="710" cy="290" r="24"/><rect x="682" y="308" width="56" height="72"/><path d="M682 286 h56 v-8 q-28 -24 -56 0z"/>
+    </g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Coal Mine · West Virginia, 1968 to today</p>
+  <h1>The Slow Disaster</h1>
+  <p class="hook">Explosions make the news. This kills more.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Black lung comes from breathing coal dust,</b> year after year. It scars the lungs. There is no cure.</li>
+      <li><b>In 1969, every coal miner in West Virginia walked off the job</b> until the state agreed the disease was real. It started with miners and doctors from right around here.</li>
+      <li><b>The disease was nearly beaten. Then it came back,</b> and now it is showing up in younger men.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#dust">1 · The Dust</a><a href="#asthma">2 · “Miner's Asthma”</a><a href="#strike">3 · The Strike</a><a href="#law">4 · The Law</a><a href="#back">5 · It Came Back</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="dust">
+    <h2><span>Chapter 1</span>What the Dust Does</h2>
+    <p>A coal mine is full of dust too fine to see. A miner breathes it in every shift. It settles deep in his lungs, and it stays there.</p>
+    <p>Over the years the lungs scar and stiffen. First he gets winded on the stairs. Then he cannot walk to the mailbox. Then he cannot lie down flat to sleep.</p>
+    <p>Doctors call it coal workers' pneumoconiosis. Miners call it black lung.</p>
+    <p class="big">It cannot be cured, and it does not stop when a man leaves the mine.</p>
+    <p>Since 1968 it has killed more than 76,000 American miners. That is far more than every mine explosion put together.</p>
+  </section>
+  <section class="ch" id="asthma">
+    <h2><span>Chapter 2</span>“Miner's Asthma”</h2>
+    <p>For most of a century, miners were told there was nothing wrong with them.</p>
+    <p>The cough was called “miner's asthma.” Many doctors said it was a normal part of the job, or that a man was faking to get money. Government doctors studied it three times between 1924 and 1945, and nothing changed.</p>
+    <p>Britain agreed in 1943 that the dust was to blame, and began paying miners who had it. In West Virginia, a miner with ruined lungs got nothing. One doctor told the governor in 1968 that only four miners in the state's whole history had ever been paid for it.</p>
+    <p>For 26 years, miners asked their own union to take up the fight. The union's leaders put them off.</p>
+  </section>
+  <section class="ch" id="strike">
+    <h2><span>Chapter 3</span>Three Doctors and a Strike</h2>
+    <p>In November 1968, a mine at Farmington, in the northern part of the state, blew up and killed 78 men. People who had never thought about coal mining were suddenly paying attention.</p>
+    <p>Miners here in Fayette County went looking for doctors who would tell the truth. They found three. Dr. I. E. Buff was a heart doctor in Charleston. Dr. Donald Rasmussen tested miners' lungs in Beckley. Dr. Hawey Wells was a doctor in Morgantown.</p>
+    <p>The three of them spoke in union halls, schools and churches, telling rooms full of miners what the dust was doing to them. At the first meetings, maybe 25 people came.</p>
+    <p>That December, a small group of miners met in Montgomery, on the Kanawha River, and started the Black Lung Association. Their own union's leaders were against it. They hired a lawyer to write a bill.</p>
+    <p>On February 18, 1969, the 282 men at a mine in Raleigh County walked off the job. They were not asking for a raise. They wanted the state to say black lung was real, and to pay the men who had it.</p>
+    <p>Within days the strike had spread across southern West Virginia. Eight days in, 2,000 miners marched on the Capitol in Charleston. The governor came out and promised them a bill later on. They went inside to talk to the lawmakers themselves.</p>
+    <p>When the lawmakers offered a weak bill, the rest of the state's miners walked out too.</p>
+    <p class="big">More than 40,000 men. Every coal mine in West Virginia was shut.</p>
+    <p>The lawmakers passed a stronger bill. The governor signed it in March, and the miners went back to work.</p>
+    <figure class="ph"><div class="box wide">Photo to come:<br>miners at the Capitol, 1969</div><figcaption>West Virginia Archives and History has photographs of the 1969 march.</figcaption></figure>
+  </section>
+  <section class="ch" id="law">
+    <h2><span>Chapter 4</span>The Law</h2>
+    <p>Washington followed West Virginia. At the end of 1969, Congress passed a mine safety law for the whole country. For the first time there was a legal limit on how much dust a miner could be made to breathe. The law also set up monthly payments for miners who could no longer work, and for the widows of men the dust had killed.</p>
+    <p>The president wavered about signing it. Miners across West Virginia started walking out again. He signed.</p>
+    <p>It worked. In the 1970s, about one in three longtime miners had black lung. By the 1990s it was fewer than one in twenty.</p>
+    <p>Getting paid was another matter. A miner has to prove his case, and the coal company that owes the money usually fights it, with its own doctors and its own lawyers. Most claims are turned down the first time. Dr. Rasmussen, who examined miners for the government for decades, said ten or twelve years of appeals was not unusual.</p>
+    <p>Some men did not live to see the end of their own case.</p>
+  </section>
+  <section class="ch" id="back">
+    <h2><span>Chapter 5</span>It Came Back</h2>
+    <p>Around 2000, doctors began seeing something they thought was over. Black lung was rising again, and the worst cases were in West Virginia, Kentucky and Virginia.</p>
+    <p>The reason is rock. The thick seams of coal are mostly mined out. To reach the thin ones, the machines grind through more rock, and that rock is full of silica. It is the same dust that killed the tunnel workers at <a href="hawksnest.html">Hawks Nest</a>, and it does its damage faster than coal dust does.</p>
+    <p class="big">Today about one in three longtime miners in these three states has black lung. It is as bad as it was before the law.</p>
+    <p>And it is hitting younger men. When investigators tested the lungs of the miners killed at <a href="sago.html">Upper Big Branch</a> in 2010, most of them showed signs of it.</p>
+    <p>In 2024 the government wrote a new rule that would cut in half the silica dust a miner can be made to breathe. It was supposed to start in April 2025. It has been put off at least four times. As of December 2026 it still is not being enforced, and the mine safety agency has proposed rewriting parts of it.</p>
+    <p>Some of the people asking for that rule are our neighbors. Members of the Fayette County Black Lung Association have gone to Washington to ask for it in person. The New River Health Breathing Center, a black lung clinic, is here in Fayette County too.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Hawks Nest</h3><p>The overlook above the tunnel where silica dust killed hundreds of workers in the 1930s. <a href="hawksnest.html">Read the story</a> before you go.</p><p class="m">Ansted · about 30 minutes from Dark Holler</p></div>
+    <div class="place"><h3>Beckley Exhibition Coal Mine</h3><p>Ride into a real mine with a retired miner. Ask him about the dust.</p><p class="m">Beckley · about 25 minutes from Dark Holler · open April to November</p></div>
+    <div class="place"><h3>If you or someone in your family worked in the mines</h3><p>A black lung clinic can test your breathing and help with a claim. The New River Health Breathing Center and Black Lung Clinic is in Fayette County.</p><p class="m">Fayette County</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "Black Lung Movement," by Paul H. Rakes. "Miner's asthma," the three government studies, Britain in 1943, the union's delay from 1942 to 1968, Farmington, the Fayette County miners and the doctors, Montgomery in December 1968, the 282 men on February 18, the 2,000 at the Capitol, the 40,000, the federal law.</li>
+      <li>West Virginia Public Broadcasting, "February 18, 1969: Against UMWA Wishes, Raleigh Co. Miners Protest to Have Black Lung Recognized"; Clio, "Black Lung Strike of 1969" (the East Gulf mine; Governor Arch Moore signing the bill).</li>
+      <li>West Virginia Archives and History, newspaper coverage of the 1969 march, which places Dr. Buff in Charleston, Dr. Rasmussen in Beckley and Dr. Wells in Morgantown.</li>
+      <li><i>Southern Exposure</i>, "Too Sick to Work, Too Young to Die" (1984): a founding member remembers that 25 people would have covered the first meetings. <i>Monthly Review</i>: Dr. Buff's count of four miners ever paid.</li>
+      <li>JSTOR Daily, "The Militant Miners Who Exposed the Horrors of Black Lung." The president's wavering and the second wave of walkouts.</li>
+      <li>NPR, "Black Lung Compensation an Uphill Battle for Miners" (April 27, 2010), for Dr. Rasmussen on ten to twelve years of appeals. U.S. Government Accountability Office, report GAO-10-7 (2009): most claims are denied at first.</li>
+      <li>National Institute for Occupational Safety and Health: more than 76,000 deaths since 1968; the rise since about 2000. The one-in-three figure is from the institute's findings as reported by NPR and Frontline on August 5, 2026. An earlier study, in 2018, found one in five, and some news stories still use that number.</li>
+      <li>Associated Press, July 27, 2012: at least 17 of the Upper Big Branch miners whose lungs could be tested showed signs of black lung.</li>
+      <li>West Virginia Watch, April 9, 2026, and the Federal Register, April 6 and November 12, 2026, on the silica rule and its delays. <b>This part of the page will go out of date.</b> Check it before launch.</li>
+      <li>West Virginia Watch (carried by Yahoo News), on members of the Fayette County Black Lung Association at the U.S. Senate.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Coal Mine</h2>
+  <div class="more"><a href="hawksnest.html">Hawks Nest</a><a href="sago.html">Not Ancient History</a><a href="layland.html">Waiting at the Mouth of the Mine</a><a href="minewars.html">The Mine Wars</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

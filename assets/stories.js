@@ -29,6 +29,7 @@ var P = "https://claude.ai/artifact/";
 window.STORIES = [
   // No room: the building and the town
   {file:"hank.html",     title:"The Last Ride", hook:"He made it as far as Oak Hill.", room:"", label:"Oak Hill", kinds:["true"], live:true},
+  {file:"skyline.html",  title:"Hank's Last Stop", hook:"Everybody agrees the ride ended in Oak Hill. Not everybody agrees on where.", room:"", label:"Hilltop", kinds:["true"], live:true},
   {file:"mount-hope.html",   title:"The Town That Burned in a Morning", hook:"By noon there were chimneys and not much else.", room:"", label:"Mount Hope", kinds:["true"], live:true},
   {file:"fayetteville.html", title:"Two Houses on Maple Avenue", hook:"Everybody says they're haunted. We're still collecting the stories.", room:"", label:"Fayetteville", kinds:["ghosts","true"], live:true},
   {file:"bridge.html",       title:"The Bridge", hook:"One day a year, people jump off it on purpose.", room:"", label:"New River Gorge", kinds:["true"], live:true},
@@ -75,12 +76,15 @@ window.STORIES = [
   {file:"moonshine.html", title:"Moonshine", hook:"There's another jug where that came from.", room:"cemetery", kinds:["true"], live:true, preview:P+"EBQvR6Ma54Hmf8SKXwBWzA"},
   {file:"headless.html",  title:"The Headless Man", hook:"Don't look behind you.", room:"cemetery", kinds:["ghosts","tales"], live:true, preview:P+"BCuthAFbEJokpdZSUNAqxg"},
   {file:"cemetery.html",  title:"The Family Cemetery", hook:"They've got more to say.", room:"cemetery", kinds:["magic","true"], live:true, preview:P+"SQweUA2FmaLZq8mxt3ZNKF"},
+  {file:"buried-alive.html", title:"Buried Alive?", hook:"If you wake up in your coffin, pull the cord.", room:"cemetery", kinds:["true"], live:true},
   // The Coal Mine
   {file:"612.html",           title:"The Hole on 612", hook:"The mine closed in 1957. In 2024 it opened back up.", room:"mine", kinds:["coal","true"], live:true},
   {file:"layland.html",       title:"Waiting at the Mouth of the Mine", hook:"They left more notes.", room:"mine", kinds:["coal","true"], pick:true, live:true, preview:P+"WAVHwmqaYKPYBDrMSWirC2"},
   {file:"tommyknockers.html", title:"Something Else Is Down Here", hook:"The ones who knock, and the ones who stayed.", room:"mine", kinds:["ghosts","coal"], live:true, preview:P+"LZPk91ATSLRux67Tygg4XN"},
   {file:"monongah.html",      title:"The Hill of Coal", hook:"The rest of Catterina's story.", room:"mine", kinds:["coal","true"], live:true, preview:P+"7DAeDJ1Z2crq9pF3RV6GJQ"},
-  {file:"fire.html",          title:"The Fire Under the Town", hook:"It's still burning.", room:"mine", kinds:["coal","true"], live:true, preview:P+"2kDE78T96vTgT8RzrEY5cB"}
+  {file:"fire.html",          title:"The Fire Under the Town", hook:"It's still burning.", room:"mine", kinds:["coal","true"], live:true, preview:P+"2kDE78T96vTgT8RzrEY5cB"},
+  {file:"sago.html",          title:"Not Ancient History", hook:"Two mines. Forty-one men. Both in our lifetime.", room:"mine", kinds:["coal","true"], live:true},
+  {file:"black-lung.html",    title:"The Slow Disaster", hook:"Explosions make the news. This kills more.", room:"mine", kinds:["coal","true"], live:true},
 
   // Tales with no scan card go below this line, newest first. Example:
   // {file:"tales/my-tale.html", title:"The Name of the Tale", hook:"One line that makes you want to read it.", room:"", kinds:["tales"], live:true},

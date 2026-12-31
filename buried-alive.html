@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buried Alive?</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the 1800s fear of being buried alive: why the fear was reasonable, the safety coffins with bells, tubes and ladders that inventors patented, whether one ever saved anybody, the myth that &#x27;saved by the bell&#x27; comes from graveyards, and how mountain families who sat up with their dead were doing the same job.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#bda6e6;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A grave at night with a small bell hanging on a post above it. A cord runs from the bell down into the ground.">
+    <rect width="800" height="380" fill="#0e0c14"/>
+    <circle cx="640" cy="80" r="30" fill="#cfcabd" opacity=".8"/>
+    <path d="M0 290 Q400 250 800 290 V380 H0z" fill="#08070a"/>
+    <path d="M250 300 Q400 262 550 300z" fill="#15121c"/>
+    <path d="M300 300 V190 q40 -44 80 0 V300z" fill="#2a2633"/>
+    <g stroke="#6b6478" stroke-width="6" fill="none"><path d="M470 300 V150 H520"/></g>
+    <path d="M506 156 q14 -4 28 0 l6 34 h-40z" fill="#bda6e6"/><circle cx="520" cy="196" r="5" fill="#bda6e6"/>
+    <path d="M520 150 V300" stroke="#8a8296" stroke-width="2" stroke-dasharray="5 5"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">From the Cemetery · The 1800s</p>
+  <h1>Buried Alive?</h1>
+  <p class="hook">If you wake up in your coffin, pull the cord.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>In the 1800s, people were truly afraid of waking up in a coffin.</b> Doctors could not always tell if someone was dead.</li>
+      <li><b>Inventors sold “safety coffins”</b> with bells, air tubes, even ladders.</li>
+      <li><b>There is no record that one ever saved anybody.</b></li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#fear">1 · The Fear</a><a href="#inventors">2 · The Inventors</a><a href="#work">3 · Did It Work?</a><a href="#bell">4 · Saved by the Bell</a><a href="#mountains">5 · In the Mountains</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="fear">
+    <h2><span>Chapter 1</span>A Reasonable Fear</h2>
+    <p>Two hundred years ago, there was no machine to check for a heartbeat. A doctor might hold a mirror under your nose and look for fog. Plenty of people were buried without a doctor looking at them at all.</p>
+    <p>And some sicknesses could make a living person look dead: cold, still, hardly breathing. Newspapers printed story after story of people waking up in their coffins. Most were never proven, but people believed them.</p>
+    <p>George Washington was afraid of it. On the night he died, in 1799, he made his secretary promise that his body would not go into the tomb for at least two days.</p>
+    <p>In 1844, Edgar Allan Poe wrote a story about a man with this fear who builds himself a tomb with a bell rope running into the coffin. By 1891 doctors had a name for it: taphophobia, the fear of the grave.</p>
+  </section>
+  <section class="ch" id="inventors">
+    <h2><span>Chapter 2</span>The Inventors</h2>
+    <p>Where there is a fear, somebody will sell you a cure.</p>
+    <p>In 1798, a German priest suggested running a cord from every coffin to the church bells.</p>
+    <p>In 1822, a German doctor built a coffin with a feeding tube and had himself buried in it to prove it worked. He stayed under for hours, and had a meal passed down to him.</p>
+    <p>In 1843, a man in Baltimore who made musical instruments patented a coffin with a spring lid that flew open if the body moved. It would have worked fine, right up until somebody shoveled dirt on top of it.</p>
+    <p>In 1868, a man named Franz Vester, of Newark, New Jersey, patented the one most people picture. A square tube ran from the coffin up through the grave. It had a ladder inside, and a cord from the dead person's hand to a bell on top. If you woke up, you could climb out. If you were too weak, you could ring.</p>
+    <p>His design had one more feature. Anybody could look down the tube at your face. Once it was clear you were truly dead, the tube could be pulled out and used on the next grave.</p>
+    <p class="big">In Germany alone, more than thirty kinds of safety coffin were patented.</p>
+    <figure class="ph"><div class="box">Picture to come:<br>the 1868 patent drawing</div><figcaption>U.S. Patent 81,437, Franz Vester's “Improved Burial-Case.” Old patent drawings are free to use.</figcaption></figure>
+  </section>
+  <section class="ch" id="work">
+    <h2><span>Chapter 3</span>Did One Ever Save Anybody?</h2>
+    <p>No. Not that anyone can find.</p>
+    <p>Some safety coffins were built and sold. But a museum that studied them found no sign that anyone was ever actually buried in one, let alone rescued from one.</p>
+    <p>Many of the designs would not have worked anyway. Some inventors gave the buried person a bell and forgot to give him air.</p>
+    <p>Germany tried something else. Towns built “waiting mortuaries,” where the dead were laid out and watched by attendants for days, until there could be no doubt. In one German state, around a million bodies passed through them. Not one woke up.</p>
+    <p>And every bell had the same problem. It only worked if somebody was close enough to hear it.</p>
+  </section>
+  <section class="ch" id="bell">
+    <h2><span>Chapter 4</span>“Saved by the Bell”</h2>
+    <p>You may have heard that this is where we get “saved by the bell” and “dead ringer,” and that the “graveyard shift” was the man who sat up all night listening.</p>
+    <p>It is a good story, and it is not true. It comes from an email that went around in 1999.</p>
+    <p>“Saved by the bell” is from boxing. A fighter who is about to lose is saved when the bell ends the round. “Dead ringer” comes from horse racing. A ringer was a fast horse slipped into a race under a slow horse's name.</p>
+    <p>Nobody was ever saved by a graveyard bell, so nobody ever needed a phrase for it.</p>
+  </section>
+  <section class="ch" id="mountains">
+    <h2><span>Chapter 5</span>In the Mountains, Somebody Sat Up</h2>
+    <p>Mountain families did not buy safety coffins. They had an older way.</p>
+    <p>When somebody died, the body stayed home. It was washed and dressed and laid out in the front room, and neighbors took turns sitting with it all night, sometimes two nights. It was called sitting up with the dead.</p>
+    <p>People did it out of respect and to keep the family company. But it was also a watch. If the dead person so much as twitched, a dozen people would see it.</p>
+    <p>Even so, the mountains have their own story. In Pikeville, Kentucky, just over the state line, a young woman named Octavia Hatcher died in 1891. The legend says she had only fallen into a deep sleep, and that her husband dug her up days later and found she had woken in the coffin.</p>
+    <p>Historians in Pikeville say there is no record of any of it: no sleeping sickness, no digging up. But her husband is said to have had his own coffin built so it could be opened from the inside.</p>
+    <p class="big">The story may not be true. The fear was.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The Bell</h3><p>It is in the Cemetery here at Dark Holler: a grave with a cord running into the ground. Go ahead and pull it.</p><p class="m">Inside Dark Holler</p></div>
+    <div class="place"><h3>Octavia Hatcher's grave</h3><p>A tall monument with her statue on top, on the hill above town. People say the statue used to turn its back on Pikeville. The family put a fence around it.</p><p class="m">Pikeville Cemetery, Pikeville, Kentucky · about two and a half hours from Dark Holler</p></div>
+    <div class="place"><h3>An old family cemetery</h3><p>Look from the road, and <a href="cemetery.html">learn to read the stones</a> before you go.</p><p class="m">All over Fayette County</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>History.com, "Buried Alive: Inside the 19th-Century Panic," by Christopher Klein. Burials with no doctor, sicknesses that looked like death, the newspaper stories, the 1843 Baltimore patent, the waiting mortuaries, the word taphophobia in 1891.</li>
+      <li>Australian Museum, "Safety coffins." Washington's request, the 1822 demonstration, more than thirty German patents, the missing air tubes, and the finding that there is no sign anyone was ever buried in one.</li>
+      <li><i>Smithsonian</i> magazine (sponsored article), "People Feared Being Buried Alive So Much They Invented These Special Safety Coffins." Poe's story; U.S. Patent 81,437, granted to Franz Vester on August 25, 1868.</li>
+      <li>Wikipedia, "Safety coffin." The 1798 priest; the reusable viewing tube. The detail of the meal passed down in 1822 is from here.</li>
+      <li>A medical journal review of premature burial (PubMed Central, article PMC10752835), on the German waiting mortuaries: about a million bodies in one state, and none revived. We read a summary; check the article.</li>
+      <li>Mental Floss, "Why We Say 'Saved by the Bell'"; World Wide Words; AAP FactCheck. Boxing, horse racing, and the 1999 email.</li>
+      <li>Sitting up with the dead: AppalachianHistory.net, "An Old Time Appalachian Burial"; NCpedia, "Burial Customs." That it also worked as a watch is our own point, not one we found in a source.</li>
+      <li>Octavia Hatcher: Clio, "Octavia Hatcher Grave at Pikeville Cemetery," which quotes the local history group saying there are no records; RoadsideAmerica; American Hauntings. The husband's coffin is told as legend.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from the Cemetery</h2>
+  <div class="more"><a href="cemetery.html">The Family Cemetery</a><a href="omens.html">Death Omens</a><a href="headless.html">The Headless Man</a><a href="moonshine.html">Moonshine</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

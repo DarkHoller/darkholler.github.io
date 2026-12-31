@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hank's Last Stop</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the Skyline Drive-In at Hilltop, just outside Oak Hill, West Virginia, the roadside restaurant where an Oak Hill police officer said Hank Williams&#x27;s driver told him he pulled in and found the singer dead on New Year&#x27;s morning 1953, and how that differs from the driver&#x27;s own later account of a gas station in town.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#f2805f;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A small white roadside diner before dawn with one lit window, and a long pale convertible parked in the gravel lot.">
+    <rect width="800" height="380" fill="#10121a"/>
+    <rect y="230" width="800" height="150" fill="#0a0b10"/>
+    <rect x="420" y="150" width="260" height="110" fill="#d9d2c0"/><rect x="410" y="138" width="280" height="16" fill="#8a3b2c"/>
+    <rect x="470" y="96" width="160" height="40" fill="#1a1c26" stroke="#f2805f" stroke-width="3"/>
+    <rect x="450" y="180" width="50" height="36" fill="#e0b35a"/><rect x="530" y="180" width="50" height="36" fill="#23242e"/><rect x="610" y="190" width="34" height="70" fill="#8a3b2c"/>
+    <g fill="#9fc4dc"><path d="M90 270 q10 -30 60 -32 h110 q50 2 70 32z"/><rect x="70" y="268" width="290" height="26" rx="10"/></g>
+    <circle cx="130" cy="296" r="18" fill="#08080b"/><circle cx="300" cy="296" r="18" fill="#08080b"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">Five minutes from Dark Holler · Hilltop, New Year's Day 1953</p>
+  <h1>Hank's Last Stop</h1>
+  <p class="hook">Everybody agrees the ride ended in Oak Hill. Not everybody agrees on where.</p>
+  <span class="tag">3-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>The Skyline Drive-In is a little roadside restaurant at Hilltop,</b> two miles south of Oak Hill. Its sign says “Hank's Last Stop.”</li>
+      <li><b>An Oak Hill police officer said this is where the driver found Hank Williams dead.</b></li>
+      <li><b>The driver later told it differently.</b> Both could be true.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#place">1 · The Place</a><a href="#officer">2 · The Officer</a><a href="#driver">3 · The Driver</a><a href="#so">4 · So Was It Here?</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="place">
+    <h2><span>Chapter 1</span>The Little White Building</h2>
+    <p>Drive south out of Oak Hill on Route 16 and in about two miles you come to Hilltop. On the right is a small white block building with a hand-painted sign.</p>
+    <p>It is a drive-in restaurant, the kind where you once ate in your car. It has had a lot of names over the years. People around here have always called it the same thing, no matter what the sign said.</p>
+    <p class="big">Hank's Last Stop.</p>
+    <p>The owners finally painted that on the sign, too.</p>
+    <figure class="ph"><div class="box">Photo to come:<br>the Skyline Drive-In and its sign</div><figcaption>The Skyline Drive-In, Hilltop.</figcaption></figure>
+  </section>
+  <section class="ch" id="officer">
+    <h2><span>Chapter 2</span>What the Officer Said</h2>
+    <p>Before dawn on New Year's Day, 1953, a baby blue Cadillac was coming north on this road. A 17-year-old named Charles Carr was driving. <a href="hank.html">Hank Williams</a> was lying in the back seat under a blanket.</p>
+    <p>The Oak Hill police officer who looked into the death was a man named Howard Janney. He said later that Carr told him what happened next.</p>
+    <p>Carr pulled over at the Skyline. He looked in the back, and Hank was dead. It was there in the parking lot that he found out, and he went to somebody who worked at the Skyline for help.</p>
+  </section>
+  <section class="ch" id="driver">
+    <h2><span>Chapter 3</span>What the Driver Said</h2>
+    <p>Charles Carr told the story for sixty years, and his own version went a little differently.</p>
+    <p>He said he was somewhere between Mount Hope and Oak Hill when he noticed Hank's blanket had slipped off. He reached back to fix it. Hank's hand was stiff and cold.</p>
+    <p>He pulled into a cut-rate gas station. A man of about fifty came out, looked into the back seat, and told him he had a problem. The man pointed him toward the hospital in Oak Hill, six miles on.</p>
+    <p>At the edge of town, Carr stopped again, at a Pure Oil station. The owner, Glenn Burdette, called the police chief. That gas station is the one in most of the books. It is gone now.</p>
+    <p>A doctor at the Beckley hospital told yet another story. He said Carr had stopped there first, fifteen miles back, and asked him to look at Hank.</p>
+  </section>
+  <section class="ch" id="so">
+    <h2><span>Chapter 4</span>So Was It Here?</h2>
+    <p>Nobody can prove it, and we won't pretend to.</p>
+    <p>But look at a map. Hilltop is on the road between Mount Hope and Oak Hill, which is right where Carr said he was. He said he stopped once out on the road and once more in town. The officer's story and the driver's story may be two halves of the same morning.</p>
+    <p class="big">What is certain is this: the Cadillac came up this road, past this building, with Hank Williams in the back seat.</p>
+    <p>The Skyline is still open. You can sit down, order something, and think it over.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The Skyline Drive-In</h3><p>A bar and restaurant with good food and friendly folks. A copy of Hank's death certificate has hung on the wall inside. Hours change, so call ahead.</p><p class="m">Route 16 (Legends Highway), Hilltop · 304-469-1025 · about 5 minutes from Dark Holler</p></div>
+    <div class="place"><h3>The Hank Williams memorial</h3><p>The fans' plaque marking the last stop on his last tour.</p><p class="m">Main Street, Oak Hill · about a minute from Dark Holler</p></div>
+    <div class="place"><h3>The whole story</h3><p><a href="hank.html">The Last Ride</a> tells how Hank came to be on that road.</p><p class="m">On this site</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Wikipedia, "Death of Hank Williams," which gathers the accounts: Officer Howard Janney placing the discovery in the Skyline's parking lot; Carr's account to Peter Cooper of <i>The Tennessean</i> (the blanket, the cut-rate station, six miles to the hospital); Glenn Burdette's Pure Oil station and Police Chief O. H. Stamey, from Colin Escott's biography <i>Hank Williams</i>; Dr. Leo Killorn of the Beckley hospital. <b>Read Escott's book before any of this goes on a sign.</b></li>
+      <li>RoadsideAmerica.com, "Skyline Drive-In: Hank's Last Stop." The building, the sign, the death certificate on the wall (reported in 2013), the phone number.</li>
+      <li>West Virginia Hot Dog Blog, "Skyline Drive In (Hank's Last Stop)" (October 2019). The many names, what locals call it, and that most accounts say Pure Oil while local memory says the Skyline.</li>
+      <li>Southern West Virginia Online (February 13, 2026). Still open.</li>
+      <li>Two sources give two different street numbers on Legends Highway (6329 and 9325), so the page gives none. The times given for the stop also differ, from 5:30 to 6:30 in the morning, so the page says "before dawn."</li>
+      <li>That Hilltop lies between Mount Hope and Oak Hill is from the map. Putting the two accounts together is our own reading. No source says it.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from around Oak Hill</h2>
+  <div class="more"><a href="hank.html">The Last Ride</a><a href="mount-hope.html">The Town That Burned in a Morning</a><a href="612.html">The Hole on 612</a><a href="whipple.html">The Whipple Company Store</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>
