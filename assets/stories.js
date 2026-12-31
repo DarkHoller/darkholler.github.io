@@ -88,6 +88,9 @@ window.STORIES = [
 
   // Tales with no scan card go below this line, newest first. Example:
   // {file:"tales/my-tale.html", title:"The Name of the Tale", hook:"One line that makes you want to read it.", room:"", kinds:["tales"], live:true},
+  {file:"tales/under-the-hearth.html", title:"Under the Hearth", hook:"What old houses hide in their walls.", room:"", label:"Folk magic", kinds:["magic"], live:true},
+  {file:"tales/healing-with-words.html", title:"Healing With Words", hook:"Some cures were nothing but a verse.", room:"", label:"Folk magic", kinds:["magic"], live:true},
+  {file:"tales/the-evil-eye.html", title:"The Evil Eye", hook:"Be careful who admires your baby.", room:"", label:"Folk magic", kinds:["magic"], live:true},
 ];
 })();
 
