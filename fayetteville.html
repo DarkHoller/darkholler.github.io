@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two Houses on Maple Avenue</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about two old houses a short walk apart on Maple Avenue in Fayetteville: the 1902 Morris Harvey House, now an inn, and the Gaines Estate, a 1920s mansion that burned in 2008 and was restored. Both have a haunted reputation; the page says plainly what is on record and asks readers for the ghost stories.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#bda6e6;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Two tall old houses side by side at night. One upstairs window in each is lit.">
+    <rect width="800" height="380" fill="#0d0c12"/>
+    <circle cx="660" cy="70" r="28" fill="#cfcabd" opacity=".85"/>
+    <path d="M0 300 H800 V380 H0z" fill="#08070a"/>
+    <g fill="#14121a">
+      <path d="M110 300 V150 L200 80 L290 150 V300z"/><rect x="232" y="96" width="18" height="46"/>
+      <path d="M290 300 V190 H340 V300z"/>
+      <path d="M470 300 V170 H690 V300z"/><path d="M455 172 L580 104 L705 172z"/><rect x="640" y="112" width="18" height="44"/>
+    </g>
+    <rect x="186" y="170" width="28" height="38" fill="#e0b35a"/>
+    <rect x="566" y="200" width="28" height="36" fill="#e0b35a"/>
+    <g fill="#08070a"><rect x="140" y="230" width="24" height="34"/><rect x="236" y="230" width="24" height="34"/><rect x="500" y="200" width="24" height="34"/><rect x="636" y="200" width="24" height="34"/><rect x="186" y="250" width="28" height="50"/><rect x="566" y="252" width="28" height="48"/></g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">Fifteen minutes from Dark Holler · Fayetteville</p>
+  <h1>Two Houses on Maple Avenue</h1>
+  <p class="hook">Everybody says they're haunted. We're still collecting the stories.</p>
+  <span class="tag">3-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>The Morris Harvey House</b> was built in 1902 for a man who got rich on Fayette County land. It is an inn now.</li>
+      <li><b>The Gaines Estate,</b> a few doors down, is a 1920s mansion that burned in 2008 and was brought back. Ghost hunters have spent the night there.</li>
+      <li><b>Both have a haunted reputation.</b> We haven't found the ghost stories written down, so we're asking you.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#harvey">1 · The Harvey House</a><a href="#gaines">2 · The Gaines Estate</a><a href="#ghosts">3 · The Ghosts</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="harvey">
+    <h2><span>Chapter 1</span>The House Morris Harvey Built</h2>
+    <p>Morris Harvey was born in 1821 and got rich on land. He bought ground along the New River before the railroad came. When the railroad needed a way through the gorge to haul coal east, his land was the only cheap way to go.</p>
+    <p>He put the money into banks and a gold and silver mining company. He also paid off the debts of a struggling seminary in Barboursville, which renamed itself Morris Harvey College to thank him. It is the University of Charleston today.</p>
+    <p>In 1902 a builder named R. H. Dickinson finished this house for Morris and his wife, Rosa: three stories, fourteen rooms and seven oak fireplaces. It was one of the first houses in town with running water. Rain ran off the roof into an 800-gallon copper tank upstairs, and from there to the taps. The tank is still in the house.</p>
+    <p>Morris Harvey died in 1908. The family kept the house until 1931. For the next twenty-two years it was the Methodist parsonage, the preacher's house. In 1993 new owners restored it and opened it as a bed and breakfast.</p>
+    <figure class="ph"><div class="box">Photo to come:<br>the Morris Harvey House</div><figcaption>201 West Maple Avenue, Fayetteville.</figcaption></figure>
+  </section>
+  <section class="ch" id="gaines">
+    <h2><span>Chapter 2</span>The Mansion That Burned</h2>
+    <p>A short walk down Maple Avenue is the Gaines Estate. It was built in the 1920s, and for years it was the grandest house in Fayetteville.</p>
+    <p>In 2008 a fire badly damaged it. It sat hurt for years. The restoration was finished in 2020, and the house reopened for weddings, dinners and music.</p>
+    <p>It has also opened its doors to ghost hunters. During Fayetteville's Cryptid Weekend, the estate held what it called its very first paranormal investigation, and a ghost tour company has run a ghost hunt there.</p>
+    <figure class="ph"><div class="box">Photo to come:<br>the Gaines Estate</div><figcaption>225 West Maple Avenue, Fayetteville.</figcaption></figure>
+  </section>
+  <section class="ch" id="ghosts">
+    <h2><span>Chapter 3</span>So Who Haunts Them?</h2>
+    <p>Here is the honest answer: we don't know yet.</p>
+    <p>People in town will tell you the Harvey house is haunted. Neither house's own history mentions a ghost, and we have not found the stories in any book or newspaper. That doesn't mean they aren't told. It means nobody has written them down where we could find them.</p>
+    <p>A rich man's house that became a preacher's house. A mansion that burned and came back. Houses like these collect stories.</p>
+    <div class="ask"><p><b>Do you know one?</b></p><p>If you have stayed in either house, worked in one, or grew up hearing what walks the halls, <a href="tell-us.html">tell us</a>. We will add what we learn to this page, and say who told us if you want us to.</p></div>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The Morris Harvey House</h3><p>Now the Morris Harvey House Inn, with a small speakeasy named for Rosa on the first floor. It is a working inn, so please admire it from the street unless you are a guest.</p><p class="m">201 West Maple Avenue, Fayetteville · about 15 minutes from Dark Holler</p></div>
+    <div class="place"><h3>The Gaines Estate</h3><p>A restaurant, bar and event house. Check whether it is open to the public the day you come.</p><p class="m">225 West Maple Avenue, Fayetteville</p></div>
+    <div class="place"><h3>While you are in town</h3><p>Fayetteville's courthouse square and the New River Gorge Bridge are both close by.</p><p class="m">Fayetteville</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>Clio, "The Morris Harvey House." Morris Harvey's dates, his land along the New River, the banks and the mining company, the college, the house's later owners.</li>
+      <li>The Morris Harvey House's own history page. R. H. Dickinson, 1902, Morris and Rosa Harvey, fourteen rooms, seven fireplaces, the 800-gallon copper tank, the parsonage years, 1993.</li>
+      <li>SAH Archipedia, "Morris Harvey House"; Historical Marker Database, "Morris Harvey House" (National Register plaque, 1902).</li>
+      <li>New River Gorge Convention and Visitors Bureau, "The Gaines Estate." A 1920s mansion, long the most prominent house in town, badly damaged by fire in 2008, restored.</li>
+      <li>WOAY, "Wednesdays at the Gaines" (December 6, 2022). Restored in 2020; the address; what it is used for.</li>
+      <li>Visit Fayetteville WV, events listing for Cryptid Weekend: a paranormal investigation and a ghost hunt with Appalachian Ghost Tours, both at the Gaines Estate.</li>
+      <li>The haunted reputation of the Harvey house is local word of mouth. We have no written source for it.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More ghosts and haints</h2>
+  <div class="more"><a href="ghost.html">The Greenbrier Ghost</a><a href="sodder.html">The Sodder Children</a><a href="headless.html">The Headless Man</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

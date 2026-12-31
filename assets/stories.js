@@ -29,6 +29,8 @@ var P = "https://claude.ai/artifact/";
 window.STORIES = [
   // No room: the building and the town
   {file:"hank.html",     title:"The Last Ride", hook:"He made it as far as Oak Hill.", room:"", label:"Oak Hill", kinds:["true"], live:true},
+  {file:"mount-hope.html",   title:"The Town That Burned in a Morning", hook:"By noon there were chimneys and not much else.", room:"", label:"Mount Hope", kinds:["true"], live:true},
+  {file:"fayetteville.html", title:"Two Houses on Maple Avenue", hook:"Everybody says they're haunted. We're still collecting the stories.", room:"", label:"Fayetteville", kinds:["ghosts","true"], live:true},
   // The Old Homestead
   {file:"ghost.html",    title:"The Greenbrier Ghost", hook:"A murder, a mother, and a ghost who named the killer.", room:"homestead", kinds:["ghosts","true"], pick:true, live:true, preview:P+"V4QnJvFCBJKxFoo2UJvbnF"},
   {file:"granny.html",   title:"Granny Women & Witch Lore", hook:"Four grannies by name, what they were paid, and who got called a witch.", room:"homestead", kinds:["magic"], live:true, preview:P+"WTPgnh3J3eYHTQQAiDhNUj"},

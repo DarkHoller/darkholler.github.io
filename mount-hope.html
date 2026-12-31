@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Town That Burned in a Morning</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the fire that destroyed Mount Hope, Fayette County, on March 24, 1910: where it started, the dynamite that spread it, what was left by noon, how the newspapers disagreed on the numbers, the tents on the hill that night, and the stone town that was built on the ashes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#f2805f;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A row of bare brick chimneys standing in a field of ash under a smoky orange sky.">
+    <rect width="800" height="380" fill="#1a0f0b"/>
+    <rect width="800" height="250" fill="#2a130c"/>
+    <ellipse cx="400" cy="250" rx="520" ry="120" fill="#5a2412" opacity=".55"/>
+    <path d="M0 268 H800 V380 H0z" fill="#0b0908"/>
+    <g fill="#0b0908">
+      <rect x="90" y="150" width="26" height="124"/><rect x="84" y="144" width="38" height="10"/>
+      <rect x="210" y="176" width="22" height="98"/><rect x="205" y="170" width="32" height="9"/>
+      <rect x="330" y="132" width="28" height="142"/><rect x="323" y="126" width="42" height="10"/>
+      <rect x="455" y="188" width="20" height="86"/><rect x="450" y="182" width="30" height="9"/>
+      <rect x="560" y="158" width="26" height="116"/><rect x="554" y="152" width="38" height="10"/>
+      <rect x="680" y="196" width="20" height="78"/><rect x="675" y="190" width="30" height="9"/>
+    </g>
+    <path d="M343 124 q-18 -30 6 -52 q-26 -26 2 -52" stroke="#3a2a24" stroke-width="10" fill="none" stroke-linecap="round" opacity=".8"/>
+    <path d="M573 150 q-14 -26 6 -44 q-20 -22 4 -44" stroke="#3a2a24" stroke-width="8" fill="none" stroke-linecap="round" opacity=".7"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">Ten minutes from Dark Holler · Mount Hope, March 24, 1910</p>
+  <h1>The Town That Burned in a Morning</h1>
+  <p class="hook">By noon there were chimneys and not much else.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>On the morning of March 24, 1910,</b> a fire started on Main Street in Mount Hope. The town was built of wood.</li>
+      <li><b>By noon it was gone:</b> the bank, the hotel, the high school, the church, and nearly every store and house.</li>
+      <li><b>Nobody died.</b> The town was rebuilt in brick and stone, and that is the downtown standing today.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#start">1 · Half Past Seven</a><a href="#dynamite">2 · The Dynamite</a><a href="#noon">3 · By Noon</a><a href="#count">4 · How Many?</a><a href="#night">5 · That Night</a><a href="#stone">6 · Stone</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="start">
+    <h2><span>Chapter 1</span>Half Past Seven</h2>
+    <p>It was a Thursday. About 7:30 in the morning, fire broke out in a saloon in the most crowded part of Main Street. One newspaper put the start upstairs in a Greek restaurant instead. Nobody ever printed a cause.</p>
+    <p>Mount Hope was a wooden town, and the fire went through it building by building. People dragged their furniture into the street to save it. The furniture caught, and carried the fire across to the other side.</p>
+    <p>The fire department's hose burned up early. The water tank on the hill ran dry within the hour. Engines came from Macdonald, Glen Jean and Kilsyth, and the coal companies shut their mines and sent the men to help.</p>
+    <p class="big">None of it was enough.</p>
+  </section>
+  <section class="ch" id="dynamite">
+    <h2><span>Chapter 2</span>The Dynamite</h2>
+    <p>With the water gone, the crews tried to blow a gap in the fire's path. They dynamited a feed store, a house and a saloon.</p>
+    <p>For a little while it looked as if half the town might be saved. Then the wind shifted and carried the fire around the gap.</p>
+    <p>The blasts made it worse. They threw burning pieces through the air. One landed half a mile away in Macdonald and set a doctor's lawn on fire. At the hardware store, the gasoline went up.</p>
+    <figure class="qc"><blockquote>The dynamite threw fire all over the place.</blockquote><cite>Walter Cheek, who was a 14-year-old miner that morning, remembering it at 90</cite></figure>
+  </section>
+  <section class="ch" id="noon">
+    <h2><span>Chapter 3</span>What Was Left by Noon</h2>
+    <p>The bank burned. So did the Methodist church, the opera house, the post office, the bowling alleys, both drugstores and the bakery. The high school was new. One paper said it fell within moments of the flames reaching it.</p>
+    <p>A man from Beckley had just bought the hotel for $14,000. It was insured for half that.</p>
+    <p>Pianos, beds and sewing machines sat along the road for miles, with nobody watching them. The saloons had carried their stock into the street, and people helped themselves. There was stealing, and there were arrests. A justice of the peace set up court in the town hall at Macdonald.</p>
+    <p class="big">And nobody died.</p>
+    <p>Two men, Robert Welsh and John Vires, carried the three little daughters of Ben Hurvitz out of their burning house. The girls were two, six and eight.</p>
+    <figure class="ph"><div class="box wide">Photo to come:<br>Mount Hope after the fire, 1910</div><figcaption>West Virginia History OnView has photographs of the ruins, with the brick chimneys left standing.</figcaption></figure>
+  </section>
+  <section class="ch" id="count">
+    <h2><span>Chapter 4</span>How Many? Nobody Agreed</h2>
+    <p>Four newspapers covered the fire that week, and no two of them printed the same numbers.</p>
+    <p>The homeless were counted at 300, at nearly 500, at about 1,000, and at 2,500 to 3,000. The loss was $350,000 in two papers and $500,000 in two others. Five houses were left standing, or six.</p>
+    <p>The marker in town today says 40 businesses and 150 homes burned, and 1,000 people were left without a roof.</p>
+    <p>What they all agreed on was that the town was gone.</p>
+  </section>
+  <section class="ch" id="night">
+    <h2><span>Chapter 5</span>That Night</h2>
+    <p>Families spent the day in the houses of Macdonald, the next camp over. The skating rink had not burned, and people sheltered there too.</p>
+    <p>Samuel Dixon, who ran the New River Company, paid to wire Charleston for tents and food. The tents came in on the evening train and went up on the hill behind what had been the town. One paper reported that nobody spent a night without shelter.</p>
+    <p>The bank's president and cashier had emptied the vault while the fire was coming and carried the money to the coal company's offices. The bank opened for business there after missing one day.</p>
+    <p>Two days later, a thin blue haze hung over Charleston. A judge said it was Mount Hope.</p>
+  </section>
+  <section class="ch" id="stone">
+    <h2><span>Chapter 6</span>Stone</h2>
+    <p>Before the ashes were cold, the men who had lost the most were talking about the phoenix, the bird that rises out of its own fire.</p>
+    <p>Within a week there were contracts for new buildings and sewers, and big orders in for brick, lime and cement. The bank started a new fireproof building on its old lot. The block at the head of Main Street was rebuilt in stone on purpose.</p>
+    <p>That is the downtown you see in Mount Hope now. Most of the brick and stone buildings on Main Street went up soon after the fire. The whole district is on the National Register of Historic Places.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Main Street, Mount Hope</h3><p>Walk the rebuilt downtown: the stone block at the head of the street, the old bank, and the office building the New River Company ran its mines from. Markers along the street tell the town's story, the fire included.</p><p class="m">About 10 minutes south of Dark Holler</p></div>
+    <div class="place"><h3>Beckley Exhibition Coal Mine</h3><p>A little farther south. Ride into a real mine with a retired miner as your guide.</p><p class="m">Beckley · open in the warm months</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li><i>The Fayette Journal</i>, special edition, March 24, 1910, "Mt. Hope Swept by Flames," reprinted by West Virginia Archives and History. The saloon, the furniture in the street, the water tank, the list of what burned and what was spared, the Hurvitz girls, the tents on train No. 6, the stealing and arrests.</li>
+      <li><i>The Messenger</i> (Beckley), March 25, 1910, "Mt. Hope In Ruins," same archive. The Greek restaurant, the burned hose, the saloon stock in the street, 2,500 to 3,000 homeless.</li>
+      <li><i>Raleigh Register</i>, March 31, 1910, "Mt. Hope Destroyed By Fire," same archive. The wind, the engines from neighboring camps, the three buildings dynamited, the skating rink, about 1,000 homeless.</li>
+      <li><i>Raleigh Herald</i>, March 31, 1910, "Mount Hope Disastrous Fire," same archive. The bank's vault, Samuel Dixon, the court at Macdonald, the haze over Charleston, the phoenix, the orders for brick.</li>
+      <li>LOOTPRESS, "Fires caused greatest loss of property and livestock." Walter Cheek's memory of the dynamite.</li>
+      <li>Historical Marker Database, "Mount Hope Early Town History" marker: 40 businesses, 150 homes, the new high school, 1,000 homeless.</li>
+      <li>Clio, "Main Street Buildings: Garrett &amp; McNabb Block"; SAH Archipedia, "Mount Hope"; National Register nomination, Mount Hope Historic District (listed 2007). The rebuilding in stone and brick.</li>
+      <li>West Virginia History OnView (WVU Libraries), "Aftermath of Fire, Mount Hope, W. Va." The chimneys left standing.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More true stories nearby</h2>
+  <div class="more"><a href="612.html">The Hole on 612</a><a href="whipple.html">The Whipple Company Store</a><a href="layland.html">Waiting at the Mouth of the Mine</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>
