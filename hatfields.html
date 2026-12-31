@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Hatfields and McCoys</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the Hatfield-McCoy feud along the Tug Fork between West Virginia and Kentucky: the 1865 killing of Harmon McCoy, the 1878 hog trial, Roseanna McCoy and Johnse Hatfield, the 1882 election day killings, the New Year&#x27;s night raid of 1888, the Supreme Court case, the hanging of Ellison Mounts in 1890, and how newspapers turned it into the hillbilly stereotype.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#f2805f;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A river running between two dark wooded hillsides. A small cabin with a lit window stands on each bank.">
+    <rect width="800" height="380" fill="#12100d"/>
+    <path d="M0 120 Q200 60 360 200 V380 H0z" fill="#1c1a14"/><path d="M800 110 Q600 60 440 200 V380 H800z" fill="#1a1712"/>
+    <path d="M360 200 Q400 180 440 200 L520 380 H280z" fill="#27323a"/>
+    <g fill="#0a0907"><rect x="130" y="230" width="90" height="50"/><path d="M120 232 L175 196 L230 232z"/><rect x="590" y="236" width="90" height="50"/><path d="M580 238 L635 202 L690 238z"/></g>
+    <rect x="160" y="246" width="18" height="18" fill="#f2805f"/><rect x="622" y="252" width="18" height="18" fill="#e0b35a"/>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">About two hours southwest of Dark Holler · The Tug Fork, 1865 to 1890</p>
+  <h1>The Hatfields and McCoys</h1>
+  <p class="hook">It started before the hog. It ended with a hanging.</p>
+  <span class="tag">6-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Two families lived on opposite banks of a river.</b> The Hatfields were in West Virginia. The McCoys were in Kentucky.</li>
+      <li><b>The worst of it ran from 1882 to 1890</b> and killed more than a dozen people.</li>
+      <li><b>The newspapers turned it into a joke about hillbillies.</b> What really happened was sadder than that.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#river">1 · The River</a><a href="#hog">2 · A Hog and a Romance</a><a href="#1882">3 · Election Day</a><a href="#1888">4 · New Year's Night</a><a href="#hanging">5 · The Hanging</a><a href="#after">6 · After</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="river">
+    <h2><span>Chapter 1</span>The River Between</h2>
+    <p>The Tug Fork is a small river that makes the line between West Virginia and Kentucky. In the 1800s, families lived along both banks.</p>
+    <p>On the West Virginia side lived Anderson Hatfield. Everybody called him Devil Anse. He was a farmer and a timber man with thirteen children, and he was the head of his family.</p>
+    <p>Across the river, in Pike County, Kentucky, lived Randolph McCoy.</p>
+    <p>During the Civil War, Devil Anse fought for the South. He rode with a band of local fighters called the Logan Wildcats. Randolph's brother Harmon McCoy fought for the Union.</p>
+    <p>In January 1865, Harmon came home from the war and was killed. People blamed the Wildcats. The man most likely to have done it was Devil Anse's uncle, Jim Vance. Nobody was ever charged.</p>
+  </section>
+  <section class="ch" id="hog">
+    <h2><span>Chapter 2</span>A Hog and a Romance</h2>
+    <p>Thirteen years went by. Then, in 1878, Randolph McCoy saw a hog he said was his in the pen of Floyd Hatfield, a cousin of Devil Anse.</p>
+    <p>Hogs ran loose in the woods in those days. Each family cut its own pattern of notches in their ears. Randolph said the notches were McCoy notches.</p>
+    <p>The trial was held at the house of another Hatfield cousin, a preacher who was also the local judge. Floyd Hatfield won. The witness who settled it was Bill Staton, who was kin to both families.</p>
+    <p>Two years later, two McCoys killed Bill Staton. A jury called it self-defense.</p>
+    <p>That same spring, at an election day gathering in Kentucky, Devil Anse's son Johnse walked off with Randolph's daughter, Roseanna. Neither family would stand for it. When the McCoys took Johnse, Devil Anse rode out with armed men and got him back.</p>
+  </section>
+  <section class="ch" id="1882">
+    <h2><span>Chapter 3</span>Election Day, 1882</h2>
+    <p>Election day was a party. People came from miles around, and there was plenty to drink.</p>
+    <p>On election day in 1882, Devil Anse's brother Ellison got into a fight with three of Randolph McCoy's sons: Tolbert, Pharmer, and Randolph Junior, who was called Bud. It seems to have started over a small debt. Ellison was stabbed many times and then shot.</p>
+    <p>Kentucky lawmen started for the jail with the three brothers. The Hatfields took them away, carried them across the river into West Virginia, and waited to see whether Ellison would live.</p>
+    <p>He died.</p>
+    <p class="big">The Hatfields took the three brothers back to the Kentucky side, tied them to pawpaw bushes, and shot them.</p>
+  </section>
+  <section class="ch" id="1888">
+    <h2><span>Chapter 4</span>New Year's Night</h2>
+    <p>For five years the McCoys tried to get the Hatfields into a courtroom. A lawyer in Pikeville named Perry Cline, who had once lost a fight with Devil Anse over timber land, took up their cause. He talked the governor of Kentucky into demanding the Hatfields be handed over.</p>
+    <p>The governor of West Virginia refused. For a while there was talk of the two states going to war.</p>
+    <p>Then the Hatfields decided to end it themselves. On the night of January 1, 1888, a group of them led by Jim Vance surrounded Randolph McCoy's cabin and opened fire. They set the cabin burning.</p>
+    <p>Two of Randolph's grown children, Alifair and Calvin, were shot and killed outside. His wife, Sarah, was badly beaten. The younger children ran into the freezing woods. Randolph hid in the pig pen.</p>
+    <p>Devil Anse was not there that night. The state encyclopedia says he was the one who set it in motion.</p>
+  </section>
+  <section class="ch" id="hanging">
+    <h2><span>Chapter 5</span>The Hanging</h2>
+    <p>After that night, the hunters became the hunted. A Kentucky posse crossed the river into West Virginia. They killed Jim Vance. On January 19 they fought the Hatfields at Grapevine Creek, near where the town of Matewan is now.</p>
+    <p>They hauled Hatfield men back to Kentucky without asking West Virginia's leave. The fight over that went all the way to the United States Supreme Court. In 1888 the court ruled, seven to two, that Kentucky could put the men on trial no matter how it got them.</p>
+    <p>Eight men were convicted for the New Year's raid. Seven went to prison for life. The eighth was a Hatfield cousin named Ellison Mounts.</p>
+    <p class="big">He was hanged in Pikeville on February 18, 1890, in front of thousands of people.</p>
+    <p>Nobody had been hanged in that county for forty years, and nobody has been since. That was the end of the feud.</p>
+  </section>
+  <section class="ch" id="after">
+    <h2><span>Chapter 6</span>What It Was Really About</h2>
+    <p>People have blamed the Civil War, the hog, the romance, and the fight over timber land. The state encyclopedia says none of them fully explains so much bitterness. It does say who made things worse: hired detectives, posses with no real authority, lawyers, and newspapermen.</p>
+    <p>Reporters came from the big cities and wrote the two families up as savages. That picture of the gun-toting, feuding hillbilly stuck to these mountains, and it has never come all the way off.</p>
+    <p>Devil Anse lived another thirty years. In 1911 he was baptized by an old friend, a preacher known as Uncle Dyke Garrett. He died in 1921. His nephew Henry Hatfield was a doctor, and in 1912 he was elected governor of West Virginia.</p>
+    <p>In 1979 the two families went on the television game show <i>Family Feud</i>, with a live pig on the stage. The McCoys won.</p>
+    <p>On June 14, 2003, more than sixty Hatfields and McCoys signed a truce in Pikeville. It only took 113 years.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Devil Anse Hatfield's grave</h3><p>He is buried in the Hatfield family cemetery under a life-size statue of himself.</p><p class="m">Sarah Ann, Logan County · about two hours from Dark Holler</p></div>
+    <div class="place"><h3>Matewan</h3><p>A small river town near Grapevine Creek, where the posse and the Hatfields fought. It has its own story too: read <a href="minewars.html">The Mine Wars</a>.</p><p class="m">Mingo County, on the Tug Fork</p></div>
+    <div class="place"><h3>The Kentucky side</h3><p>The Pikeville visitors center has a driving tour of the feud sites: the hog trial cabin, the McCoy graves, and Randolph McCoy's home place at Hardy, where the well is still there.</p><p class="m">Pike County, Kentucky</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "The Hatfield-McCoy Feud," "Devil Anse Hatfield" and "Hatfield Family." Harmon McCoy and the Logan Wildcats, Jim Vance, the hog trial, the 1880 and 1882 election days, the pawpaw bushes, Perry Cline, the two governors, the New Year's raid, Grapevine Creek, the hanging, the thirteen children, the baptism, Governor Hatfield, and the judgment that no single cause explains it.</li>
+      <li>Wikipedia, "Hatfield-McCoy feud." The ear notches, Bill Staton's death and the acquittal, the brothers' names, the pig pen and the children in the cold, <i>Mahon v. Justice</i> (1888), the eight convictions, the crowd at the hanging, more than a dozen dead, <i>Family Feud</i>, and the 2003 truce.</li>
+      <li>The two sources differ on the hog trial. The encyclopedia says a McCoy relative on the jury cast the deciding vote. Wikipedia says the judge ruled on Bill Staton's word. The page tells what they agree on.</li>
+      <li>We left out how many times Ellison Hatfield was stabbed, and details of the beating of Sarah McCoy.</li>
+      <li>"It only took 113 years" is our line (1890 to 2003). "Thirty years" is 1890 to 1921. That the cemetery is at Sarah Ann is general knowledge; the encyclopedia says only Logan County. Check it.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More true stories</h2>
+  <div class="more"><a href="minewars.html">The Mine Wars</a><a href="mamie-thurman.html">Mamie Thurman</a><a href="buffalo-creek.html">Buffalo Creek</a><a href="booger-hole.html">Booger Hole</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

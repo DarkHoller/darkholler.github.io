@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buffalo Creek</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about the Buffalo Creek flood of February 26, 1972, in Logan County, when a coal company&#x27;s waste dam failed and sent 132 million gallons of black water through seventeen coal towns, killing 125 people. Covers the dams, the warnings that were not given, the morning of the flood, the company calling it an act of God, the settlements, and what it did to the survivors.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#9fb4c7;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A narrow valley with a row of small houses along a creek, and a dark wall of water filling the head of the valley behind them.">
+    <rect width="800" height="380" fill="#101418"/>
+    <path d="M0 80 L260 300 H0z" fill="#1a2026"/><path d="M800 80 L540 300 H800z" fill="#181d22"/>
+    <path d="M260 130 Q400 90 540 130 L600 240 Q400 200 200 240z" fill="#07090b"/>
+    <path d="M200 240 Q400 200 600 240" stroke="#3b4650" stroke-width="5" fill="none"/>
+    <rect x="0" y="300" width="800" height="80" fill="#0c0f12"/>
+    <g fill="#d9d2c0"><rect x="230" y="286" width="38" height="24"/><path d="M226 288 L249 270 L272 288z"/><rect x="330" y="292" width="38" height="24"/><path d="M326 294 L349 276 L372 294z"/><rect x="430" y="292" width="38" height="24"/><path d="M426 294 L449 276 L472 294z"/><rect x="530" y="286" width="38" height="24"/><path d="M526 288 L549 270 L572 288z"/></g>
+    <g fill="#e0b35a"><rect x="242" y="294" width="8" height="8"/><rect x="442" y="300" width="8" height="8"/></g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">About two hours southwest of Dark Holler · Logan County, February 26, 1972</p>
+  <h1>Buffalo Creek</h1>
+  <p class="hook">The company called it an act of God.</p>
+  <span class="tag">5-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>On February 26, 1972, a coal company's waste dam broke</b> at the head of Buffalo Creek, in Logan County.</li>
+      <li><b>A wall of black water took seventeen towns in three hours.</b> It killed 125 people and left 4,000 without homes.</li>
+      <li><b>The company blamed the rain.</b> The state said the company had shown no regard for the people living below.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#dams">1 · Three Dams</a><a href="#night">2 · The Night Before</a><a href="#eight">3 · Eight O'Clock</a><a href="#god">4 · “An Act of God”</a><a href="#after">5 · After</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="dams">
+    <h2><span>Chapter 1</span>Three Dams</h2>
+    <p>Buffalo Creek runs down a long, narrow hollow in Logan County. In 1972 about 5,000 people lived along it, in coal towns strung one after another: Saunders at the top, then Pardee, Lorado, Lundale, and on down to Man at the mouth.</p>
+    <p>When coal is washed, it leaves black, muddy water behind. At the head of the hollow, above Saunders, the Buffalo Mining Company held that water back with dams. The company belonged to a bigger one called Pittston.</p>
+    <p>There were three dams, one above the other. They were not built of concrete or stone. They were built of mine waste, dumped across the creek.</p>
+    <p>Almost no engineering went into them. The only plan for the highest and biggest one, Dam Number 3, was a sketch drawn by a company vice president. It sat on sludge, not on solid rock.</p>
+    <p>In 1967 the federal government had told West Virginia that the dams on Buffalo Creek were not safe. Four days before the flood, a federal mine inspector looked at Dam Number 3 and wrote it down as satisfactory.</p>
+  </section>
+  <section class="ch" id="night">
+    <h2><span>Chapter 2</span>The Night Before</h2>
+    <p>It rained for three days. The water behind Dam Number 3 kept rising.</p>
+    <p>By 1:30 in the morning on Saturday, February 26, it was one foot from the top.</p>
+    <p>A company vice president stopped the efforts to warn the people downstream. He told the police the dam would hold. Around seven o'clock the sheriff was told the same thing.</p>
+    <p>One man did not wait for permission. Denny Gibson ran heavy equipment at the dam. He went up to look at it several times that morning, and each time he came back down and told people it might go. His last trip was about ten minutes before it did.</p>
+  </section>
+  <section class="ch" id="eight">
+    <h2><span>Chapter 3</span>Eight O'Clock</h2>
+    <p>About eight in the morning, Dam Number 3 gave way.</p>
+    <p>It let go 132 million gallons of black water. The two dams below it were gone within two minutes. The water hit a burning pile of mine waste, and then it was in the hollow.</p>
+    <p>People say the wave was more than thirty feet high. It was black.</p>
+    <p>Most people had little or no warning.</p>
+    <figure class="qc"><blockquote>Run, the dam has broke!</blockquote><cite>A neighbor, shouting from her car, as remembered by survivor Shirley Marcum</cite></figure>
+    <p>Saunders was wiped away. The water took Pardee, Lorado, Craneco, Lundale, Stowe, Crites, Latrobe, Robinette, Amherstdale, Becco, Fanco, Riley, Braeholm, Accoville, Crown and Kistler. It took three hours to reach the bottom of the hollow.</p>
+    <p class="big">One hundred twenty-five people died. Whole families were lost together.</p>
+    <p>More than a thousand were hurt. Five hundred houses were gone. Of the 5,000 people who lived on Buffalo Creek, 4,000 had no home.</p>
+  </section>
+  <section class="ch" id="god">
+    <h2><span>Chapter 4</span>“An Act of God”</h2>
+    <p>Pittston's officials blamed the 3.7 inches of rain. They called the flood “an act of God.”</p>
+    <p>The governor's own commission did not agree. It said the company had shown “flagrant disregard” for the safety of the people who lived below its dams. A citizens' commission went further and called it murder.</p>
+    <p>About 645 survivors and family members sued. In 1974 the company settled for $13.5 million. After the lawyers were paid, that came to about $13,000 for each person.</p>
+    <p>The State of West Virginia sued too, for $100 million. In January 1977, three days before he left office, the governor settled the state's case for $1 million.</p>
+    <p>Years later the state had to pay the federal government $9.5 million for the cleanup. West Virginia ended up losing money on the flood. Pittston did not.</p>
+  </section>
+  <section class="ch" id="after">
+    <h2><span>Chapter 5</span>What It Did to People</h2>
+    <p>A sociologist named Kai Erikson came to Buffalo Creek to help with the survivors' lawsuit. He stayed to write a book about what he found.</p>
+    <p>The people had lost more than their houses. Before the flood, everybody on Buffalo Creek knew everybody. Afterward the neighbors were scattered, and the thing that had held them together was gone. Seventeen years later, researchers found the people of Buffalo Creek were still more anxious than people in a coal town nearby that had not flooded.</p>
+    <p>The flood did change the law. Congress and West Virginia both passed new rules for how such dams are built and looked after.</p>
+    <p>The creek came back, slowly. The state began putting trout in it again in 2006.</p>
+    <p>The memorial is at Kistler, at the bottom of the hollow. It was dedicated on the anniversary in 1996. All 125 names are on it, and a memorial service is held on the anniversary.</p>
+    <figure class="ph"><div class="box wide">Photo to come:<br>the Buffalo Creek Memorial at Kistler</div><figcaption>The Buffalo Creek Memorial, Kistler.</figcaption></figure>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>The Buffalo Creek Memorial</h3><p>A small park with a granite stone that carries the names of the 125 people who died. Please treat it like a grave.</p><p class="m">Kistler, near Man, Logan County · about two hours from Dark Holler</p></div>
+    <div class="place"><h3>Drive the hollow</h3><p>The road up Buffalo Creek from Man passes through the towns the water took. People live here. Drive slowly and be respectful.</p><p class="m">Logan County</p></div>
+    <div class="place"><h3>More of the coal story</h3><p><a href="sago.html">Sago and Upper Big Branch</a>, <a href="black-lung.html">Black Lung</a>, and <a href="fire.html">The Fire Under the Town</a>.</p><p class="m">On this site</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "Buffalo Creek Flood," by Nancy Ray Adams. The time, 132 million gallons, the two lower dams and the burning waste pile, the seventeen towns in order, three hours, 125 dead, the houses, 4,000 of 5,000 homeless, the rain and "an act of God," "flagrant disregard," the lawsuits and settlements, the $9.5 million, and the new laws.</li>
+      <li>Association of State Dam Safety Officials, "Buffalo Creek Dam" case study (damfailures.org). The vice president's sketch, what he told the sheriff, and Denny Gibson's warnings.</li>
+      <li>West Virginia University College of Law, Buffalo Creek timeline. 1:30 a.m., one foot from the top, and the vice president stopping the warnings.</li>
+      <li>Wikipedia, "Buffalo Creek flood." The dam built on sludge, the inspector four days earlier, the height of the wave, the citizens' commission, three days before the governor left office, Kai Erikson's <i>Everything in Its Path</i>, the anxiety study, the trout.</li>
+      <li>West Virginia Public Broadcasting: the 1967 federal warning.</li>
+      <li>JSTOR Daily, "The Tragedy at Buffalo Creek," for Shirley Marcum's memory of the warning.</li>
+      <li>West Virginia Archives and History, "Buffalo Creek Memorial": at Kistler, dedicated February 26, 1996, with the names. A 1997 local history page says a service is held every year.</li>
+      <li>The encyclopedia counts seventeen towns and Wikipedia sixteen; we followed the encyclopedia. A federal flood database gives 123 dead; every other source says 125.</li>
+      <li><b>What we left out on purpose:</b> the names of those who died. The company vice president is not named on the page either. "Pittston did not" is ours.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More from coal country</h2>
+  <div class="more"><a href="sago.html">Sago and Upper Big Branch</a><a href="black-lung.html">Black Lung</a><a href="monongah.html">The Hill of Coal</a><a href="hatfields.html">The Hatfields and McCoys</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>

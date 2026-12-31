@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booger Hole</title>
+<meta name="claude:search" content="A phone-first story page for a West Virginia museum about Booger Hole, a hollow in the Rush Fork valley near Ivydale in Clay County where a string of murders and disappearances in the early 1900s, ending with the death of Preston Tanner in January 1917, led citizens to form the Clay County Mob and order the people they blamed out of the state. Says plainly where the accounts disagree.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* Dark Holler story page. First draft, Dec 31 2026, written from the sources listed at the bottom. Same parts and classes as the other story pages. */
+:root{color-scheme:dark;--bg:#121110;--panel:#1d1b19;--line:#322e2a;--ink:#ece8df;--soft:#aeaaa3;--acc:#bda6e6;--deep:#0b0a09}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,blockquote,.serif{font-family:"Libre Baskerville",Georgia,serif;font-weight:400}
+a{color:var(--acc)}
+.wrap{max-width:680px;margin:0 auto;padding:0 max(18px,env(safe-area-inset-left,0px))}
+.tag{display:inline-block;font-size:13px;color:var(--soft);border:1px solid var(--line);border-radius:4px;padding:2px 8px}
+.note{font-size:13px;color:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;height:52px}
+.logo{font-family:"Libre Baskerville",serif;font-size:17px;color:var(--ink);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:15px}
+.top nav a{color:var(--soft);text-decoration:none}
+.hero{position:relative;background:var(--deep)}
+.hero svg{display:block;width:100%;height:auto;max-height:46vh}
+.hero .ill{position:absolute;right:12px;bottom:10px;font-size:12px;color:#c9c4b8;background:#0009;padding:2px 8px;border-radius:3px}
+.head{padding-block:26px 8px}
+.where{font-size:14px;color:var(--acc);margin:0 0 10px}
+h1{font-size:clamp(31px,7.4vw,48px);line-height:1.08;letter-spacing:-.01em;margin:0 0 12px;text-wrap:balance}
+.hook{font-family:"Libre Baskerville",serif;font-style:italic;font-size:19px;line-height:1.45;color:#d9d4c8;margin:0 0 14px}
+</style>
+<style>
+.quick{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:18px 20px;margin:22px 0}
+.quick h2{font-size:19px;margin:0 0 10px}
+.quick ul{margin:0;padding-left:20px}
+.quick li{margin:0 0 8px}
+.quick li:last-child{margin:0}
+.jump{display:flex;flex-wrap:wrap;gap:8px;padding:4px 0 10px}
+.jump a{font-size:14px;text-decoration:none;color:var(--ink);border:1px solid var(--line);border-radius:999px;padding:8px 14px;min-height:40px;display:flex;align-items:center}
+.jump a:hover,.jump a:focus-visible{border-color:var(--acc)}
+</style>
+<style>
+.ch{padding:26px 0 6px;border-top:1px solid var(--line);margin-top:18px}
+.ch h2{font-size:clamp(24px,5.5vw,30px);line-height:1.15;margin:0 0 14px;text-wrap:balance}
+.ch h2 span{display:block;font-family:Figtree,sans-serif;font-size:14px;color:var(--acc);margin-bottom:4px}
+.ch p{margin:0 0 14px}
+.big{font-family:"Libre Baskerville",serif;font-size:clamp(21px,5.2vw,27px);line-height:1.32;margin:20px 0}
+.qc{margin:22px 0;padding:18px 0 18px 20px;border-left:3px solid var(--acc)}
+.qc blockquote{margin:0;font-size:clamp(21px,5.2vw,26px);line-height:1.4}
+.qc cite{display:block;font-style:normal;font-size:14px;color:var(--soft);margin-top:10px}
+.years{list-style:none;margin:0 0 14px;padding:0;display:grid;gap:10px}
+.years li{display:grid;grid-template-columns:4.2em 1fr;gap:12px;border-bottom:1px solid var(--line);padding-bottom:10px}
+.years li:last-child{border-bottom:0}
+.years b{font-family:"Libre Baskerville",serif;font-weight:400;font-size:20px;color:var(--acc)}
+.two{display:grid;gap:12px;margin:0 0 14px}
+.two div{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.two small{display:block;font-size:13px;color:var(--acc);margin-bottom:4px}
+.two p{margin:0}
+</style>
+<style>
+.sec{padding-block:28px 4px;border-top:1px solid var(--line);margin-top:22px}
+.sec h2{font-size:24px;margin:0 0 12px}
+.cards{display:grid;gap:12px}
+.place{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px 18px}
+.place h3{font-size:19px;margin:0 0 6px}
+.place p{margin:0 0 8px;font-size:16px}
+.place .m{font-size:14px;color:var(--soft);margin:0}
+details.src summary{cursor:pointer;font-weight:600;min-height:44px;display:flex;align-items:center}
+details.src ol{font-size:14px;color:var(--soft);padding-left:20px}
+details.src li{margin-bottom:6px;overflow-wrap:anywhere}
+.more{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.more a{display:block;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:16px;font-family:"Libre Baskerville",serif;font-size:17px;min-height:44px}
+.more a:hover,.more a:focus-visible{border-color:var(--acc)}
+footer{margin-top:40px;border-top:1px solid var(--line);padding:24px 0 40px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;font-size:17px}
+</style>
+<style>
+.ph{margin:20px 0}
+.ph .box{aspect-ratio:3/2;border:2px dashed #5d574f;border-radius:10px;background:var(--panel);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;font-size:14px;color:var(--soft)}
+.ph .box.wide{aspect-ratio:16/9}
+.ph img,.ph video{display:block;width:100%;height:auto;border-radius:10px}
+.ph figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+.ask{background:var(--panel);border:1px solid var(--acc);border-radius:10px;padding:16px 18px;margin:18px 0}
+.ask p{margin:0 0 8px}.ask p:last-child{margin:0}
+</style>
+
+<header class="top"><div class="wrap">
+  <a class="logo" href="index.html">Dark Holler</a>
+  <nav><a href="#visit">Visit</a><a href="stories.html">All stories</a></nav>
+</div></header>
+
+<section class="hero" aria-label="Illustration">
+  <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A dirt road winding into a dark, narrow hollow between wooded hills at dusk, with one small cabin far back among the trees.">
+    <rect width="800" height="380" fill="#0f0d14"/>
+    <path d="M0 60 Q220 140 360 260 V380 H0z" fill="#17141d"/><path d="M800 50 Q580 140 440 260 V380 H800z" fill="#141119"/>
+    <path d="M330 380 Q380 300 400 250 Q420 300 470 380z" fill="#2a2530"/>
+    <g fill="#08070a"><rect x="386" y="226" width="30" height="20"/><path d="M382 228 L401 212 L420 228z"/></g>
+    <rect x="396" y="232" width="7" height="7" fill="#bda6e6"/>
+    <g stroke="#08070a" stroke-width="6"><path d="M120 300 V180 M110 220 L120 200 L132 222"/><path d="M660 310 V170 M648 210 L660 190 L674 214"/></g>
+  </svg>
+  <span class="ill">Placeholder · your art goes here</span>
+</section>
+<div class="wrap head">
+  <p class="where">About an hour and a half north of Dark Holler · Clay County, around 1917</p>
+  <h1>Booger Hole</h1>
+  <p class="hook">People went in. Not all of them came out.</p>
+  <span class="tag">4-minute read</span>
+</div>
+
+<div class="wrap">
+  <div class="quick">
+    <h2>The 30-second version</h2>
+    <ul>
+      <li><b>Booger Hole is a hollow in Clay County.</b> In the early 1900s, one person after another was killed there or simply disappeared.</li>
+      <li><b>In 1917 the neighbors had enough.</b> They called themselves the Clay County Mob and ordered the people they blamed out of the state.</li>
+      <li><b>How many died? Nobody agrees.</b> The stories have been told so long that the facts are hard to find.</li>
+    </ul>
+  </div>
+  <nav class="jump" aria-label="Chapters">
+    <a href="#name">1 · The Name</a><a href="#gone">2 · The Ones Who Vanished</a><a href="#last">3 · The Last One</a><a href="#mob">4 · The Clay County Mob</a><a href="#true">5 · What's True?</a>
+  </nav>
+</div>
+
+<main class="wrap">
+  <section class="ch" id="name">
+    <h2><span>Chapter 1</span>The Name</h2>
+    <p>The place is the Rush Fork valley, near the little town of Ivydale in the north end of Clay County. Today the interstate runs right past it.</p>
+    <p>A booger, in mountain talk, is a bogeyman: the thing that gets you in the dark.</p>
+    <p>The story goes that an old stonemason lived at the mouth of the valley. After the killings started, he packed up. Somebody asked where he was going. He said he didn't know, but he was leaving Booger Hole.</p>
+  </section>
+  <section class="ch" id="gone">
+    <h2><span>Chapter 2</span>The Ones Who Vanished</h2>
+    <p>The first is said to have been a peddler, a man who walked the back roads selling goods out of a pack. He went up the valley and was never seen coming out. One account calls him John Henry and says he was a Jewish man from Russia. Another calls him John Newman.</p>
+    <p>There was Joe Clark, who fixed clocks and lived in the schoolhouse.</p>
+    <p>There was Henry Hargis. People said he was killed for money he had coming to him. His body was never found.</p>
+    <p>And there was Lacy Ann Boggs, an old woman who smoked a pipe and knew everybody's business. The men searching for Henry Hargis came to ask her about him. She let them know she could find that body before her pipe went out.</p>
+    <p class="big">Soon after, somebody shot her through the window as she sat in her chair.</p>
+    <p>Some of the neighbors said she was killed for being a witch. Others said she just knew too much.</p>
+  </section>
+  <section class="ch" id="last">
+    <h2><span>Chapter 3</span>The Last One</h2>
+    <p>In January 1917, a young man named Preston Tanner died in Booger Hole, and his house burned down. Most accounts say he was murdered. One says he may have died in his sleep.</p>
+    <p>Either way, it was the last straw. A special grand jury was called at the Clay County courthouse to look into his death and all the ones before it. A Pittsburgh newspaper reported that Booger Hole had seen “about a dozen” killings.</p>
+    <p>A father and son were put on trial for Tanner's death. A crowd gathered at the courthouse meaning to hang them both, and had to be talked down. The son was sent to prison for life. The father was let go, and he went home to Booger Hole.</p>
+  </section>
+  <section class="ch" id="mob">
+    <h2><span>Chapter 4</span>The Clay County Mob</h2>
+    <p>For a lot of people, that was not enough. Notices went up around the county. They were signed by “the Clay County Mob.”</p>
+    <p>The notice said the citizens could not get justice by law, so they had pledged their lives to drive the guilty out or kill them. It named the dead: Hargis, Boggs, the peddler, and Tanner.</p>
+    <p>Then it named the living. Some were given ten days to leave West Virginia. Others were given thirty. They were told not to stop until they had crossed the Ohio River.</p>
+    <p class="big">They left.</p>
+    <p>By March 1917 a Charleston newspaper was reporting that Booger Hole was a better place.</p>
+  </section>
+  <section class="ch" id="true">
+    <h2><span>Chapter 5</span>So What's True?</h2>
+    <p>It is hard to say, and anybody who tells you different is guessing.</p>
+    <p>The state encyclopedia counts six to eight dead. The newspapers of 1917 said about a dozen. The peddler has two names. One writer dates the mob's notice to 1917 and another to 1918. For years people were too afraid to talk, and after that the story was told at kitchen tables for a hundred years.</p>
+    <p>It may have been a nest of killers. It may have been a bad feud between neighbors that got a frightening name. It was probably some of both.</p>
+    <p>Booger Hole today is a quiet valley where people live. Ghost hunters come looking. What they mostly find is a pretty hollow and a road.</p>
+  </section>
+</main>
+
+<section class="wrap sec" id="visit">
+  <h2>Go see it</h2>
+  <div class="cards">
+    <div class="place"><h3>Booger Hole</h3><p>The Rush Fork valley, off the highway between Wallback and Big Otter, near Ivydale. It is a place where families live, and the land is private. Drive through if you like. Please don't go poking around anybody's property.</p><p class="m">Clay County · about an hour and a half from Dark Holler</p></div>
+    <div class="place"><h3>Clay County Courthouse</h3><p>Where the grand jury met and the trial was held in 1917.</p><p class="m">Clay, West Virginia</p></div>
+    <div class="place"><h3>Related stories</h3><p>The first man lost at Booger Hole was a peddler. Read <a href="peddler.html">The Murdered Peddler</a> to see why that keeps happening in West Virginia stories.</p><p class="m">On this site</p></div>
+  </div>
+</section>
+
+<section class="wrap sec">
+  <details class="src"><summary>Sources</summary>
+    <ol>
+      <li>e-WV: The West Virginia Encyclopedia, "Booger Hole," by Ferrell Friend. The place, the meaning of the name, the stonemason, six to eight dead, Joe Clark, the peddler called John Henry, Henry Hargis, Lacy Ann Boggs and her pipe, and the two stories about Preston Tanner.</li>
+      <li>Clio, "Booger Hole," which draws on the <i>Charleston Mail</i> of February 10 and March 2, 1917. The peddler called John Newman, the window, the witch talk, Tanner's burned house, the trial of a father and son, the crowd at the courthouse, the sentence, and the mob's notice.</li>
+      <li><i>Pittsburgh Gazette Times</i>, January 29, 1917, "Jury to Probe Mysteries of Booger Hole," as reprinted on the encyclopedia's discussion page. The special grand jury and "about a dozen."</li>
+      <li>Sherri Brake, "Law and Order Comes to Booger Hole," <i>Two-Lane Livin'</i> (August 2017). The wording of the notice, the ten and thirty days, the Ohio River, and the men who came to question Lacy Ann Boggs. She dates the notice to 1918.</li>
+      <li><b>We did not name the father and son who were tried, or the people the notice ordered out.</b> Their families may still live in the county. The names are in the sources above.</li>
+      <li>"A nest of killers or a bad feud" and the last two lines are our own reading.</li>
+    </ol>
+  </details>
+</section>
+
+<section class="wrap sec" id="stories">
+  <h2>More dark true stories</h2>
+  <div class="more"><a href="peddler.html">The Murdered Peddler</a><a href="sodder.html">The Sodder Children</a><a href="mamie-thurman.html">Mamie Thurman</a><a href="hatfields.html">The Hatfields and McCoys</a></div>
+  <footer><b>Dark Holler</b><br>705 Main Street, Oak Hill, West Virginia<br>There's always more to the story.</footer>
+</section>
+
+<script src="assets/stories.js"></script>
+<script src="assets/links.js"></script>
+</body>
+</html>
