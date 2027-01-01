@@ -98,6 +98,7 @@ h1{font-size:clamp(33px,7.8vw,50px);line-height:1.08;letter-spacing:-.01em;margi
 .sec h3.sub+p{margin:0 0 10px;font-size:15px;color:var(--soft)}
 .gal{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));margin:6px 0 10px}
 .gal div{aspect-ratio:4/5;border:1px dashed #40392f;border-radius:10px;background:#171513;display:flex;flex-direction:column;justify-content:flex-end;padding:14px;font-size:14px;color:var(--soft)}
+.gal figure{margin:0}.gal img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:10px;display:block;background:#141816}.gal figcaption{font-size:13px;color:var(--soft);margin-top:6px}.gal.one{max-width:340px}
 .gal b{color:var(--ink);font-weight:600;display:block}
 .note{font-size:13px;color:var(--soft)}
 .cards{display:grid;gap:12px}
@@ -262,8 +263,7 @@ footer b{color:var(--ink);font-family:"Libre Baskerville",serif;font-weight:400;
   <p>Nobody got a photograph. All anybody has is the description at the top of this page.</p>
   <h3 class="sub">Painted that same month</h3><p>A Point Pleasant man named Jack Park painted the creature from the newspaper descriptions. An Ohio paper printed it on December 2, 1966.</p>
   <div class="photo"><b>Picture wanted</b>Jack Park's 1966 painting, from The Athens Messenger. Ask the paper before using.</div>
-  <h3 class="sub">From the description alone</h3><p>Pictures made by computer, given only the words above and nothing else.</p>
-  <div class="gal"><div><b>Picture 1</b>Made by AI from the description</div><div><b>Picture 2</b>Made by AI from the description</div></div>
+  <h3 class="sub">A computer-generated rendering</h3><p>A rendering of the creature, based on the original description.</p><div class="gal one"><figure><img src="assets/creatures/mothman.jpg" alt="A man-shaped figure with wide wings and two glowing red eyes, standing by an old concrete building in a car's headlights." width="1000" height="1250" loading="lazy"><figcaption>Computer-generated rendering.</figcaption></figure></div>
   <h3 class="sub">How artists see it</h3><p>Artists get to add what the witnesses left out.</p>
   <div class="gal"><div><b>Artwork 1</b>Artist's name, with a link to their shop</div><div><b>Artwork 2</b>Artist's name, with a link to their shop</div></div>
   <p class="note">Placeholders. Each artist's picture needs their permission before it goes here.</p>
