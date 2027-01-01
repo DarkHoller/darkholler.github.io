@@ -86,7 +86,7 @@ window.STORIES = [
   {file:"cemetery.html",  title:"The Family Cemetery", hook:"They've got more to say.", room:"cemetery", kinds:["folklore"], badge:"true", live:true, preview:P+"SQweUA2FmaLZq8mxt3ZNKF"},
   {file:"buried-alive.html", title:"Buried Alive?", hook:"If you wake up in your coffin, pull the cord.", room:"cemetery", kinds:["folklore"], badge:"true", live:true},
   // The Coal Mine
-  {file:"612.html",           title:"The Hole on 612", hook:"The mine closed in 1957. In 2024 it opened back up.", room:"mine", kinds:["coal","places"], badge:"true", live:true},
+  {file:"mine-shaft.html",           title:"The Hole on 612", hook:"The mine closed in 1957. In 2024 it opened back up.", room:"mine", kinds:["coal","places"], badge:"true", live:true},
   {file:"layland.html",       title:"Waiting at the Mouth of the Mine", hook:"They left more notes.", room:"mine", kinds:["coal","places"], badge:"true", pick:true, live:true, preview:P+"WAVHwmqaYKPYBDrMSWirC2"},
   {file:"tommyknockers.html", title:"Something Else Is Down Here", hook:"The ones who knock, and the ones who stayed.", room:"mine", kinds:["ghosts","coal","folklore"], badge:"legend", live:true, preview:P+"LZPk91ATSLRux67Tygg4XN"},
   {file:"monongah.html",      title:"The Hill of Coal", hook:"The rest of Catterina's story.", room:"mine", kinds:["coal","places"], badge:"true", live:true, preview:P+"7DAeDJ1Z2crq9pF3RV6GJQ"},
