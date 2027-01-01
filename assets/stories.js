@@ -59,6 +59,7 @@ window.STORIES = [
   {file:"bigfoot.html",       title:"Bigfoot in West Virginia", hook:"What most West Virginia reports agree on.", room:"woods", kinds:["monsters"], live:true, preview:P+"43JWuw6RV25Jj3UvW4KxiU"},
   {file:"asylum.html",        title:"The Lunatic Asylum", hook:"The log book runs to 125 reasons. See how many are yours.", room:"woods", kinds:["true","ghosts"], live:true, preview:P+"Gs7fjewheAJEdtmuq8Ejvf"},
   {file:"sodder.html",        title:"The Sodder Children", hook:"The Sodders never stopped looking.", room:"woods", kinds:["true"], live:true, preview:P+"Y4u4uHt2YJoVPkqd7gjFEN"},
+  {file:"mad-butcher.html", title:"The Mad Butcher of Fayette County", hook:"Seven men went missing. Nobody was ever charged.", room:"woods", kinds:["true"], live:true},
   {file:"gorge.html",         title:"Hell with a River Through It", hook:"The gorge kept more than these.", room:"woods", kinds:["true","coal"], live:true, preview:P+"7swwDpR4TKfn5vwPA8Jhy5"},
   {file:"thurmond.html",      title:"Thurmond", hook:"The Captain banned sin. Sin moved across the river.", room:"woods", kinds:["true"], live:true},
   {file:"kaymoor.html",       title:"Kaymoor", hook:"821 steps down. The same 821 back up.", room:"woods", kinds:["coal","true"], live:true},
