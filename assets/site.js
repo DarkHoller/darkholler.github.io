@@ -37,7 +37,6 @@
         : '<div><b>Dark Holler</b>705 Main Street, Oak Hill, West Virginia<br>There\'s always more to the story.</div>') +
       '<div><a href="' + base + 'shop.html">Gift shop</a><br>' +
            '<a href="' + base + 'play.html">Play Coal Country</a><br>' +
-           '<a href="' + base + 'artists.html">The artists</a><br>' +
            '<a href="' + base + 'tell-us.html">Were you there? Tell us</a></div>' +
     '</div></div>';
   document.body.append(f);

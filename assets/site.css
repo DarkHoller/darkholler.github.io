@@ -55,6 +55,11 @@ h1{font-size:clamp(32px,7.4vw,48px);line-height:1.1;margin:0 0 12px}
 .card h3{font-size:19px;line-height:1.25;margin:0}
 .card p{margin:0;font-size:15px;color:var(--soft)}
 .card .chip{align-self:flex-start;margin-top:auto;font-size:12px;border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--soft)}
+.card .badge{color:var(--ink);border-color:#5a605b}
+.card .badge.b-true{border-color:#8fae8a;color:#b9d4b4}
+.card .badge.b-legend{border-color:#9a8fc0;color:#cfc6ee}
+.card .badge.b-tale{border-color:#c9a15a;color:#e8cf9a}
+.card .badge.b-belief{border-color:#b98a7a;color:#e6c3b6}
 
 /* library filters */
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:6px 0 18px}
