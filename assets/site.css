@@ -131,6 +131,10 @@ body.prm .btn.ghost{border-color:#b9a27c}
 .stops li{display:flex;gap:12px;align-items:flex-start}
 .pin{flex:none;width:28px;height:28px;border-radius:50%;background:var(--bone);color:var(--deep);font-style:normal;font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;margin-top:2px}
 .pin.dot{width:12px;height:12px;margin:9px 8px 0}
+.pin.bro{background:#dba54a}
+.pin.more{background:transparent;border:2px solid var(--bone);color:var(--bone)}
+.stops li.bro{border-left:4px solid #dba54a}
+.stops li.more{background:transparent;border-style:dashed}
 
 /* ---- PEPPERONI ROLL MUSEUM, CARTOON STYLE ----
    Colours read from the logo: outline #231c22, bread gold #ecb04a, pepperoni red #b52c22, butter #f8e880, white.
